@@ -10,6 +10,7 @@
 - **Bench_Length** (number)
 - **Lid_Angle** (range)
 - **Bench_Depth** (number)
+- **Bench_Height** (number)
 
 
 
