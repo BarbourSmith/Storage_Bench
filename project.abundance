@@ -16,7 +16,7 @@
     },
     {
       "name": "Lid_Angle",
-      "ioValue": 97
+      "ioValue": 0
     }
   ],
   "topLevel": true,
@@ -117,8 +117,8 @@
           "faceCount": 12,
           "faceNormal": [
             0,
-            -0.981627183447664,
-            0.19080899537654483
+            -0.0697564737441253,
+            -0.9975640502598242
           ]
         }
       ],
@@ -2040,7 +2040,7 @@
         },
         {
           "name": "Lid_Angle",
-          "ioValue": 97
+          "ioValue": 0
         },
         {
           "name": "Drain_Slope",
@@ -2086,7 +2086,7 @@
             },
             {
               "name": "Lid_Angle",
-              "ioValue": 97
+              "ioValue": 0
             },
             {
               "name": "Drain_Slope",
@@ -2182,7 +2182,7 @@
                 },
                 {
                   "name": "x-axis degrees",
-                  "ioValue": -101,
+                  "ioValue": -4,
                   "currentEquation": "-1*(Lid_Angle+Drain_Slope)"
                 },
                 {
