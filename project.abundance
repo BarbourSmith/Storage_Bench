@@ -6469,6 +6469,59 @@
       "fileTypeVersion": 1
     },
     {
+      "atomType": "ExtractTag",
+      "x": 0.8128,
+      "y": 0.153,
+      "uniqueID": "id-49388",
+      "name": "Extract Electronics",
+      "ioValues": [
+        {
+          "name": "geometry",
+          "ioValue": "__GEOMETRY_INPUT__"
+        }
+      ],
+      "tagIndex": 0,
+      "selectedTags": [
+        "Electronics"
+      ],
+      "includeUntagged": false,
+      "notKeepOut": false
+    },
+    {
+      "atomType": "Export",
+      "x": 0.9266,
+      "y": 0.2068,
+      "uniqueID": "id-49391",
+      "ioValues": [
+        {
+          "name": "geometry",
+          "ioValue": "__GEOMETRY_INPUT__"
+        },
+        {
+          "name": "File Type",
+          "ioValue": "STEP",
+          "currentEquation": "STEP"
+        },
+        {
+          "name": "Resolution (dpi)",
+          "ioValue": 96
+        },
+        {
+          "name": "STL Tolerance",
+          "ioValue": 0.05
+        },
+        {
+          "name": "Part Name",
+          "ioValue": "Electronics",
+          "currentEquation": "Electronics"
+        }
+      ],
+      "type": null,
+      "resolution": 96,
+      "importIndex": 0,
+      "partName": "Electronics"
+    },
+    {
       "atomType": "Molecule",
       "x": 0.4517,
       "y": 0.8914,
@@ -7349,8 +7402,8 @@
     },
     {
       "atomType": "Molecule",
-      "x": 0.5595,
-      "y": 0.7989,
+      "x": 0.5675,
+      "y": 0.7535,
       "uniqueID": "id-9996",
       "name": "Electronics",
       "topLevel": false,
@@ -77533,6 +77586,22 @@
           "fileTypeVersion": 1
         },
         {
+          "atomType": "Tag",
+          "x": 0.8664,
+          "y": 0.6431,
+          "uniqueID": "id-49385",
+          "name": "Electronics",
+          "ioValues": [
+            {
+              "name": "geometry",
+              "ioValue": "__GEOMETRY_INPUT__"
+            }
+          ],
+          "tags": [
+            "Electronics"
+          ]
+        },
+        {
           "atomType": "Output",
           "x": 0.98,
           "y": 0.5,
@@ -77557,9 +77626,9 @@
           "ap2ID": "id-10000"
         },
         {
-          "ap2Name": "number or geometry",
+          "ap2Name": "geometry",
           "ap1ID": "id-20130",
-          "ap2ID": "id-9998"
+          "ap2ID": "id-49385"
         },
         {
           "ap2Name": "Shape3",
@@ -77580,6 +77649,11 @@
           "ap2Name": "Shape2",
           "ap1ID": "id-45802",
           "ap2ID": "id-20130"
+        },
+        {
+          "ap2Name": "number or geometry",
+          "ap1ID": "id-49385",
+          "ap2ID": "id-9998"
         }
       ],
       "fileTypeVersion": 1
@@ -77762,6 +77836,11 @@
       "ap2ID": "id-2"
     },
     {
+      "ap2Name": "geometry",
+      "ap1ID": "id-4771",
+      "ap2ID": "id-49388"
+    },
+    {
       "ap2Name": "Shape3",
       "ap1ID": "id-4815",
       "ap2ID": "id-4771"
@@ -77770,6 +77849,11 @@
       "ap2Name": "Shape 4",
       "ap1ID": "id-492",
       "ap2ID": "id-323"
+    },
+    {
+      "ap2Name": "geometry",
+      "ap1ID": "id-49388",
+      "ap2ID": "id-49391"
     },
     {
       "ap2Name": "Shape7",
