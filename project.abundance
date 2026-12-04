@@ -31,8 +31,8 @@
   "allAtoms": [
     {
       "atomType": "CutOrient",
-      "x": 0.7811,
-      "y": 0.7252,
+      "x": 0.7884,
+      "y": 0.6686,
       "uniqueID": "id-1092",
       "name": "Cut Orient",
       "ioValues": [
@@ -4006,8 +4006,8 @@
     },
     {
       "atomType": "Assembly",
-      "x": 0.86,
-      "y": 0.38,
+      "x": 0.7917,
+      "y": 0.3994,
       "uniqueID": "id-4771",
       "ioValues": [
         {
