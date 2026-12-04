@@ -16,7 +16,7 @@
     },
     {
       "name": "Lid_Angle",
-      "ioValue": 0
+      "ioValue": 93
     },
     {
       "name": "Bench_Depth",
@@ -25,21 +25,6 @@
   ],
   "topLevel": true,
   "allAtoms": [
-    {
-      "atomType": "Readme",
-      "x": 0.8128,
-      "y": 0.2068,
-      "uniqueID": "id-1024",
-      "name": "README",
-      "ioValues": [
-        {
-          "name": "value",
-          "ioValue": "__GEOMETRY_INPUT__"
-        }
-      ],
-      "readMeText": "Todo: Give lid some angle, measure and model batteries, add cutouts for control modules. Add a 4 degree slope to the lid",
-      "global": true
-    },
     {
       "atomType": "CutOrient",
       "x": 0.7811,
@@ -121,8 +106,8 @@
           "faceCount": 12,
           "faceNormal": [
             0,
-            -0.0697564737441253,
-            -0.9975640502598242
+            -0.9925461516413221,
+            0.12186934340514743
           ]
         }
       ],
@@ -2353,7 +2338,7 @@
       "ioValues": [
         {
           "name": "Lid_Angle",
-          "ioValue": 0
+          "ioValue": 93
         },
         {
           "name": "Drain_Slope",
@@ -2411,7 +2396,7 @@
             },
             {
               "name": "Lid_Angle",
-              "ioValue": 0
+              "ioValue": 93
             },
             {
               "name": "Drain_Slope",
@@ -2512,7 +2497,7 @@
                 },
                 {
                   "name": "x-axis degrees",
-                  "ioValue": -4,
+                  "ioValue": -97,
                   "currentEquation": "-1*(Lid_Angle+Drain_Slope)"
                 },
                 {
