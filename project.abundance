@@ -877,7 +877,7 @@
     {
       "atomType": "Input",
       "x": 0.0254,
-      "y": 0.2462,
+      "y": 0.2266,
       "uniqueID": "id-167",
       "name": "Bench_Length",
       "options": []
@@ -1882,8 +1882,8 @@
     },
     {
       "atomType": "GitHubMolecule",
-      "x": 0.9114,
-      "y": 0.6176,
+      "x": 0.9061,
+      "y": 0.6062,
       "uniqueID": "id-19832",
       "name": "Cross-Section",
       "ioValues": [
