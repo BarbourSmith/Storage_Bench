@@ -2,7 +2,7 @@
 
 # Storage_Bench
 
-![](/project.svg)
+![](/project.png)
 
 ## Inputs
 
