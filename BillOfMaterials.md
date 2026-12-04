@@ -9,8 +9,8 @@
 |briidea HTRC-02 DC motor speed controller, 12-24 V, 50 A|4|$279.96|[Amazon](https://www.amazon.com/dp/B0DP1XZTR2?tag=maslowcnc01-20)|
 |TRUVALUX 12V 100Ah LiFePO4 battery, Group 24, Bluetooth|8|$0.00|[Amazon](https://www.amazon.com/dp/B0DZXDWJXR?tag=maslowcnc01-20)|
 |Geosiry 8 AWG 1 ft battery cables, 3/8 in lugs (pack of 1 red + 1 black)|5|$39.99|[Amazon](https://www.amazon.com/dp/B0F9WGB8Y8?tag=maslowcnc01-20)|
-|Ancor 8 AWG marine battery cable, red (by the foot)|15|$29.87|https://www.wholesalemarine.com/ancor-8-gauge-marine-battery-cable-per-foot|
+|Ancor 8 AWG marine battery cable, red (by the foot)|15|$29.85|https://www.wholesalemarine.com/ancor-8-gauge-marine-battery-cable-per-foot|
 |Ancor 8 AWG marine battery cable, black (by the foot)|5|$9.95|https://www.wholesalemarine.com/ancor-8-gauge-marine-battery-cable-per-foot|
-|Total: |58|$432.05| |
+|Total: |58|$432.03| |
 
 _Amazon links in this list are affiliate links to fund development_
