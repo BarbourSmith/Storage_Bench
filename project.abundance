@@ -34,8 +34,8 @@
     },
     {
       "atomType": "CutOrient",
-      "x": 0.8472,
-      "y": 0.7989,
+      "x": 0.7811,
+      "y": 0.7252,
       "uniqueID": "id-1092",
       "name": "Cut Orient",
       "ioValues": [
@@ -46,25 +46,79 @@
       ],
       "orientations": [
         {
-          "downwardFaceIndex": 0
+          "downwardFaceIndex": 28,
+          "faceCount": 35,
+          "faceNormal": [
+            -1,
+            2.465190328815662e-31,
+            2.220446049250312e-16
+          ]
         },
         {
-          "downwardFaceIndex": 22
+          "downwardFaceIndex": 28,
+          "faceCount": 35,
+          "faceNormal": [
+            1,
+            -2.465190328815662e-31,
+            -2.220446049250312e-16
+          ]
         },
         {
-          "downwardFaceIndex": 4
+          "downwardFaceIndex": 4,
+          "faceCount": 6,
+          "faceNormal": [
+            0,
+            0,
+            -1
+          ]
         },
         {
-          "downwardFaceIndex": 4
+          "downwardFaceIndex": 4,
+          "faceCount": 6,
+          "faceNormal": [
+            0,
+            1,
+            -1.11022302462516e-16
+          ]
         },
         {
-          "downwardFaceIndex": 4
+          "downwardFaceIndex": 3,
+          "faceCount": 9,
+          "faceNormal": [
+            0,
+            1,
+            -1.11022302462516e-16
+          ]
         },
         {
-          "downwardFaceIndex": 20
+          "downwardFaceIndex": 6,
+          "faceCount": 8,
+          "faceNormal": [
+            0,
+            -0.0697564737441253,
+            -0.9975640502598239
+          ]
+        },
+        {
+          "downwardFaceIndex": 20,
+          "faceCount": 22,
+          "faceNormal": [
+            0,
+            0.981627183447664,
+            -0.19080899537654494
+          ]
+        },
+        {
+          "downwardFaceIndex": 10,
+          "faceCount": 12,
+          "faceNormal": [
+            0,
+            -0.0697564737441253,
+            -0.9975640502598242
+          ]
         }
       ],
-      "orientationsForHashed": 6
+      "orientationsForHashed": 8
     },
     {
       "atomType": "ExtractTag",
@@ -2088,6 +2142,112 @@
       ]
     },
     {
+      "atomType": "CutLayout",
+      "x": 0.8433,
+      "y": 0.8329,
+      "uniqueID": "id-2671",
+      "name": "Cut Layout",
+      "ioValues": [
+        {
+          "name": "geometry",
+          "ioValue": "__GEOMETRY_INPUT__"
+        },
+        {
+          "name": "Sheet Width",
+          "ioValue": 2438
+        },
+        {
+          "name": "Sheet Height",
+          "ioValue": 1219
+        },
+        {
+          "name": "Part Padding",
+          "ioValue": 10
+        },
+        {
+          "name": "Orientations",
+          "ioValue": 12
+        },
+        {
+          "name": "Search Time (minutes)",
+          "ioValue": 2
+        }
+      ],
+      "placements": [
+        [
+          {
+            "id": 2,
+            "rotate": 270,
+            "translate": {
+              "x": 1063.300048828125,
+              "y": 228.7899932861328
+            }
+          },
+          {
+            "id": 7,
+            "rotate": 270,
+            "translate": {
+              "x": 1099.300048828125,
+              "y": 704.3800048828125
+            }
+          },
+          {
+            "id": 5,
+            "rotate": 90,
+            "translate": {
+              "x": 1063.300048828125,
+              "y": 965.9600219726562
+            }
+          },
+          {
+            "id": 6,
+            "rotate": 90,
+            "translate": {
+              "x": 1081.2999267578125,
+              "y": 1085.7099609375
+            }
+          }
+        ],
+        [
+          {
+            "id": 4,
+            "rotate": 270,
+            "translate": {
+              "x": 1063.300048828125,
+              "y": 215.8800048828125
+            }
+          },
+          {
+            "id": 3,
+            "rotate": 90,
+            "translate": {
+              "x": 1063.300048828125,
+              "y": 656.8599853515625
+            }
+          }
+        ],
+        [
+          {
+            "id": 0,
+            "rotate": 30,
+            "translate": {
+              "x": 223.74017333984375,
+              "y": 523.5875854492188
+            }
+          },
+          {
+            "id": 1,
+            "rotate": 180,
+            "translate": {
+              "x": 661.9199829101562,
+              "y": 731.25
+            }
+          }
+        ]
+      ],
+      "placementsVersion": 2
+    },
+    {
       "atomType": "Assembly",
       "x": 0.705,
       "y": 0.2578,
@@ -3872,6 +4032,11 @@
   "allConnectors": [
     {
       "ap2Name": "geometry",
+      "ap1ID": "id-1092",
+      "ap2ID": "id-2671"
+    },
+    {
+      "ap2Name": "geometry",
       "ap1ID": "id-1104",
       "ap2ID": "id-1302"
     },
@@ -3944,6 +4109,11 @@
       "ap2Name": "Shape 1",
       "ap1ID": "id-197",
       "ap2ID": "id-323"
+    },
+    {
+      "ap2Name": "geometry",
+      "ap1ID": "id-323",
+      "ap2ID": "id-1092"
     },
     {
       "ap2Name": "geometry",
