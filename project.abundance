@@ -120,9 +120,1161 @@
             -0.0697564737441253,
             -0.9975640502598242
           ]
+        },
+        {
+          "downwardFaceIndex": 13,
+          "faceCount": 14,
+          "faceNormal": [
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "downwardFaceIndex": 3,
+          "faceCount": 41,
+          "faceNormal": [
+            0,
+            0,
+            -1
+          ]
+        },
+        {
+          "downwardFaceIndex": 16,
+          "faceCount": 18,
+          "faceNormal": [
+            0,
+            0,
+            -1
+          ]
+        },
+        {
+          "downwardFaceIndex": 16,
+          "faceCount": 18,
+          "faceNormal": [
+            0,
+            0,
+            -1
+          ]
+        },
+        {
+          "downwardFaceIndex": 2,
+          "faceCount": 7,
+          "faceNormal": [
+            0,
+            0,
+            -1
+          ]
+        },
+        {
+          "downwardFaceIndex": 2,
+          "faceCount": 7,
+          "faceNormal": [
+            0,
+            0,
+            -1
+          ]
+        },
+        {
+          "downwardFaceIndex": 4,
+          "faceCount": 6,
+          "faceNormal": [
+            0,
+            0,
+            -1
+          ]
+        },
+        {
+          "downwardFaceIndex": 4,
+          "faceCount": 6,
+          "faceNormal": [
+            0,
+            0,
+            -1
+          ]
+        },
+        {
+          "downwardFaceIndex": 13,
+          "faceCount": 14,
+          "faceNormal": [
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "downwardFaceIndex": 3,
+          "faceCount": 41,
+          "faceNormal": [
+            0,
+            0,
+            -1
+          ]
+        },
+        {
+          "downwardFaceIndex": 16,
+          "faceCount": 18,
+          "faceNormal": [
+            0,
+            0,
+            -1
+          ]
+        },
+        {
+          "downwardFaceIndex": 16,
+          "faceCount": 18,
+          "faceNormal": [
+            0,
+            0,
+            -1
+          ]
+        },
+        {
+          "downwardFaceIndex": 2,
+          "faceCount": 7,
+          "faceNormal": [
+            0,
+            0,
+            -1
+          ]
+        },
+        {
+          "downwardFaceIndex": 2,
+          "faceCount": 7,
+          "faceNormal": [
+            0,
+            0,
+            -1
+          ]
+        },
+        {
+          "downwardFaceIndex": 4,
+          "faceCount": 6,
+          "faceNormal": [
+            0,
+            0,
+            -1
+          ]
+        },
+        {
+          "downwardFaceIndex": 4,
+          "faceCount": 6,
+          "faceNormal": [
+            0,
+            0,
+            -1
+          ]
+        },
+        {
+          "downwardFaceIndex": 13,
+          "faceCount": 14,
+          "faceNormal": [
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "downwardFaceIndex": 3,
+          "faceCount": 41,
+          "faceNormal": [
+            0,
+            0,
+            -1
+          ]
+        },
+        {
+          "downwardFaceIndex": 16,
+          "faceCount": 18,
+          "faceNormal": [
+            0,
+            0,
+            -1
+          ]
+        },
+        {
+          "downwardFaceIndex": 16,
+          "faceCount": 18,
+          "faceNormal": [
+            0,
+            0,
+            -1
+          ]
+        },
+        {
+          "downwardFaceIndex": 2,
+          "faceCount": 7,
+          "faceNormal": [
+            0,
+            0,
+            -1
+          ]
+        },
+        {
+          "downwardFaceIndex": 2,
+          "faceCount": 7,
+          "faceNormal": [
+            0,
+            0,
+            -1
+          ]
+        },
+        {
+          "downwardFaceIndex": 4,
+          "faceCount": 6,
+          "faceNormal": [
+            0,
+            0,
+            -1
+          ]
+        },
+        {
+          "downwardFaceIndex": 4,
+          "faceCount": 6,
+          "faceNormal": [
+            0,
+            0,
+            -1
+          ]
+        },
+        {
+          "downwardFaceIndex": 13,
+          "faceCount": 14,
+          "faceNormal": [
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "downwardFaceIndex": 3,
+          "faceCount": 41,
+          "faceNormal": [
+            0,
+            0,
+            -1
+          ]
+        },
+        {
+          "downwardFaceIndex": 16,
+          "faceCount": 18,
+          "faceNormal": [
+            0,
+            0,
+            -1
+          ]
+        },
+        {
+          "downwardFaceIndex": 16,
+          "faceCount": 18,
+          "faceNormal": [
+            0,
+            0,
+            -1
+          ]
+        },
+        {
+          "downwardFaceIndex": 2,
+          "faceCount": 7,
+          "faceNormal": [
+            0,
+            0,
+            -1
+          ]
+        },
+        {
+          "downwardFaceIndex": 2,
+          "faceCount": 7,
+          "faceNormal": [
+            0,
+            0,
+            -1
+          ]
+        },
+        {
+          "downwardFaceIndex": 4,
+          "faceCount": 6,
+          "faceNormal": [
+            0,
+            0,
+            -1
+          ]
+        },
+        {
+          "downwardFaceIndex": 4,
+          "faceCount": 6,
+          "faceNormal": [
+            0,
+            0,
+            -1
+          ]
+        },
+        {
+          "downwardFaceIndex": 13,
+          "faceCount": 14,
+          "faceNormal": [
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "downwardFaceIndex": 3,
+          "faceCount": 41,
+          "faceNormal": [
+            0,
+            0,
+            -1
+          ]
+        },
+        {
+          "downwardFaceIndex": 16,
+          "faceCount": 18,
+          "faceNormal": [
+            0,
+            0,
+            -1
+          ]
+        },
+        {
+          "downwardFaceIndex": 16,
+          "faceCount": 18,
+          "faceNormal": [
+            0,
+            0,
+            -1
+          ]
+        },
+        {
+          "downwardFaceIndex": 2,
+          "faceCount": 7,
+          "faceNormal": [
+            0,
+            0,
+            -1
+          ]
+        },
+        {
+          "downwardFaceIndex": 2,
+          "faceCount": 7,
+          "faceNormal": [
+            0,
+            0,
+            -1
+          ]
+        },
+        {
+          "downwardFaceIndex": 4,
+          "faceCount": 6,
+          "faceNormal": [
+            0,
+            0,
+            -1
+          ]
+        },
+        {
+          "downwardFaceIndex": 4,
+          "faceCount": 6,
+          "faceNormal": [
+            0,
+            0,
+            -1
+          ]
+        },
+        {
+          "downwardFaceIndex": 13,
+          "faceCount": 14,
+          "faceNormal": [
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "downwardFaceIndex": 3,
+          "faceCount": 41,
+          "faceNormal": [
+            0,
+            0,
+            -1
+          ]
+        },
+        {
+          "downwardFaceIndex": 16,
+          "faceCount": 18,
+          "faceNormal": [
+            0,
+            0,
+            -1
+          ]
+        },
+        {
+          "downwardFaceIndex": 16,
+          "faceCount": 18,
+          "faceNormal": [
+            0,
+            0,
+            -1
+          ]
+        },
+        {
+          "downwardFaceIndex": 2,
+          "faceCount": 7,
+          "faceNormal": [
+            0,
+            0,
+            -1
+          ]
+        },
+        {
+          "downwardFaceIndex": 2,
+          "faceCount": 7,
+          "faceNormal": [
+            0,
+            0,
+            -1
+          ]
+        },
+        {
+          "downwardFaceIndex": 4,
+          "faceCount": 6,
+          "faceNormal": [
+            0,
+            0,
+            -1
+          ]
+        },
+        {
+          "downwardFaceIndex": 4,
+          "faceCount": 6,
+          "faceNormal": [
+            0,
+            0,
+            -1
+          ]
+        },
+        {
+          "downwardFaceIndex": 13,
+          "faceCount": 14,
+          "faceNormal": [
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "downwardFaceIndex": 3,
+          "faceCount": 41,
+          "faceNormal": [
+            0,
+            0,
+            -1
+          ]
+        },
+        {
+          "downwardFaceIndex": 34,
+          "faceCount": 36,
+          "faceNormal": [
+            0,
+            0,
+            -1
+          ]
+        },
+        {
+          "downwardFaceIndex": 2,
+          "faceCount": 7,
+          "faceNormal": [
+            0,
+            0,
+            -1
+          ]
+        },
+        {
+          "downwardFaceIndex": 2,
+          "faceCount": 7,
+          "faceNormal": [
+            0,
+            0,
+            -1
+          ]
+        },
+        {
+          "downwardFaceIndex": 4,
+          "faceCount": 6,
+          "faceNormal": [
+            0,
+            0,
+            -1
+          ]
+        },
+        {
+          "downwardFaceIndex": 4,
+          "faceCount": 6,
+          "faceNormal": [
+            0,
+            0,
+            -1
+          ]
+        },
+        {
+          "downwardFaceIndex": 13,
+          "faceCount": 14,
+          "faceNormal": [
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "downwardFaceIndex": 3,
+          "faceCount": 41,
+          "faceNormal": [
+            0,
+            0,
+            -1
+          ]
+        },
+        {
+          "downwardFaceIndex": 34,
+          "faceCount": 36,
+          "faceNormal": [
+            0,
+            0,
+            -1
+          ]
+        },
+        {
+          "downwardFaceIndex": 2,
+          "faceCount": 7,
+          "faceNormal": [
+            0,
+            0,
+            -1
+          ]
+        },
+        {
+          "downwardFaceIndex": 2,
+          "faceCount": 7,
+          "faceNormal": [
+            0,
+            0,
+            -1
+          ]
+        },
+        {
+          "downwardFaceIndex": 4,
+          "faceCount": 6,
+          "faceNormal": [
+            0,
+            0,
+            -1
+          ]
+        },
+        {
+          "downwardFaceIndex": 4,
+          "faceCount": 6,
+          "faceNormal": [
+            0,
+            0,
+            -1
+          ]
+        },
+        {
+          "downwardFaceIndex": 7,
+          "faceCount": 9,
+          "faceNormal": [
+            0,
+            0,
+            -1.0000000000000002
+          ]
+        },
+        {
+          "downwardFaceIndex": 0,
+          "faceCount": 5,
+          "faceNormal": [
+            -0.882947592858927,
+            0.4694715627858909,
+            -1.1102230246251595e-16
+          ]
+        },
+        {
+          "downwardFaceIndex": 7,
+          "faceCount": 9,
+          "faceNormal": [
+            0,
+            0,
+            -1.0000000000000002
+          ]
+        },
+        {
+          "downwardFaceIndex": 0,
+          "faceCount": 5,
+          "faceNormal": [
+            0.882947592858927,
+            0.46947156278589103,
+            1.1093356479670479e-31
+          ]
+        },
+        {
+          "downwardFaceIndex": 1,
+          "faceCount": 3,
+          "faceNormal": [
+            -0.8829475928589268,
+            0.4694715627858911,
+            6.716898426326977e-15
+          ]
+        },
+        {
+          "downwardFaceIndex": 7,
+          "faceCount": 9,
+          "faceNormal": [
+            0,
+            0,
+            -1.0000000000000002
+          ]
+        },
+        {
+          "downwardFaceIndex": 0,
+          "faceCount": 5,
+          "faceNormal": [
+            -0.882947592858927,
+            0.4694715627858909,
+            -1.1102230246251595e-16
+          ]
+        },
+        {
+          "downwardFaceIndex": 7,
+          "faceCount": 9,
+          "faceNormal": [
+            0,
+            0,
+            -1.0000000000000002
+          ]
+        },
+        {
+          "downwardFaceIndex": 0,
+          "faceCount": 5,
+          "faceNormal": [
+            0.882947592858927,
+            0.46947156278589103,
+            1.1093356479670479e-31
+          ]
+        },
+        {
+          "downwardFaceIndex": 1,
+          "faceCount": 3,
+          "faceNormal": [
+            -0.8829475928589268,
+            0.4694715627858911,
+            6.716898426326977e-15
+          ]
+        },
+        {
+          "downwardFaceIndex": 7,
+          "faceCount": 9,
+          "faceNormal": [
+            0,
+            0,
+            -1
+          ]
+        },
+        {
+          "downwardFaceIndex": 0,
+          "faceCount": 5,
+          "faceNormal": [
+            -0.8829475928589269,
+            0.46947156278589086,
+            -1.2408778163351645e-16
+          ]
+        },
+        {
+          "downwardFaceIndex": 7,
+          "faceCount": 9,
+          "faceNormal": [
+            0,
+            0,
+            -1
+          ]
+        },
+        {
+          "downwardFaceIndex": 0,
+          "faceCount": 5,
+          "faceNormal": [
+            0.882947592858927,
+            0.469471562785891,
+            -2.6120601672732424e-16
+          ]
+        },
+        {
+          "downwardFaceIndex": 1,
+          "faceCount": 3,
+          "faceNormal": [
+            -0.8829475928589268,
+            0.4694715627858911,
+            6.716898426326977e-15
+          ]
+        },
+        {
+          "downwardFaceIndex": 7,
+          "faceCount": 9,
+          "faceNormal": [
+            0,
+            0,
+            -1.0000000000000002
+          ]
+        },
+        {
+          "downwardFaceIndex": 0,
+          "faceCount": 5,
+          "faceNormal": [
+            -0.46947156278589103,
+            -0.882947592858927,
+            2.2204460492503123e-16
+          ]
+        },
+        {
+          "downwardFaceIndex": 7,
+          "faceCount": 9,
+          "faceNormal": [
+            0,
+            0,
+            -1.0000000000000002
+          ]
+        },
+        {
+          "downwardFaceIndex": 0,
+          "faceCount": 5,
+          "faceNormal": [
+            -0.469471562785891,
+            0.882947592858927,
+            3.944304526105059e-31
+          ]
+        },
+        {
+          "downwardFaceIndex": 1,
+          "faceCount": 3,
+          "faceNormal": [
+            -0.4694715627858912,
+            -0.8829475928589268,
+            6.716898426326977e-15
+          ]
+        },
+        {
+          "downwardFaceIndex": 7,
+          "faceCount": 9,
+          "faceNormal": [
+            0,
+            0,
+            -1.0000000000000002
+          ]
+        },
+        {
+          "downwardFaceIndex": 0,
+          "faceCount": 5,
+          "faceNormal": [
+            -0.46947156278589103,
+            -0.882947592858927,
+            2.2204460492503123e-16
+          ]
+        },
+        {
+          "downwardFaceIndex": 7,
+          "faceCount": 9,
+          "faceNormal": [
+            0,
+            0,
+            -1.0000000000000002
+          ]
+        },
+        {
+          "downwardFaceIndex": 0,
+          "faceCount": 5,
+          "faceNormal": [
+            -0.469471562785891,
+            0.882947592858927,
+            3.944304526105059e-31
+          ]
+        },
+        {
+          "downwardFaceIndex": 1,
+          "faceCount": 3,
+          "faceNormal": [
+            -0.4694715627858912,
+            -0.8829475928589268,
+            6.716898426326977e-15
+          ]
+        },
+        {
+          "downwardFaceIndex": 0,
+          "faceCount": 5,
+          "faceNormal": [
+            0.8829475928589269,
+            -0.46947156278589103,
+            -1.1102230246251595e-16
+          ]
+        },
+        {
+          "downwardFaceIndex": 0,
+          "faceCount": 5,
+          "faceNormal": [
+            -0.8829475928589271,
+            -0.4694715627858909,
+            1.078520768856852e-31
+          ]
+        },
+        {
+          "downwardFaceIndex": 1,
+          "faceCount": 3,
+          "faceNormal": [
+            0.8829475928589267,
+            -0.4694715627858912,
+            6.716898426326977e-15
+          ]
+        },
+        {
+          "downwardFaceIndex": 0,
+          "faceCount": 5,
+          "faceNormal": [
+            0.8829475928589269,
+            -0.46947156278589103,
+            -1.1102230246251595e-16
+          ]
+        },
+        {
+          "downwardFaceIndex": 0,
+          "faceCount": 5,
+          "faceNormal": [
+            -0.8829475928589271,
+            -0.4694715627858909,
+            1.078520768856852e-31
+          ]
+        },
+        {
+          "downwardFaceIndex": 1,
+          "faceCount": 3,
+          "faceNormal": [
+            0.8829475928589267,
+            -0.4694715627858912,
+            6.716898426326977e-15
+          ]
+        },
+        {
+          "downwardFaceIndex": 0,
+          "faceCount": 5,
+          "faceNormal": [
+            0.882947592858927,
+            -0.46947156278589103,
+            -2.4817556326703296e-16
+          ]
+        },
+        {
+          "downwardFaceIndex": 0,
+          "faceCount": 5,
+          "faceNormal": [
+            -0.882947592858927,
+            -0.46947156278589075,
+            -1.371182350938077e-16
+          ]
+        },
+        {
+          "downwardFaceIndex": 1,
+          "faceCount": 3,
+          "faceNormal": [
+            0.8829475928589267,
+            -0.4694715627858912,
+            6.716898426326977e-15
+          ]
+        },
+        {
+          "downwardFaceIndex": 0,
+          "faceCount": 5,
+          "faceNormal": [
+            -0.46947156278589103,
+            -0.882947592858927,
+            2.2204460492503123e-16
+          ]
+        },
+        {
+          "downwardFaceIndex": 0,
+          "faceCount": 5,
+          "faceNormal": [
+            -0.469471562785891,
+            0.882947592858927,
+            3.944304526105059e-31
+          ]
+        },
+        {
+          "downwardFaceIndex": 1,
+          "faceCount": 3,
+          "faceNormal": [
+            -0.4694715627858912,
+            -0.8829475928589268,
+            6.716898426326977e-15
+          ]
+        },
+        {
+          "downwardFaceIndex": 0,
+          "faceCount": 5,
+          "faceNormal": [
+            -0.46947156278589103,
+            -0.882947592858927,
+            2.2204460492503123e-16
+          ]
+        },
+        {
+          "downwardFaceIndex": 0,
+          "faceCount": 5,
+          "faceNormal": [
+            -0.469471562785891,
+            0.882947592858927,
+            3.944304526105059e-31
+          ]
+        },
+        {
+          "downwardFaceIndex": 1,
+          "faceCount": 3,
+          "faceNormal": [
+            -0.4694715627858912,
+            -0.8829475928589268,
+            6.716898426326977e-15
+          ]
+        },
+        {
+          "downwardFaceIndex": 7,
+          "faceCount": 9,
+          "faceNormal": [
+            0,
+            0,
+            -1.0000000000000002
+          ]
+        },
+        {
+          "downwardFaceIndex": 7,
+          "faceCount": 9,
+          "faceNormal": [
+            0,
+            0,
+            -1.0000000000000004
+          ]
+        },
+        {
+          "downwardFaceIndex": 7,
+          "faceCount": 9,
+          "faceNormal": [
+            0,
+            0,
+            -1.0000000000000002
+          ]
+        },
+        {
+          "downwardFaceIndex": 7,
+          "faceCount": 9,
+          "faceNormal": [
+            0,
+            0,
+            -1.0000000000000004
+          ]
+        },
+        {
+          "downwardFaceIndex": 7,
+          "faceCount": 9,
+          "faceNormal": [
+            0,
+            0,
+            -1
+          ]
+        },
+        {
+          "downwardFaceIndex": 7,
+          "faceCount": 9,
+          "faceNormal": [
+            0,
+            0,
+            -1
+          ]
+        },
+        {
+          "downwardFaceIndex": 7,
+          "faceCount": 9,
+          "faceNormal": [
+            0,
+            0,
+            -1.0000000000000002
+          ]
+        },
+        {
+          "downwardFaceIndex": 7,
+          "faceCount": 9,
+          "faceNormal": [
+            0,
+            0,
+            -1.0000000000000002
+          ]
+        },
+        {
+          "downwardFaceIndex": 7,
+          "faceCount": 9,
+          "faceNormal": [
+            0,
+            0,
+            -1.0000000000000002
+          ]
+        },
+        {
+          "downwardFaceIndex": 7,
+          "faceCount": 9,
+          "faceNormal": [
+            0,
+            0,
+            -1.0000000000000002
+          ]
+        },
+        {
+          "downwardFaceIndex": 6,
+          "faceCount": 12,
+          "faceNormal": [
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "downwardFaceIndex": 6,
+          "faceCount": 12,
+          "faceNormal": [
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "downwardFaceIndex": 6,
+          "faceCount": 12,
+          "faceNormal": [
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "downwardFaceIndex": 6,
+          "faceCount": 12,
+          "faceNormal": [
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "downwardFaceIndex": 6,
+          "faceCount": 12,
+          "faceNormal": [
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "downwardFaceIndex": 6,
+          "faceCount": 12,
+          "faceNormal": [
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "downwardFaceIndex": 6,
+          "faceCount": 12,
+          "faceNormal": [
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "downwardFaceIndex": 6,
+          "faceCount": 12,
+          "faceNormal": [
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "downwardFaceIndex": 6,
+          "faceCount": 12,
+          "faceNormal": [
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "downwardFaceIndex": 6,
+          "faceCount": 12,
+          "faceNormal": [
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "downwardFaceIndex": 6,
+          "faceCount": 12,
+          "faceNormal": [
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "downwardFaceIndex": 6,
+          "faceCount": 12,
+          "faceNormal": [
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "downwardFaceIndex": 6,
+          "faceCount": 12,
+          "faceNormal": [
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "downwardFaceIndex": 6,
+          "faceCount": 12,
+          "faceNormal": [
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "downwardFaceIndex": 6,
+          "faceCount": 12,
+          "faceNormal": [
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "downwardFaceIndex": 6,
+          "faceCount": 12,
+          "faceNormal": [
+            0,
+            0,
+            1
+          ]
         }
       ],
-      "orientationsForHashed": 8
+      "orientationsForHashed": 136
     },
     {
       "atomType": "ExtractTag",
@@ -880,8 +2032,8 @@
     },
     {
       "atomType": "Molecule",
-      "x": 0.3413,
-      "y": 0.0808,
+      "x": 0.3552,
+      "y": 0.1445,
       "uniqueID": "id-197",
       "name": "Sides",
       "ioValues": [
@@ -11685,6 +12837,10 @@
         {
           "name": "Shape7",
           "ioValue": "__GEOMETRY_INPUT__"
+        },
+        {
+          "name": "Shape8",
+          "ioValue": "__GEOMETRY_INPUT__"
         }
       ]
     },
@@ -13084,8 +14240,8 @@
     },
     {
       "atomType": "Move",
-      "x": 0.6131,
-      "y": 0.8782,
+      "x": 0.6164,
+      "y": 0.864,
       "uniqueID": "id-4777",
       "ioValues": [
         {
@@ -14315,6 +15471,11 @@
       "ap2Name": "number or geometry",
       "ap1ID": "id-4771",
       "ap2ID": "id-2"
+    },
+    {
+      "ap2Name": "Shape7",
+      "ap1ID": "id-4777",
+      "ap2ID": "id-323"
     },
     {
       "ap2Name": "Shape 4",
