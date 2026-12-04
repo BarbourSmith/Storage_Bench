@@ -50,7 +50,7 @@
       ],
       "orientations": [
         {
-          "downwardFaceIndex": 14,
+          "downwardFaceIndex": 12,
           "faceCount": 35,
           "faceNormal": [
             -1,
@@ -86,8 +86,8 @@
           ]
         },
         {
-          "downwardFaceIndex": 4,
-          "faceCount": 6,
+          "downwardFaceIndex": 10,
+          "faceCount": 12,
           "faceNormal": [
             0,
             1,
@@ -120,1161 +120,9 @@
             -0.0697564737441253,
             -0.9975640502598242
           ]
-        },
-        {
-          "downwardFaceIndex": 13,
-          "faceCount": 14,
-          "faceNormal": [
-            0,
-            0,
-            1
-          ]
-        },
-        {
-          "downwardFaceIndex": 3,
-          "faceCount": 41,
-          "faceNormal": [
-            0,
-            0,
-            -1
-          ]
-        },
-        {
-          "downwardFaceIndex": 16,
-          "faceCount": 18,
-          "faceNormal": [
-            0,
-            0,
-            -1
-          ]
-        },
-        {
-          "downwardFaceIndex": 16,
-          "faceCount": 18,
-          "faceNormal": [
-            0,
-            0,
-            -1
-          ]
-        },
-        {
-          "downwardFaceIndex": 2,
-          "faceCount": 7,
-          "faceNormal": [
-            0,
-            0,
-            -1
-          ]
-        },
-        {
-          "downwardFaceIndex": 2,
-          "faceCount": 7,
-          "faceNormal": [
-            0,
-            0,
-            -1
-          ]
-        },
-        {
-          "downwardFaceIndex": 4,
-          "faceCount": 6,
-          "faceNormal": [
-            0,
-            0,
-            -1
-          ]
-        },
-        {
-          "downwardFaceIndex": 4,
-          "faceCount": 6,
-          "faceNormal": [
-            0,
-            0,
-            -1
-          ]
-        },
-        {
-          "downwardFaceIndex": 13,
-          "faceCount": 14,
-          "faceNormal": [
-            0,
-            0,
-            1
-          ]
-        },
-        {
-          "downwardFaceIndex": 3,
-          "faceCount": 41,
-          "faceNormal": [
-            0,
-            0,
-            -1
-          ]
-        },
-        {
-          "downwardFaceIndex": 16,
-          "faceCount": 18,
-          "faceNormal": [
-            0,
-            0,
-            -1
-          ]
-        },
-        {
-          "downwardFaceIndex": 16,
-          "faceCount": 18,
-          "faceNormal": [
-            0,
-            0,
-            -1
-          ]
-        },
-        {
-          "downwardFaceIndex": 2,
-          "faceCount": 7,
-          "faceNormal": [
-            0,
-            0,
-            -1
-          ]
-        },
-        {
-          "downwardFaceIndex": 2,
-          "faceCount": 7,
-          "faceNormal": [
-            0,
-            0,
-            -1
-          ]
-        },
-        {
-          "downwardFaceIndex": 4,
-          "faceCount": 6,
-          "faceNormal": [
-            0,
-            0,
-            -1
-          ]
-        },
-        {
-          "downwardFaceIndex": 4,
-          "faceCount": 6,
-          "faceNormal": [
-            0,
-            0,
-            -1
-          ]
-        },
-        {
-          "downwardFaceIndex": 13,
-          "faceCount": 14,
-          "faceNormal": [
-            0,
-            0,
-            1
-          ]
-        },
-        {
-          "downwardFaceIndex": 3,
-          "faceCount": 41,
-          "faceNormal": [
-            0,
-            0,
-            -1
-          ]
-        },
-        {
-          "downwardFaceIndex": 16,
-          "faceCount": 18,
-          "faceNormal": [
-            0,
-            0,
-            -1
-          ]
-        },
-        {
-          "downwardFaceIndex": 16,
-          "faceCount": 18,
-          "faceNormal": [
-            0,
-            0,
-            -1
-          ]
-        },
-        {
-          "downwardFaceIndex": 2,
-          "faceCount": 7,
-          "faceNormal": [
-            0,
-            0,
-            -1
-          ]
-        },
-        {
-          "downwardFaceIndex": 2,
-          "faceCount": 7,
-          "faceNormal": [
-            0,
-            0,
-            -1
-          ]
-        },
-        {
-          "downwardFaceIndex": 4,
-          "faceCount": 6,
-          "faceNormal": [
-            0,
-            0,
-            -1
-          ]
-        },
-        {
-          "downwardFaceIndex": 4,
-          "faceCount": 6,
-          "faceNormal": [
-            0,
-            0,
-            -1
-          ]
-        },
-        {
-          "downwardFaceIndex": 13,
-          "faceCount": 14,
-          "faceNormal": [
-            0,
-            0,
-            1
-          ]
-        },
-        {
-          "downwardFaceIndex": 3,
-          "faceCount": 41,
-          "faceNormal": [
-            0,
-            0,
-            -1
-          ]
-        },
-        {
-          "downwardFaceIndex": 16,
-          "faceCount": 18,
-          "faceNormal": [
-            0,
-            0,
-            -1
-          ]
-        },
-        {
-          "downwardFaceIndex": 16,
-          "faceCount": 18,
-          "faceNormal": [
-            0,
-            0,
-            -1
-          ]
-        },
-        {
-          "downwardFaceIndex": 2,
-          "faceCount": 7,
-          "faceNormal": [
-            0,
-            0,
-            -1
-          ]
-        },
-        {
-          "downwardFaceIndex": 2,
-          "faceCount": 7,
-          "faceNormal": [
-            0,
-            0,
-            -1
-          ]
-        },
-        {
-          "downwardFaceIndex": 4,
-          "faceCount": 6,
-          "faceNormal": [
-            0,
-            0,
-            -1
-          ]
-        },
-        {
-          "downwardFaceIndex": 4,
-          "faceCount": 6,
-          "faceNormal": [
-            0,
-            0,
-            -1
-          ]
-        },
-        {
-          "downwardFaceIndex": 13,
-          "faceCount": 14,
-          "faceNormal": [
-            0,
-            0,
-            1
-          ]
-        },
-        {
-          "downwardFaceIndex": 3,
-          "faceCount": 41,
-          "faceNormal": [
-            0,
-            0,
-            -1
-          ]
-        },
-        {
-          "downwardFaceIndex": 16,
-          "faceCount": 18,
-          "faceNormal": [
-            0,
-            0,
-            -1
-          ]
-        },
-        {
-          "downwardFaceIndex": 16,
-          "faceCount": 18,
-          "faceNormal": [
-            0,
-            0,
-            -1
-          ]
-        },
-        {
-          "downwardFaceIndex": 2,
-          "faceCount": 7,
-          "faceNormal": [
-            0,
-            0,
-            -1
-          ]
-        },
-        {
-          "downwardFaceIndex": 2,
-          "faceCount": 7,
-          "faceNormal": [
-            0,
-            0,
-            -1
-          ]
-        },
-        {
-          "downwardFaceIndex": 4,
-          "faceCount": 6,
-          "faceNormal": [
-            0,
-            0,
-            -1
-          ]
-        },
-        {
-          "downwardFaceIndex": 4,
-          "faceCount": 6,
-          "faceNormal": [
-            0,
-            0,
-            -1
-          ]
-        },
-        {
-          "downwardFaceIndex": 13,
-          "faceCount": 14,
-          "faceNormal": [
-            0,
-            0,
-            1
-          ]
-        },
-        {
-          "downwardFaceIndex": 3,
-          "faceCount": 41,
-          "faceNormal": [
-            0,
-            0,
-            -1
-          ]
-        },
-        {
-          "downwardFaceIndex": 16,
-          "faceCount": 18,
-          "faceNormal": [
-            0,
-            0,
-            -1
-          ]
-        },
-        {
-          "downwardFaceIndex": 16,
-          "faceCount": 18,
-          "faceNormal": [
-            0,
-            0,
-            -1
-          ]
-        },
-        {
-          "downwardFaceIndex": 2,
-          "faceCount": 7,
-          "faceNormal": [
-            0,
-            0,
-            -1
-          ]
-        },
-        {
-          "downwardFaceIndex": 2,
-          "faceCount": 7,
-          "faceNormal": [
-            0,
-            0,
-            -1
-          ]
-        },
-        {
-          "downwardFaceIndex": 4,
-          "faceCount": 6,
-          "faceNormal": [
-            0,
-            0,
-            -1
-          ]
-        },
-        {
-          "downwardFaceIndex": 4,
-          "faceCount": 6,
-          "faceNormal": [
-            0,
-            0,
-            -1
-          ]
-        },
-        {
-          "downwardFaceIndex": 13,
-          "faceCount": 14,
-          "faceNormal": [
-            0,
-            0,
-            1
-          ]
-        },
-        {
-          "downwardFaceIndex": 3,
-          "faceCount": 41,
-          "faceNormal": [
-            0,
-            0,
-            -1
-          ]
-        },
-        {
-          "downwardFaceIndex": 34,
-          "faceCount": 36,
-          "faceNormal": [
-            0,
-            0,
-            -1
-          ]
-        },
-        {
-          "downwardFaceIndex": 2,
-          "faceCount": 7,
-          "faceNormal": [
-            0,
-            0,
-            -1
-          ]
-        },
-        {
-          "downwardFaceIndex": 2,
-          "faceCount": 7,
-          "faceNormal": [
-            0,
-            0,
-            -1
-          ]
-        },
-        {
-          "downwardFaceIndex": 4,
-          "faceCount": 6,
-          "faceNormal": [
-            0,
-            0,
-            -1
-          ]
-        },
-        {
-          "downwardFaceIndex": 4,
-          "faceCount": 6,
-          "faceNormal": [
-            0,
-            0,
-            -1
-          ]
-        },
-        {
-          "downwardFaceIndex": 13,
-          "faceCount": 14,
-          "faceNormal": [
-            0,
-            0,
-            1
-          ]
-        },
-        {
-          "downwardFaceIndex": 3,
-          "faceCount": 41,
-          "faceNormal": [
-            0,
-            0,
-            -1
-          ]
-        },
-        {
-          "downwardFaceIndex": 34,
-          "faceCount": 36,
-          "faceNormal": [
-            0,
-            0,
-            -1
-          ]
-        },
-        {
-          "downwardFaceIndex": 2,
-          "faceCount": 7,
-          "faceNormal": [
-            0,
-            0,
-            -1
-          ]
-        },
-        {
-          "downwardFaceIndex": 2,
-          "faceCount": 7,
-          "faceNormal": [
-            0,
-            0,
-            -1
-          ]
-        },
-        {
-          "downwardFaceIndex": 4,
-          "faceCount": 6,
-          "faceNormal": [
-            0,
-            0,
-            -1
-          ]
-        },
-        {
-          "downwardFaceIndex": 4,
-          "faceCount": 6,
-          "faceNormal": [
-            0,
-            0,
-            -1
-          ]
-        },
-        {
-          "downwardFaceIndex": 7,
-          "faceCount": 9,
-          "faceNormal": [
-            0,
-            0,
-            -1.0000000000000002
-          ]
-        },
-        {
-          "downwardFaceIndex": 0,
-          "faceCount": 5,
-          "faceNormal": [
-            -0.882947592858927,
-            0.4694715627858909,
-            -1.1102230246251595e-16
-          ]
-        },
-        {
-          "downwardFaceIndex": 7,
-          "faceCount": 9,
-          "faceNormal": [
-            0,
-            0,
-            -1.0000000000000002
-          ]
-        },
-        {
-          "downwardFaceIndex": 0,
-          "faceCount": 5,
-          "faceNormal": [
-            0.882947592858927,
-            0.46947156278589103,
-            1.1093356479670479e-31
-          ]
-        },
-        {
-          "downwardFaceIndex": 1,
-          "faceCount": 3,
-          "faceNormal": [
-            -0.8829475928589268,
-            0.4694715627858911,
-            6.716898426326977e-15
-          ]
-        },
-        {
-          "downwardFaceIndex": 7,
-          "faceCount": 9,
-          "faceNormal": [
-            0,
-            0,
-            -1.0000000000000002
-          ]
-        },
-        {
-          "downwardFaceIndex": 0,
-          "faceCount": 5,
-          "faceNormal": [
-            -0.882947592858927,
-            0.4694715627858909,
-            -1.1102230246251595e-16
-          ]
-        },
-        {
-          "downwardFaceIndex": 7,
-          "faceCount": 9,
-          "faceNormal": [
-            0,
-            0,
-            -1.0000000000000002
-          ]
-        },
-        {
-          "downwardFaceIndex": 0,
-          "faceCount": 5,
-          "faceNormal": [
-            0.882947592858927,
-            0.46947156278589103,
-            1.1093356479670479e-31
-          ]
-        },
-        {
-          "downwardFaceIndex": 1,
-          "faceCount": 3,
-          "faceNormal": [
-            -0.8829475928589268,
-            0.4694715627858911,
-            6.716898426326977e-15
-          ]
-        },
-        {
-          "downwardFaceIndex": 7,
-          "faceCount": 9,
-          "faceNormal": [
-            0,
-            0,
-            -1
-          ]
-        },
-        {
-          "downwardFaceIndex": 0,
-          "faceCount": 5,
-          "faceNormal": [
-            -0.8829475928589269,
-            0.46947156278589086,
-            -1.2408778163351645e-16
-          ]
-        },
-        {
-          "downwardFaceIndex": 7,
-          "faceCount": 9,
-          "faceNormal": [
-            0,
-            0,
-            -1
-          ]
-        },
-        {
-          "downwardFaceIndex": 0,
-          "faceCount": 5,
-          "faceNormal": [
-            0.882947592858927,
-            0.469471562785891,
-            -2.6120601672732424e-16
-          ]
-        },
-        {
-          "downwardFaceIndex": 1,
-          "faceCount": 3,
-          "faceNormal": [
-            -0.8829475928589268,
-            0.4694715627858911,
-            6.716898426326977e-15
-          ]
-        },
-        {
-          "downwardFaceIndex": 7,
-          "faceCount": 9,
-          "faceNormal": [
-            0,
-            0,
-            -1.0000000000000002
-          ]
-        },
-        {
-          "downwardFaceIndex": 0,
-          "faceCount": 5,
-          "faceNormal": [
-            -0.46947156278589103,
-            -0.882947592858927,
-            2.2204460492503123e-16
-          ]
-        },
-        {
-          "downwardFaceIndex": 7,
-          "faceCount": 9,
-          "faceNormal": [
-            0,
-            0,
-            -1.0000000000000002
-          ]
-        },
-        {
-          "downwardFaceIndex": 0,
-          "faceCount": 5,
-          "faceNormal": [
-            -0.469471562785891,
-            0.882947592858927,
-            3.944304526105059e-31
-          ]
-        },
-        {
-          "downwardFaceIndex": 1,
-          "faceCount": 3,
-          "faceNormal": [
-            -0.4694715627858912,
-            -0.8829475928589268,
-            6.716898426326977e-15
-          ]
-        },
-        {
-          "downwardFaceIndex": 7,
-          "faceCount": 9,
-          "faceNormal": [
-            0,
-            0,
-            -1.0000000000000002
-          ]
-        },
-        {
-          "downwardFaceIndex": 0,
-          "faceCount": 5,
-          "faceNormal": [
-            -0.46947156278589103,
-            -0.882947592858927,
-            2.2204460492503123e-16
-          ]
-        },
-        {
-          "downwardFaceIndex": 7,
-          "faceCount": 9,
-          "faceNormal": [
-            0,
-            0,
-            -1.0000000000000002
-          ]
-        },
-        {
-          "downwardFaceIndex": 0,
-          "faceCount": 5,
-          "faceNormal": [
-            -0.469471562785891,
-            0.882947592858927,
-            3.944304526105059e-31
-          ]
-        },
-        {
-          "downwardFaceIndex": 1,
-          "faceCount": 3,
-          "faceNormal": [
-            -0.4694715627858912,
-            -0.8829475928589268,
-            6.716898426326977e-15
-          ]
-        },
-        {
-          "downwardFaceIndex": 0,
-          "faceCount": 5,
-          "faceNormal": [
-            0.8829475928589269,
-            -0.46947156278589103,
-            -1.1102230246251595e-16
-          ]
-        },
-        {
-          "downwardFaceIndex": 0,
-          "faceCount": 5,
-          "faceNormal": [
-            -0.8829475928589271,
-            -0.4694715627858909,
-            1.078520768856852e-31
-          ]
-        },
-        {
-          "downwardFaceIndex": 1,
-          "faceCount": 3,
-          "faceNormal": [
-            0.8829475928589267,
-            -0.4694715627858912,
-            6.716898426326977e-15
-          ]
-        },
-        {
-          "downwardFaceIndex": 0,
-          "faceCount": 5,
-          "faceNormal": [
-            0.8829475928589269,
-            -0.46947156278589103,
-            -1.1102230246251595e-16
-          ]
-        },
-        {
-          "downwardFaceIndex": 0,
-          "faceCount": 5,
-          "faceNormal": [
-            -0.8829475928589271,
-            -0.4694715627858909,
-            1.078520768856852e-31
-          ]
-        },
-        {
-          "downwardFaceIndex": 1,
-          "faceCount": 3,
-          "faceNormal": [
-            0.8829475928589267,
-            -0.4694715627858912,
-            6.716898426326977e-15
-          ]
-        },
-        {
-          "downwardFaceIndex": 0,
-          "faceCount": 5,
-          "faceNormal": [
-            0.882947592858927,
-            -0.46947156278589103,
-            -2.4817556326703296e-16
-          ]
-        },
-        {
-          "downwardFaceIndex": 0,
-          "faceCount": 5,
-          "faceNormal": [
-            -0.882947592858927,
-            -0.46947156278589075,
-            -1.371182350938077e-16
-          ]
-        },
-        {
-          "downwardFaceIndex": 1,
-          "faceCount": 3,
-          "faceNormal": [
-            0.8829475928589267,
-            -0.4694715627858912,
-            6.716898426326977e-15
-          ]
-        },
-        {
-          "downwardFaceIndex": 0,
-          "faceCount": 5,
-          "faceNormal": [
-            -0.46947156278589103,
-            -0.882947592858927,
-            2.2204460492503123e-16
-          ]
-        },
-        {
-          "downwardFaceIndex": 0,
-          "faceCount": 5,
-          "faceNormal": [
-            -0.469471562785891,
-            0.882947592858927,
-            3.944304526105059e-31
-          ]
-        },
-        {
-          "downwardFaceIndex": 1,
-          "faceCount": 3,
-          "faceNormal": [
-            -0.4694715627858912,
-            -0.8829475928589268,
-            6.716898426326977e-15
-          ]
-        },
-        {
-          "downwardFaceIndex": 0,
-          "faceCount": 5,
-          "faceNormal": [
-            -0.46947156278589103,
-            -0.882947592858927,
-            2.2204460492503123e-16
-          ]
-        },
-        {
-          "downwardFaceIndex": 0,
-          "faceCount": 5,
-          "faceNormal": [
-            -0.469471562785891,
-            0.882947592858927,
-            3.944304526105059e-31
-          ]
-        },
-        {
-          "downwardFaceIndex": 1,
-          "faceCount": 3,
-          "faceNormal": [
-            -0.4694715627858912,
-            -0.8829475928589268,
-            6.716898426326977e-15
-          ]
-        },
-        {
-          "downwardFaceIndex": 7,
-          "faceCount": 9,
-          "faceNormal": [
-            0,
-            0,
-            -1.0000000000000002
-          ]
-        },
-        {
-          "downwardFaceIndex": 7,
-          "faceCount": 9,
-          "faceNormal": [
-            0,
-            0,
-            -1.0000000000000004
-          ]
-        },
-        {
-          "downwardFaceIndex": 7,
-          "faceCount": 9,
-          "faceNormal": [
-            0,
-            0,
-            -1.0000000000000002
-          ]
-        },
-        {
-          "downwardFaceIndex": 7,
-          "faceCount": 9,
-          "faceNormal": [
-            0,
-            0,
-            -1.0000000000000004
-          ]
-        },
-        {
-          "downwardFaceIndex": 7,
-          "faceCount": 9,
-          "faceNormal": [
-            0,
-            0,
-            -1
-          ]
-        },
-        {
-          "downwardFaceIndex": 7,
-          "faceCount": 9,
-          "faceNormal": [
-            0,
-            0,
-            -1
-          ]
-        },
-        {
-          "downwardFaceIndex": 7,
-          "faceCount": 9,
-          "faceNormal": [
-            0,
-            0,
-            -1.0000000000000002
-          ]
-        },
-        {
-          "downwardFaceIndex": 7,
-          "faceCount": 9,
-          "faceNormal": [
-            0,
-            0,
-            -1.0000000000000002
-          ]
-        },
-        {
-          "downwardFaceIndex": 7,
-          "faceCount": 9,
-          "faceNormal": [
-            0,
-            0,
-            -1.0000000000000002
-          ]
-        },
-        {
-          "downwardFaceIndex": 7,
-          "faceCount": 9,
-          "faceNormal": [
-            0,
-            0,
-            -1.0000000000000002
-          ]
-        },
-        {
-          "downwardFaceIndex": 6,
-          "faceCount": 12,
-          "faceNormal": [
-            0,
-            0,
-            1
-          ]
-        },
-        {
-          "downwardFaceIndex": 6,
-          "faceCount": 12,
-          "faceNormal": [
-            0,
-            0,
-            1
-          ]
-        },
-        {
-          "downwardFaceIndex": 6,
-          "faceCount": 12,
-          "faceNormal": [
-            0,
-            0,
-            1
-          ]
-        },
-        {
-          "downwardFaceIndex": 6,
-          "faceCount": 12,
-          "faceNormal": [
-            0,
-            0,
-            1
-          ]
-        },
-        {
-          "downwardFaceIndex": 6,
-          "faceCount": 12,
-          "faceNormal": [
-            0,
-            0,
-            1
-          ]
-        },
-        {
-          "downwardFaceIndex": 6,
-          "faceCount": 12,
-          "faceNormal": [
-            0,
-            0,
-            1
-          ]
-        },
-        {
-          "downwardFaceIndex": 6,
-          "faceCount": 12,
-          "faceNormal": [
-            0,
-            0,
-            1
-          ]
-        },
-        {
-          "downwardFaceIndex": 6,
-          "faceCount": 12,
-          "faceNormal": [
-            0,
-            0,
-            1
-          ]
-        },
-        {
-          "downwardFaceIndex": 6,
-          "faceCount": 12,
-          "faceNormal": [
-            0,
-            0,
-            1
-          ]
-        },
-        {
-          "downwardFaceIndex": 6,
-          "faceCount": 12,
-          "faceNormal": [
-            0,
-            0,
-            1
-          ]
-        },
-        {
-          "downwardFaceIndex": 6,
-          "faceCount": 12,
-          "faceNormal": [
-            0,
-            0,
-            1
-          ]
-        },
-        {
-          "downwardFaceIndex": 6,
-          "faceCount": 12,
-          "faceNormal": [
-            0,
-            0,
-            1
-          ]
-        },
-        {
-          "downwardFaceIndex": 6,
-          "faceCount": 12,
-          "faceNormal": [
-            0,
-            0,
-            1
-          ]
-        },
-        {
-          "downwardFaceIndex": 6,
-          "faceCount": 12,
-          "faceNormal": [
-            0,
-            0,
-            1
-          ]
-        },
-        {
-          "downwardFaceIndex": 6,
-          "faceCount": 12,
-          "faceNormal": [
-            0,
-            0,
-            1
-          ]
-        },
-        {
-          "downwardFaceIndex": 6,
-          "faceCount": 12,
-          "faceNormal": [
-            0,
-            0,
-            1
-          ]
         }
       ],
-      "orientationsForHashed": 136
+      "orientationsForHashed": 8
     },
     {
       "atomType": "ExtractTag",
@@ -12837,10 +11685,6 @@
         {
           "name": "Shape7",
           "ioValue": "__GEOMETRY_INPUT__"
-        },
-        {
-          "name": "Shape8",
-          "ioValue": "__GEOMETRY_INPUT__"
         }
       ]
     },
@@ -13933,8 +12777,8 @@
             },
             {
               "name": "Height",
-              "ioValue": 377.5949720096903,
-              "currentEquation": "18*25.4-Wood_Thickness*cos(Drain_Slope*pi/180)-(19*25.4-Back_Inset)*tan(Drain_Slope*pi/180)-2-Wood_Thickness-10"
+              "ioValue": 364.5949720096903,
+              "currentEquation": "18*25.4-Wood_Thickness*cos(Drain_Slope*pi/180)-(19*25.4-Back_Inset)*tan(Drain_Slope*pi/180)-2-Wood_Thickness-23"
             }
           ],
           "topLevel": false,
@@ -13999,7 +12843,7 @@
                 },
                 {
                   "name": "height",
-                  "ioValue": 377.5949720096903,
+                  "ioValue": 364.5949720096903,
                   "currentEquation": "Height"
                 }
               ]
@@ -14235,6 +13079,14 @@
         {
           "name": "Shape3",
           "ioValue": "__GEOMETRY_INPUT__"
+        },
+        {
+          "name": "Shape4",
+          "ioValue": "__GEOMETRY_INPUT__"
+        },
+        {
+          "name": "Shape5",
+          "ioValue": "__GEOMETRY_INPUT__"
         }
       ]
     },
@@ -14264,6 +13116,415 @@
           "currentEquation": "18"
         }
       ]
+    },
+    {
+      "atomType": "Molecule",
+      "x": 0.58,
+      "y": 0.45,
+      "uniqueID": "id-4815",
+      "name": "Lid Gutters",
+      "ioValues": [
+        {
+          "name": "Bench_Length",
+          "ioValue": 2133.6
+        },
+        {
+          "name": "Wood_Thickness",
+          "ioValue": 18
+        },
+        {
+          "name": "Drain_Slope",
+          "ioValue": 4
+        },
+        {
+          "name": "Back_Inset",
+          "ioValue": 30
+        }
+      ],
+      "topLevel": false,
+      "allAtoms": [
+        {
+          "atomType": "Output",
+          "x": 0.98,
+          "y": 0.5,
+          "uniqueID": "id-4817",
+          "ioValues": [
+            {
+              "name": "number or geometry",
+              "ioValue": "__GEOMETRY_INPUT__"
+            }
+          ]
+        },
+        {
+          "atomType": "Input",
+          "x": 0.0254,
+          "y": 0.1538,
+          "uniqueID": "id-4819",
+          "name": "Bench_Length",
+          "type": "number",
+          "options": []
+        },
+        {
+          "atomType": "Input",
+          "x": 0.0254,
+          "y": 0.2462,
+          "uniqueID": "id-4822",
+          "name": "Wood_Thickness",
+          "type": "number",
+          "options": []
+        },
+        {
+          "atomType": "Input",
+          "x": 0.0254,
+          "y": 0.3385,
+          "uniqueID": "id-4825",
+          "name": "Drain_Slope",
+          "type": "number",
+          "options": []
+        },
+        {
+          "atomType": "Input",
+          "x": 0.0254,
+          "y": 0.4308,
+          "uniqueID": "id-4828",
+          "name": "Back_Inset",
+          "type": "number",
+          "options": []
+        },
+        {
+          "atomType": "Molecule",
+          "x": 0.25,
+          "y": 0.35,
+          "uniqueID": "id-4831",
+          "name": "Gutter",
+          "ioValues": [
+            {
+              "name": "Length",
+              "ioValue": 452.9642201714535,
+              "currentEquation": "(19*25.4-Wood_Thickness-Back_Inset+16.5)/cos((Drain_Slope+1.2)*pi/180)"
+            }
+          ],
+          "topLevel": false,
+          "allAtoms": [
+            {
+              "atomType": "Output",
+              "x": 0.98,
+              "y": 0.5,
+              "uniqueID": "id-4833",
+              "ioValues": [
+                {
+                  "name": "number or geometry",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                }
+              ]
+            },
+            {
+              "atomType": "Input",
+              "x": 0.0254,
+              "y": 0.1538,
+              "uniqueID": "id-4835",
+              "name": "Length",
+              "type": "number",
+              "options": []
+            },
+            {
+              "atomType": "Rectangle",
+              "x": 0.2,
+              "y": 0.3,
+              "uniqueID": "id-4838",
+              "ioValues": [
+                {
+                  "name": "x length",
+                  "ioValue": 12.7
+                },
+                {
+                  "name": "y length",
+                  "ioValue": 12.7
+                }
+              ]
+            },
+            {
+              "atomType": "Rectangle",
+              "x": 0.2,
+              "y": 0.55,
+              "uniqueID": "id-4842",
+              "ioValues": [
+                {
+                  "name": "x length",
+                  "ioValue": 9.5
+                },
+                {
+                  "name": "y length",
+                  "ioValue": 12.7
+                }
+              ]
+            },
+            {
+              "atomType": "Move",
+              "x": 0.34,
+              "y": 0.55,
+              "uniqueID": "id-4846",
+              "ioValues": [
+                {
+                  "name": "geometry",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "xDist",
+                  "ioValue": 0
+                },
+                {
+                  "name": "yDist",
+                  "ioValue": 1.6
+                },
+                {
+                  "name": "zDist",
+                  "ioValue": 0
+                }
+              ]
+            },
+            {
+              "atomType": "Difference",
+              "x": 0.48,
+              "y": 0.4,
+              "uniqueID": "id-4852",
+              "ioValues": [
+                {
+                  "name": "retain",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "remove",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                }
+              ]
+            },
+            {
+              "atomType": "Extrude",
+              "x": 0.62,
+              "y": 0.4,
+              "uniqueID": "id-4856",
+              "ioValues": [
+                {
+                  "name": "geometry",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "height",
+                  "ioValue": 452.9642201714535,
+                  "currentEquation": "Length"
+                }
+              ]
+            },
+            {
+              "atomType": "Add-BOM-Tag",
+              "x": 0.78,
+              "y": 0.4,
+              "uniqueID": "id-4860",
+              "name": "Add BOM Tag",
+              "ioValues": [
+                {
+                  "name": "geometry",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "Item Name",
+                  "ioValue": "Aluminum U-channel, 1/2 x 1/2 x 1/16 in, 48 in length",
+                  "currentEquation": "Aluminum U-channel, 1/2 x 1/2 x 1/16 in, 48 in length"
+                },
+                {
+                  "name": "Number Needed",
+                  "ioValue": 0.5
+                },
+                {
+                  "name": "Cost (USD)",
+                  "ioValue": 4.155
+                },
+                {
+                  "name": "Source Link",
+                  "ioValue": "https://orangealuminum.com/c6305000500063/",
+                  "currentEquation": "https://orangealuminum.com/c6305000500063/"
+                }
+              ],
+              "BOMitem": {
+                "BOMitemName": "Aluminum U-channel, 1/2 x 1/2 x 1/16 in, 48 in length",
+                "numberNeeded": 0.5,
+                "costUSD": 4.155,
+                "source": "https://orangealuminum.com/c6305000500063/"
+              }
+            }
+          ],
+          "allConnectors": [
+            {
+              "ap2Name": "retain",
+              "ap1ID": "id-4838",
+              "ap2ID": "id-4852"
+            },
+            {
+              "ap2Name": "geometry",
+              "ap1ID": "id-4842",
+              "ap2ID": "id-4846"
+            },
+            {
+              "ap2Name": "remove",
+              "ap1ID": "id-4846",
+              "ap2ID": "id-4852"
+            },
+            {
+              "ap2Name": "geometry",
+              "ap1ID": "id-4852",
+              "ap2ID": "id-4856"
+            },
+            {
+              "ap2Name": "geometry",
+              "ap1ID": "id-4856",
+              "ap2ID": "id-4860"
+            },
+            {
+              "ap2Name": "number or geometry",
+              "ap1ID": "id-4860",
+              "ap2ID": "id-4833"
+            }
+          ],
+          "fileTypeVersion": 1
+        },
+        {
+          "atomType": "Rotate",
+          "x": 0.4,
+          "y": 0.35,
+          "uniqueID": "id-4867",
+          "ioValues": [
+            {
+              "name": "geometry",
+              "ioValue": "__GEOMETRY_INPUT__"
+            },
+            {
+              "name": "x-axis degrees",
+              "ioValue": 84.8,
+              "currentEquation": "88.8-Drain_Slope"
+            },
+            {
+              "name": "y-axis degrees",
+              "ioValue": 0
+            },
+            {
+              "name": "z-axis degrees",
+              "ioValue": 0
+            }
+          ]
+        },
+        {
+          "atomType": "Move",
+          "x": 0.58,
+          "y": 0.22,
+          "uniqueID": "id-4873",
+          "ioValues": [
+            {
+              "name": "geometry",
+              "ioValue": "__GEOMETRY_INPUT__"
+            },
+            {
+              "name": "xDist",
+              "ioValue": 1051.45,
+              "currentEquation": "(Bench_Length-Wood_Thickness)/2-6.35"
+            },
+            {
+              "name": "yDist",
+              "ioValue": 228.7,
+              "currentEquation": "(19*25.4)/2-Back_Inset+17.4"
+            },
+            {
+              "name": "zDist",
+              "ioValue": 387.60798253771435,
+              "currentEquation": "18*25.4-Wood_Thickness*cos(Drain_Slope*pi/180)-Wood_Thickness*tan(Drain_Slope*pi/180)-3-(19*25.4-Wood_Thickness-Back_Inset+16.5)*tan((Drain_Slope+1.2)*pi/180)-6.35*cos((Drain_Slope+1.2)*pi/180)"
+            }
+          ]
+        },
+        {
+          "atomType": "Move",
+          "x": 0.58,
+          "y": 0.5,
+          "uniqueID": "id-4879",
+          "ioValues": [
+            {
+              "name": "geometry",
+              "ioValue": "__GEOMETRY_INPUT__"
+            },
+            {
+              "name": "xDist",
+              "ioValue": -1051.45,
+              "currentEquation": "6.35-(Bench_Length-Wood_Thickness)/2"
+            },
+            {
+              "name": "yDist",
+              "ioValue": 228.7,
+              "currentEquation": "(19*25.4)/2-Back_Inset+17.4"
+            },
+            {
+              "name": "zDist",
+              "ioValue": 387.60798253771435,
+              "currentEquation": "18*25.4-Wood_Thickness*cos(Drain_Slope*pi/180)-Wood_Thickness*tan(Drain_Slope*pi/180)-3-(19*25.4-Wood_Thickness-Back_Inset+16.5)*tan((Drain_Slope+1.2)*pi/180)-6.35*cos((Drain_Slope+1.2)*pi/180)"
+            }
+          ]
+        },
+        {
+          "atomType": "Assembly",
+          "x": 0.78,
+          "y": 0.35,
+          "uniqueID": "id-4885",
+          "ioValues": [
+            {
+              "name": "makeDisjoint",
+              "ioValue": false
+            },
+            {
+              "name": "Shape 1",
+              "ioValue": "__GEOMETRY_INPUT__"
+            },
+            {
+              "name": "Shape2",
+              "ioValue": "__GEOMETRY_INPUT__"
+            },
+            {
+              "name": "Shape3",
+              "ioValue": "__GEOMETRY_INPUT__"
+            }
+          ]
+        }
+      ],
+      "allConnectors": [
+        {
+          "ap2Name": "geometry",
+          "ap1ID": "id-4831",
+          "ap2ID": "id-4867"
+        },
+        {
+          "ap2Name": "geometry",
+          "ap1ID": "id-4867",
+          "ap2ID": "id-4873"
+        },
+        {
+          "ap2Name": "geometry",
+          "ap1ID": "id-4867",
+          "ap2ID": "id-4879"
+        },
+        {
+          "ap2Name": "Shape 1",
+          "ap1ID": "id-4873",
+          "ap2ID": "id-4885"
+        },
+        {
+          "ap2Name": "Shape2",
+          "ap1ID": "id-4879",
+          "ap2ID": "id-4885"
+        },
+        {
+          "ap2Name": "number or geometry",
+          "ap1ID": "id-4885",
+          "ap2ID": "id-4817"
+        }
+      ],
+      "fileTypeVersion": 1
     },
     {
       "atomType": "Molecule",
@@ -14598,24 +13859,6 @@
               "options": []
             },
             {
-              "atomType": "Rectangle",
-              "x": 0.25,
-              "y": 0.3,
-              "uniqueID": "id-2888",
-              "ioValues": [
-                {
-                  "name": "x length",
-                  "ioValue": 2115.6,
-                  "currentEquation": "Length"
-                },
-                {
-                  "name": "y length",
-                  "ioValue": 405.5949720096903,
-                  "currentEquation": "Height"
-                }
-              ]
-            },
-            {
               "atomType": "Extrude",
               "x": 0.42,
               "y": 0.3,
@@ -14681,13 +13924,168 @@
                   "currentEquation": "Height/2"
                 }
               ]
+            },
+            {
+              "atomType": "Molecule",
+              "x": 0.25,
+              "y": 0.6,
+              "uniqueID": "id-4785",
+              "name": "Notched Outline",
+              "ioValues": [
+                {
+                  "name": "Length",
+                  "ioValue": 2115.6
+                },
+                {
+                  "name": "Height",
+                  "ioValue": 405.5949720096903
+                }
+              ],
+              "topLevel": false,
+              "allAtoms": [
+                {
+                  "atomType": "Output",
+                  "x": 0.98,
+                  "y": 0.5,
+                  "uniqueID": "id-4787",
+                  "ioValues": [
+                    {
+                      "name": "number or geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Input",
+                  "x": 0.0254,
+                  "y": 0.1538,
+                  "uniqueID": "id-4789",
+                  "name": "Length",
+                  "type": "number",
+                  "options": []
+                },
+                {
+                  "atomType": "Input",
+                  "x": 0.0254,
+                  "y": 0.2462,
+                  "uniqueID": "id-4792",
+                  "name": "Height",
+                  "type": "number",
+                  "options": []
+                },
+                {
+                  "atomType": "Rectangle",
+                  "x": 0.3,
+                  "y": 0.25,
+                  "uniqueID": "id-4795",
+                  "ioValues": [
+                    {
+                      "name": "x length",
+                      "ioValue": 2087.6,
+                      "currentEquation": "Length-28"
+                    },
+                    {
+                      "name": "y length",
+                      "ioValue": 405.5949720096903,
+                      "currentEquation": "Height"
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Rectangle",
+                  "x": 0.3,
+                  "y": 0.5,
+                  "uniqueID": "id-4799",
+                  "ioValues": [
+                    {
+                      "name": "x length",
+                      "ioValue": 2115.6,
+                      "currentEquation": "Length"
+                    },
+                    {
+                      "name": "y length",
+                      "ioValue": 381.5949720096903,
+                      "currentEquation": "Height-24"
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Move",
+                  "x": 0.5,
+                  "y": 0.5,
+                  "uniqueID": "id-4803",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "xDist",
+                      "ioValue": 0
+                    },
+                    {
+                      "name": "yDist",
+                      "ioValue": -12
+                    },
+                    {
+                      "name": "zDist",
+                      "ioValue": 0
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Fusion",
+                  "x": 0.72,
+                  "y": 0.35,
+                  "uniqueID": "id-4809",
+                  "ioValues": [
+                    {
+                      "name": "Shape 1",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "Shape2",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    }
+                  ],
+                  "unionType": "Fusion"
+                }
+              ],
+              "allConnectors": [
+                {
+                  "ap2Name": "Shape 1",
+                  "ap1ID": "id-4795",
+                  "ap2ID": "id-4809"
+                },
+                {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-4799",
+                  "ap2ID": "id-4803"
+                },
+                {
+                  "ap2Name": "Shape2",
+                  "ap1ID": "id-4803",
+                  "ap2ID": "id-4809"
+                },
+                {
+                  "ap2Name": "number or geometry",
+                  "ap1ID": "id-4809",
+                  "ap2ID": "id-4787"
+                }
+              ],
+              "fileTypeVersion": 1
             }
           ],
           "allConnectors": [
             {
-              "ap2Name": "geometry",
-              "ap1ID": "id-2888",
-              "ap2ID": "id-2892"
+              "ap2Name": "Length",
+              "ap1ID": "id-2876",
+              "ap2ID": "id-4785"
+            },
+            {
+              "ap2Name": "Height",
+              "ap1ID": "id-2879",
+              "ap2ID": "id-4785"
             },
             {
               "ap2Name": "geometry",
@@ -14703,6 +14101,11 @@
               "ap2Name": "number or geometry",
               "ap1ID": "id-2902",
               "ap2ID": "id-2874"
+            },
+            {
+              "ap2Name": "geometry",
+              "ap1ID": "id-4785",
+              "ap2ID": "id-2892"
             }
           ],
           "fileTypeVersion": 1
@@ -15350,6 +14753,11 @@
     {
       "ap2Name": "Wood_Thickness",
       "ap1ID": "id-12",
+      "ap2ID": "id-4815"
+    },
+    {
+      "ap2Name": "Wood_Thickness",
+      "ap1ID": "id-12",
       "ap2ID": "id-492"
     },
     {
@@ -15390,6 +14798,11 @@
     {
       "ap2Name": "Bench_Length",
       "ap1ID": "id-167",
+      "ap2ID": "id-4815"
+    },
+    {
+      "ap2Name": "Bench_Length",
+      "ap1ID": "id-167",
       "ap2ID": "id-492"
     },
     {
@@ -15420,12 +14833,22 @@
     {
       "ap2Name": "Drain_Slope",
       "ap1ID": "id-2786",
+      "ap2ID": "id-4815"
+    },
+    {
+      "ap2Name": "Drain_Slope",
+      "ap1ID": "id-2786",
       "ap2ID": "id-492"
     },
     {
       "ap2Name": "Back_Inset",
       "ap1ID": "id-2788",
       "ap2ID": "id-4703"
+    },
+    {
+      "ap2Name": "Back_Inset",
+      "ap1ID": "id-2788",
+      "ap2ID": "id-4815"
     },
     {
       "ap2Name": "Back_Inset",
@@ -15473,9 +14896,14 @@
       "ap2ID": "id-2"
     },
     {
-      "ap2Name": "Shape7",
+      "ap2Name": "Shape4",
       "ap1ID": "id-4777",
-      "ap2ID": "id-323"
+      "ap2ID": "id-4771"
+    },
+    {
+      "ap2Name": "Shape3",
+      "ap1ID": "id-4815",
+      "ap2ID": "id-4771"
     },
     {
       "ap2Name": "Shape 4",
