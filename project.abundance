@@ -1049,8 +1049,8 @@
         },
         {
           "atomType": "Molecule",
-          "x": 0.5708,
-          "y": 0.7677,
+          "x": 0.5734,
+          "y": 0.7479,
           "uniqueID": "id-69974",
           "name": "Electronics",
           "topLevel": false,
@@ -1083,8 +1083,8 @@
             },
             {
               "atomType": "Molecule",
-              "x": 0.2685,
-              "y": 0.221,
+              "x": 0.2698,
+              "y": 0.2578,
               "uniqueID": "id-69976",
               "name": "Battery",
               "topLevel": false,
@@ -1103,8 +1103,8 @@
                 },
                 {
                   "atomType": "GitHubMolecule",
-                  "x": 0.3896,
-                  "y": 0.6204,
+                  "x": 0.3836,
+                  "y": 0.6317,
                   "uniqueID": "id-69978",
                   "name": "24_volt_Battery_Assembly",
                   "topLevel": false,
