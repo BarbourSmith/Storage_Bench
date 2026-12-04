@@ -2,18 +2,22 @@
 # Bill Of Materials 
  |Part|Number Needed|Price|Source| 
  |----|----------|-----|-----|
-|8 AWG copper battery cable lug, 1/4 in hole|8|$0.00||
-|8 AWG copper battery cable lug, 5/16 in hole|8|$0.00||
+|8 AWG copper battery cable lug, 1/4 in hole|12|$0.00||
+|8 AWG copper battery cable lug, 5/16 in hole|10|$0.00||
+|Bus bar, 12 terminals, 1/4 in stud, with cover, red|1|$0.00||
+|Bus bar, 12 terminals, 1/4 in stud, with cover, black|1|$0.00||
+|Ring terminal, #8 screw, 22-16 AWG|2|$0.00||
 |Aluminum U-channel, 1/2 x 1/2 x 1/16 in, 48 in length|1|$8.32|https://orangealuminum.com/c6305000500063/|
-|RED WOLF 60A waterproof circuit breaker, surface mount, manual reset|4|$63.96|[Amazon](https://www.amazon.com/dp/B08LYG7ZYF?tag=maslowcnc01-20)|
+|RED WOLF 60A waterproof circuit breaker, surface mount, manual reset|5|$79.95|[Amazon](https://www.amazon.com/dp/B08LYG7ZYF?tag=maslowcnc01-20)|
 |Nilight 30 A RV shore power inlet, 125 V, NEMA L5-30P (50397RV)|1|$19.54|[Amazon](https://www.amazon.com/dp/B0CPSHZDF4?tag=maslowcnc01-20)|
+|YRDZXG 12V 5A 60W 24V to 12V Step-Down Power Adapter|1|$9.99|[Amazon](https://www.amazon.com/dp/B0CSPK54RC?tag=maslowcnc01-20)|
 |Guanlan 29.2V 30A LiFePO4 battery charger, IP67, SB50 plug|1|$119.99|[Amazon](https://www.amazon.com/dp/B0DG819XXL?tag=maslowcnc01-20)|
 |briidea HTRC-02 DC motor speed controller, 12-24 V, 50 A|4|$279.96|[Amazon](https://www.amazon.com/dp/B0DP1XZTR2?tag=maslowcnc01-20)|
 |TRUVALUX 12V 100Ah LiFePO4 battery, Group 24, Bluetooth|8|$0.00|[Amazon](https://www.amazon.com/dp/B0DZXDWJXR?tag=maslowcnc01-20)|
 |Geosiry 8 AWG 1 ft battery cables, 3/8 in lugs (pack of 1 red + 1 black)|5|$39.99|[Amazon](https://www.amazon.com/dp/B0F9WGB8Y8?tag=maslowcnc01-20)|
 |KeBen heavy duty power strip surge protector, individual switches, 6 ft, 15 A|1|$24.99|[Amazon](https://www.amazon.com/dp/B0G8J8RVSD?tag=maslowcnc01-20)|
-|Ancor 8 AWG marine battery cable, red (by the foot)|28|$55.72|https://www.wholesalemarine.com/ancor-8-gauge-marine-battery-cable-per-foot|
-|Ancor 8 AWG marine battery cable, black (by the foot)|18|$35.82|https://www.wholesalemarine.com/ancor-8-gauge-marine-battery-cable-per-foot|
-|Total: |87|$648.29| |
+|Ancor 8 AWG marine battery cable, red (by the foot)|30|$59.70|https://www.wholesalemarine.com/ancor-8-gauge-marine-battery-cable-per-foot|
+|Ancor 8 AWG marine battery cable, black (by the foot)|22|$43.78|https://www.wholesalemarine.com/ancor-8-gauge-marine-battery-cable-per-foot|
+|Total: |105|$686.21| |
 
 _Amazon links in this list are affiliate links to fund development_
