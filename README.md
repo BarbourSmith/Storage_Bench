@@ -8,6 +8,7 @@
 
 - **Wood_Thickness** (number)
 - **Bench_Length** (number)
+- **Lid_Angle** (range)
 
 
 
