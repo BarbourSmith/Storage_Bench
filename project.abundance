@@ -6470,8 +6470,8 @@
     },
     {
       "atomType": "ExtractTag",
-      "x": 0.8128,
-      "y": 0.153,
+      "x": 0.8168,
+      "y": 0.1558,
       "uniqueID": "id-49388",
       "name": "Extract Electronics",
       "ioValues": [
