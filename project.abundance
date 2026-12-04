@@ -89917,8 +89917,547 @@
                     {
                       "name": "Shape3",
                       "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "Shape4",
+                      "ioValue": "__GEOMETRY_INPUT__"
                     }
                   ]
+                },
+                {
+                  "atomType": "Molecule",
+                  "x": 0.45,
+                  "y": 0.85,
+                  "uniqueID": "id-91646",
+                  "name": "Arm Braces",
+                  "topLevel": false,
+                  "allAtoms": [
+                    {
+                      "atomType": "Output",
+                      "x": 0.98,
+                      "y": 0.5,
+                      "uniqueID": "id-91648",
+                      "ioValues": [
+                        {
+                          "name": "number or geometry",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        }
+                      ]
+                    },
+                    {
+                      "atomType": "Constant",
+                      "x": 0.12,
+                      "y": 0.75,
+                      "uniqueID": "id-91650",
+                      "name": "Brace_Width",
+                      "value": 80
+                    },
+                    {
+                      "atomType": "Molecule",
+                      "x": 0.3,
+                      "y": 0.4,
+                      "uniqueID": "id-91652",
+                      "name": "Arm Brace",
+                      "topLevel": false,
+                      "allAtoms": [
+                        {
+                          "atomType": "Output",
+                          "x": 0.98,
+                          "y": 0.5,
+                          "uniqueID": "id-91654",
+                          "ioValues": [
+                            {
+                              "name": "number or geometry",
+                              "ioValue": "__GEOMETRY_INPUT__"
+                            }
+                          ]
+                        },
+                        {
+                          "atomType": "Rectangle",
+                          "x": 0.25,
+                          "y": 0.5,
+                          "uniqueID": "id-91656",
+                          "ioValues": [
+                            {
+                              "name": "x length",
+                              "ioValue": 80,
+                              "currentEquation": "Brace_Width"
+                            },
+                            {
+                              "name": "y length",
+                              "ioValue": 18,
+                              "currentEquation": "Wood_Thickness"
+                            }
+                          ]
+                        },
+                        {
+                          "atomType": "Extrude",
+                          "x": 0.5,
+                          "y": 0.5,
+                          "uniqueID": "id-91660",
+                          "ioValues": [
+                            {
+                              "name": "geometry",
+                              "ioValue": "__GEOMETRY_INPUT__"
+                            },
+                            {
+                              "name": "height",
+                              "ioValue": 516.2190996216752,
+                              "currentEquation": "((1.5*Wood_Thickness+1)/cos(11*pi/180)+tan(11*pi/180)*(322.8+(Bench_Depth-15)*sin(Drain_Slope*pi/180)+Wood_Thickness/2*cos(Drain_Slope*pi/180))+Back_Inset-30)/sin(11*pi/180)-Wood_Thickness/2"
+                            }
+                          ]
+                        },
+                        {
+                          "atomType": "Rotate",
+                          "x": 0.75,
+                          "y": 0.5,
+                          "uniqueID": "id-91664",
+                          "ioValues": [
+                            {
+                              "name": "geometry",
+                              "ioValue": "__GEOMETRY_INPUT__"
+                            },
+                            {
+                              "name": "x-axis degrees",
+                              "ioValue": 90
+                            },
+                            {
+                              "name": "y-axis degrees",
+                              "ioValue": 0
+                            },
+                            {
+                              "name": "z-axis degrees",
+                              "ioValue": 0
+                            }
+                          ]
+                        },
+                        {
+                          "atomType": "GitHubMolecule",
+                          "x": 0.62,
+                          "y": 0.5,
+                          "uniqueID": "id-91701",
+                          "name": "selected.Fillet",
+                          "ioValues": [
+                            {
+                              "name": "shape",
+                              "ioValue": "__GEOMETRY_INPUT__"
+                            },
+                            {
+                              "name": "radius",
+                              "ioValue": 60
+                            }
+                          ],
+                          "topLevel": false,
+                          "allAtoms": [
+                            {
+                              "atomType": "Output",
+                              "x": 1,
+                              "y": 0.5,
+                              "uniqueID": "id-91690",
+                              "ioValues": [
+                                {
+                                  "name": "number or geometry",
+                                  "ioValue": "__GEOMETRY_INPUT__"
+                                }
+                              ]
+                            },
+                            {
+                              "atomType": "Code",
+                              "x": 0.3,
+                              "y": 0.6,
+                              "uniqueID": "id-91691",
+                              "ioValues": [
+                                {
+                                  "name": "toFillet",
+                                  "ioValue": "__GEOMETRY_INPUT__"
+                                },
+                                {
+                                  "name": "radius",
+                                  "ioValue": 60
+                                }
+                              ],
+                              "interpreterVersion": 1,
+                              "code": "function run(toFillet: Assembly, radius: number) {\n  return toFillet.onLeafs((leaf) => {\n    if (leaf.geometry instanceof replicad.Drawing || !replicad.isShape3D(leaf.geometry)) {\n      return leaf;\n    }\n    if (leaf.selection?.part) {\n      leaf.geometry = leaf.geometry.fillet(radius)\n      return leaf;\n    }\n    // else apply only to filtered faces and edges\n    let edgesToFillet: replicad.Edge[] = []\n    if (leaf.selection?.faces) {\n      leaf.selection.faces.forEach((faceIndex) => {\n        edgesToFillet.push(...leaf.geometry.faces[faceIndex].edges)\n      });\n    }\n    console.log(edgesToFillet)\n    console.log(\"intermediate\")\n    console.log(leaf.selection)\n    if (leaf.selection?.edges) {\n      edgesToFillet.push(...leaf.selection.edges.map((index) => leaf.geometry.edges[index]))\n    }\n    if (edgesToFillet.length == 0) {\n      return leaf;\n    }\n    edgesToFillet = edgesToFillet.filter((e) => e != null)\n    if (edgesToFillet.length == 0) {\n      return leaf.geometry\n    }\n    console.log(edgesToFillet)\n    leaf.geometry = leaf.geometry.fillet(radius, (e) => { return e.inList(edgesToFillet.map((e) => e.clone())) })\n    return leaf;\n  })\n}",
+                              "compiledCode": "\"use strict\";\nfunction run(toFillet, radius) {\n    return toFillet.onLeafs((leaf) => {\n        if (leaf.geometry instanceof replicad.Drawing || !replicad.isShape3D(leaf.geometry)) {\n            return leaf;\n        }\n        if (leaf.selection?.part) {\n            leaf.geometry = leaf.geometry.fillet(radius);\n            return leaf;\n        }\n        // else apply only to filtered faces and edges\n        let edgesToFillet = [];\n        if (leaf.selection?.faces) {\n            leaf.selection.faces.forEach((faceIndex) => {\n                edgesToFillet.push(...leaf.geometry.faces[faceIndex].edges);\n            });\n        }\n        console.log(edgesToFillet);\n        console.log(\"intermediate\");\n        console.log(leaf.selection);\n        if (leaf.selection?.edges) {\n            edgesToFillet.push(...leaf.selection.edges.map((index) => leaf.geometry.edges[index]));\n        }\n        if (edgesToFillet.length == 0) {\n            return leaf;\n        }\n        edgesToFillet = edgesToFillet.filter((e) => e != null);\n        if (edgesToFillet.length == 0) {\n            return leaf.geometry;\n        }\n        console.log(edgesToFillet);\n        leaf.geometry = leaf.geometry.fillet(radius, (e) => { return e.inList(edgesToFillet.map((e) => e.clone())); });\n        return leaf;\n    });\n}\n"
+                            },
+                            {
+                              "atomType": "Input",
+                              "x": 0.0254,
+                              "y": 0.1538,
+                              "uniqueID": "id-91692",
+                              "name": "shape",
+                              "type": "edgeselect",
+                              "options": [],
+                              "selectedEdgeData": {
+                                "0": [
+                                  11
+                                ]
+                              }
+                            },
+                            {
+                              "atomType": "Input",
+                              "x": 0.0254,
+                              "y": 0.2462,
+                              "uniqueID": "id-91693",
+                              "name": "radius",
+                              "options": []
+                            },
+                            {
+                              "atomType": "GitHubMolecule",
+                              "x": 0.5,
+                              "y": 0.5,
+                              "uniqueID": "id-91694",
+                              "name": "select.Clear",
+                              "ioValues": [
+                                {
+                                  "name": "selection",
+                                  "ioValue": "__GEOMETRY_INPUT__"
+                                },
+                                {
+                                  "name": "clearEdges",
+                                  "ioValue": 10
+                                },
+                                {
+                                  "name": "clearFaces",
+                                  "ioValue": false
+                                },
+                                {
+                                  "name": "clearParts",
+                                  "ioValue": false
+                                }
+                              ],
+                              "topLevel": false,
+                              "allAtoms": [
+                                {
+                                  "atomType": "Output",
+                                  "x": 1,
+                                  "y": 0.5,
+                                  "uniqueID": "id-91695",
+                                  "ioValues": [
+                                    {
+                                      "name": "number or geometry",
+                                      "ioValue": "__GEOMETRY_INPUT__"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "atomType": "Code",
+                                  "x": 0.4,
+                                  "y": 0.7,
+                                  "uniqueID": "id-91696",
+                                  "ioValues": [
+                                    {
+                                      "name": "selection",
+                                      "ioValue": "__GEOMETRY_INPUT__"
+                                    },
+                                    {
+                                      "name": "clearFaces",
+                                      "ioValue": false
+                                    },
+                                    {
+                                      "name": "clearEdges",
+                                      "ioValue": 10
+                                    },
+                                    {
+                                      "name": "clearParts",
+                                      "ioValue": false
+                                    }
+                                  ],
+                                  "interpreterVersion": 1,
+                                  "code": "function run(selection: Assembly, clearFaces: boolean, clearEdges: boolean, clearParts: boolean) {\n  return selection.onLeafs((leaf) => {\n    if (leaf.selection) {\n      if (clearFaces) leaf.selection.faces = []\n      if (clearEdges) leaf.selection.edges = []\n      if (clearParts) leaf.selection.part = false;\n    }\n    return leaf;\n  })?.skipDisjointPostprocess()\n}",
+                                  "compiledCode": "\"use strict\";\nfunction run(selection, clearFaces, clearEdges, clearParts) {\n    return selection.onLeafs((leaf) => {\n        if (leaf.selection) {\n            if (clearFaces)\n                leaf.selection.faces = [];\n            if (clearEdges)\n                leaf.selection.edges = [];\n            if (clearParts)\n                leaf.selection.part = false;\n        }\n        return leaf;\n    })?.skipDisjointPostprocess();\n}\n"
+                                },
+                                {
+                                  "atomType": "Input",
+                                  "x": 0.0254,
+                                  "y": 0.1538,
+                                  "uniqueID": "id-91697",
+                                  "name": "selection",
+                                  "type": "geometry",
+                                  "options": []
+                                },
+                                {
+                                  "atomType": "Input",
+                                  "x": 0.0254,
+                                  "y": 0.2462,
+                                  "uniqueID": "id-91698",
+                                  "name": "clearEdges",
+                                  "type": "boolean",
+                                  "options": []
+                                },
+                                {
+                                  "atomType": "Input",
+                                  "x": 0.0254,
+                                  "y": 0.3385,
+                                  "uniqueID": "id-91699",
+                                  "name": "clearFaces",
+                                  "type": "boolean",
+                                  "options": []
+                                },
+                                {
+                                  "atomType": "Input",
+                                  "x": 0.0254,
+                                  "y": 0.4308,
+                                  "uniqueID": "id-91700",
+                                  "name": "clearParts",
+                                  "type": "boolean",
+                                  "options": []
+                                }
+                              ],
+                              "allConnectors": [
+                                {
+                                  "ap2Name": "number or geometry",
+                                  "ap1ID": "id-91696",
+                                  "ap2ID": "id-91695"
+                                },
+                                {
+                                  "ap2Name": "selection",
+                                  "ap1ID": "id-91697",
+                                  "ap2ID": "id-91696"
+                                },
+                                {
+                                  "ap2Name": "clearEdges",
+                                  "ap1ID": "id-91698",
+                                  "ap2ID": "id-91696"
+                                },
+                                {
+                                  "ap2Name": "clearFaces",
+                                  "ap1ID": "id-91699",
+                                  "ap2ID": "id-91696"
+                                },
+                                {
+                                  "ap2Name": "clearParts",
+                                  "ap1ID": "id-91700",
+                                  "ap2ID": "id-91696"
+                                }
+                              ],
+                              "parentRepo": {
+                                "lastFoundGit": "2026-10-12T18:23:38.928Z",
+                                "privateRepo": false,
+                                "repoName": "select.Clear",
+                                "dateCreated": "2026-08-20T19:02:54Z",
+                                "likes": 0,
+                                "pngURL": "https://raw.githubusercontent.com/tristan-huber/select.Clear/master/project.png?sanitize=true",
+                                "readme": "https://raw.githubusercontent.com/tristan-huber/select.Clear/master/README.md?sanitize=true",
+                                "yyyy": 2026,
+                                "topMoleculeID": "",
+                                "userRanking": 0,
+                                "userSetAsThumbnail": false,
+                                "githubMoleculesUsed": [],
+                                "html_url": "https://github.com/tristan-huber/select.Clear",
+                                "topics": [
+                                  "abundance-tool"
+                                ],
+                                "pullRequests": [],
+                                "forks": 0,
+                                "dateModified": "2026-09-03T20:46:51Z",
+                                "ranking": 2,
+                                "searchField": "select.clear tristan-huber clears selections on the input assembly. booleans control whether you clear edge selection, clear face selection, or clear part selection, or all of the above. abundance-tool",
+                                "owner": "tristan-huber",
+                                "description": "clears selections on the input assembly. Booleans control whether you clear edge selection, clear face selection, or clear part selection, or all of the above.",
+                                "contentURL": "https://raw.githubusercontent.com/tristan-huber/select.Clear/master/project.abundance?sanitize=true",
+                                "svgURL": "https://raw.githubusercontent.com/tristan-huber/select.Clear/master/project.svg?sanitize=true",
+                                "isLocal": false
+                              },
+                              "unitsKey": "Unitless",
+                              "fileTypeVersion": 1,
+                              "lastReloadedFromGithubAt": 1791834204755
+                            }
+                          ],
+                          "allConnectors": [
+                            {
+                              "ap2Name": "selection",
+                              "ap1ID": "id-91691",
+                              "ap2ID": "id-91694"
+                            },
+                            {
+                              "ap2Name": "toFillet",
+                              "ap1ID": "id-91692",
+                              "ap2ID": "id-91691"
+                            },
+                            {
+                              "ap2Name": "radius",
+                              "ap1ID": "id-91693",
+                              "ap2ID": "id-91691"
+                            },
+                            {
+                              "ap2Name": "number or geometry",
+                              "ap1ID": "id-91694",
+                              "ap2ID": "id-91690"
+                            }
+                          ],
+                          "parentRepo": {
+                            "owner": "tristan-huber",
+                            "repoName": "selected.Fillet",
+                            "privateRepo": false,
+                            "dateModified": "2026-07-21T21:34:22Z"
+                          },
+                          "unitsKey": "Unitless",
+                          "fileTypeVersion": 1,
+                          "scaleToProjectUnits": true,
+                          "lastReloadedFromGithubAt": 1796420241593
+                        }
+                      ],
+                      "allConnectors": [
+                        {
+                          "ap2Name": "geometry",
+                          "ap1ID": "id-91656",
+                          "ap2ID": "id-91660"
+                        },
+                        {
+                          "ap2Name": "shape",
+                          "ap1ID": "id-91660",
+                          "ap2ID": "id-91701"
+                        },
+                        {
+                          "ap2Name": "number or geometry",
+                          "ap1ID": "id-91664",
+                          "ap2ID": "id-91654"
+                        },
+                        {
+                          "ap2Name": "geometry",
+                          "ap1ID": "id-91701",
+                          "ap2ID": "id-91664"
+                        }
+                      ],
+                      "fileTypeVersion": 1
+                    },
+                    {
+                      "atomType": "Move",
+                      "x": 0.52,
+                      "y": 0.25,
+                      "uniqueID": "id-91670",
+                      "ioValues": [
+                        {
+                          "name": "geometry",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        },
+                        {
+                          "name": "xDist",
+                          "ioValue": 1017.8,
+                          "currentEquation": "(Bench_Length-Wood_Thickness-Brace_Width)/2"
+                        },
+                        {
+                          "name": "yDist",
+                          "ioValue": -9,
+                          "currentEquation": "Wood_Thickness/-2"
+                        },
+                        {
+                          "name": "zDist",
+                          "ioValue": -9,
+                          "currentEquation": "Wood_Thickness/-2"
+                        }
+                      ]
+                    },
+                    {
+                      "atomType": "Move",
+                      "x": 0.52,
+                      "y": 0.6,
+                      "uniqueID": "id-91676",
+                      "ioValues": [
+                        {
+                          "name": "geometry",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        },
+                        {
+                          "name": "xDist",
+                          "ioValue": -1017.8,
+                          "currentEquation": "(Brace_Width+Wood_Thickness-Bench_Length)/2"
+                        },
+                        {
+                          "name": "yDist",
+                          "ioValue": -9,
+                          "currentEquation": "Wood_Thickness/-2"
+                        },
+                        {
+                          "name": "zDist",
+                          "ioValue": -9,
+                          "currentEquation": "Wood_Thickness/-2"
+                        }
+                      ]
+                    },
+                    {
+                      "atomType": "Assembly",
+                      "x": 0.76,
+                      "y": 0.42,
+                      "uniqueID": "id-91682",
+                      "ioValues": [
+                        {
+                          "name": "makeDisjoint",
+                          "ioValue": true
+                        },
+                        {
+                          "name": "Shape 1",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        },
+                        {
+                          "name": "Shape2",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        },
+                        {
+                          "name": "Shape3",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        }
+                      ]
+                    },
+                    {
+                      "atomType": "Rotate",
+                      "x": 0.41,
+                      "y": 0.6,
+                      "uniqueID": "id-91730",
+                      "ioValues": [
+                        {
+                          "name": "geometry",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        },
+                        {
+                          "name": "x-axis degrees",
+                          "ioValue": 0
+                        },
+                        {
+                          "name": "y-axis degrees",
+                          "ioValue": 180
+                        },
+                        {
+                          "name": "z-axis degrees",
+                          "ioValue": 0
+                        }
+                      ]
+                    }
+                  ],
+                  "allConnectors": [
+                    {
+                      "ap2Name": "geometry",
+                      "ap1ID": "id-91652",
+                      "ap2ID": "id-91670"
+                    },
+                    {
+                      "ap2Name": "geometry",
+                      "ap1ID": "id-91652",
+                      "ap2ID": "id-91730"
+                    },
+                    {
+                      "ap2Name": "Shape 1",
+                      "ap1ID": "id-91670",
+                      "ap2ID": "id-91682"
+                    },
+                    {
+                      "ap2Name": "Shape2",
+                      "ap1ID": "id-91676",
+                      "ap2ID": "id-91682"
+                    },
+                    {
+                      "ap2Name": "number or geometry",
+                      "ap1ID": "id-91682",
+                      "ap2ID": "id-91648"
+                    },
+                    {
+                      "ap2Name": "geometry",
+                      "ap1ID": "id-91730",
+                      "ap2ID": "id-91676"
+                    }
+                  ],
+                  "fileTypeVersion": 1
                 }
               ],
               "allConnectors": [
@@ -89971,6 +90510,11 @@
                   "ap2Name": "number or geometry",
                   "ap1ID": "id-86406",
                   "ap2ID": "id-86377"
+                },
+                {
+                  "ap2Name": "Shape3",
+                  "ap1ID": "id-91646",
+                  "ap2ID": "id-86406"
                 }
               ],
               "fileTypeVersion": 1
@@ -91936,8 +92480,8 @@
           ],
           "orientations": [
             {
-              "downwardFaceIndex": 11,
-              "faceCount": 35,
+              "downwardFaceIndex": 25,
+              "faceCount": 36,
               "faceNormal": [
                 -1,
                 2.465190328815662e-31,
@@ -91945,8 +92489,8 @@
               ]
             },
             {
-              "downwardFaceIndex": 30,
-              "faceCount": 37,
+              "downwardFaceIndex": 37,
+              "faceCount": 38,
               "faceNormal": [
                 1,
                 -2.465190328815662e-31,
@@ -91999,6 +92543,24 @@
               ]
             },
             {
+              "downwardFaceIndex": 0,
+              "faceCount": 7,
+              "faceNormal": [
+                0,
+                0.981627183447664,
+                -0.19080899537654497
+              ]
+            },
+            {
+              "downwardFaceIndex": 0,
+              "faceCount": 7,
+              "faceNormal": [
+                -1.1737719403576158e-17,
+                -0.9816271834476642,
+                0.1908089953765447
+              ]
+            },
+            {
               "downwardFaceIndex": 10,
               "faceCount": 12,
               "faceNormal": [
@@ -92035,7 +92597,7 @@
               ]
             }
           ],
-          "orientationsForHashed": 11
+          "orientationsForHashed": 13
         },
         {
           "atomType": "CutLayout",
@@ -92072,6 +92634,48 @@
           "placements": [
             [
               {
+                "id": 4,
+                "rotate": 270,
+                "translate": {
+                  "x": 1063.300048828125,
+                  "y": 215.60000610351562
+                }
+              },
+              {
+                "id": 9,
+                "rotate": 270,
+                "translate": {
+                  "x": 1099.300048828125,
+                  "y": 709.739990234375
+                }
+              },
+              {
+                "id": 8,
+                "rotate": 90,
+                "translate": {
+                  "x": 263.5999755859375,
+                  "y": 1033.780029296875
+                }
+              },
+              {
+                "id": 6,
+                "rotate": 270,
+                "translate": {
+                  "x": 1081.300048828125,
+                  "y": 1124.760009765625
+                }
+              },
+              {
+                "id": 7,
+                "rotate": 180,
+                "translate": {
+                  "x": 2206.590087890625,
+                  "y": 683.6900024414062
+                }
+              }
+            ],
+            [
+              {
                 "id": 1,
                 "rotate": 0,
                 "translate": {
@@ -92083,42 +92687,50 @@
                 "id": 0,
                 "rotate": 90,
                 "translate": {
-                  "x": 587.030029296875,
+                  "x": 587.02001953125,
                   "y": 885.4000244140625
                 }
               },
               {
-                "id": 10,
-                "rotate": 180,
-                "translate": {
-                  "x": 1324.27001953125,
-                  "y": 747
-                }
-              },
-              {
-                "id": 8,
-                "rotate": 210,
-                "translate": {
-                  "x": 863.89111328125,
-                  "y": 340.39471435546875
-                }
-              },
-              {
-                "id": 9,
+                "id": 12,
                 "rotate": 270,
                 "translate": {
-                  "x": 1280.820068359375,
-                  "y": 129.8000030517578
+                  "x": 1082.0400390625,
+                  "y": 212
+                }
+              },
+              {
+                "id": 10,
+                "rotate": 270,
+                "translate": {
+                  "x": 1283.81005859375,
+                  "y": 1085.010009765625
+                }
+              },
+              {
+                "id": 11,
+                "rotate": 180,
+                "translate": {
+                  "x": 1235.260009765625,
+                  "y": 716.4600219726562
                 }
               }
             ],
             [
               {
-                "id": 7,
+                "id": 2,
                 "rotate": 270,
                 "translate": {
-                  "x": 1099.300048828125,
-                  "y": 278.5400390625
+                  "x": 1063.300048828125,
+                  "y": 245.5399932861328
+                }
+              },
+              {
+                "id": 3,
+                "rotate": 90,
+                "translate": {
+                  "x": 1063.300048828125,
+                  "y": 725.0999755859375
                 }
               },
               {
@@ -92126,41 +92738,7 @@
                 "rotate": 270,
                 "translate": {
                   "x": 1081.300048828125,
-                  "y": 662.5699462890625
-                }
-              },
-              {
-                "id": 4,
-                "rotate": 90,
-                "translate": {
-                  "x": 1063.300048828125,
-                  "y": 983.6700439453125
-                }
-              }
-            ],
-            [
-              {
-                "id": 3,
-                "rotate": 270,
-                "translate": {
-                  "x": 1063.300048828125,
-                  "y": 234.00999450683594
-                }
-              },
-              {
-                "id": 2,
-                "rotate": 90,
-                "translate": {
-                  "x": 1063.300048828125,
-                  "y": 713.5700073242188
-                }
-              },
-              {
-                "id": 6,
-                "rotate": 90,
-                "translate": {
-                  "x": 1081.2999267578125,
-                  "y": 1004.6099853515625
+                  "y": 1064.5899658203125
                 }
               }
             ]
