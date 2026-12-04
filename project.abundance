@@ -50,8 +50,8 @@
       ],
       "orientations": [
         {
-          "downwardFaceIndex": 29,
-          "faceCount": 34,
+          "downwardFaceIndex": 12,
+          "faceCount": 32,
           "faceNormal": [
             -1,
             2.465190328815662e-31,
@@ -60,7 +60,7 @@
         },
         {
           "downwardFaceIndex": 26,
-          "faceCount": 34,
+          "faceCount": 32,
           "faceNormal": [
             1,
             -2.465190328815662e-31,
@@ -2138,8 +2138,8 @@
     },
     {
       "atomType": "CutLayout",
-      "x": 0.8433,
-      "y": 0.8329,
+      "x": 0.8525,
+      "y": 0.8074,
       "uniqueID": "id-2671",
       "name": "Cut Layout",
       "ioValues": [
@@ -2171,63 +2171,63 @@
       "placements": [
         [
           {
+            "id": 6,
+            "rotate": 90,
+            "translate": {
+              "x": 1099.300048828125,
+              "y": 246.8000030517578
+            }
+          },
+          {
             "id": 3,
             "rotate": 270,
             "translate": {
               "x": 1063.300048828125,
-              "y": 224.49000549316406
-            }
-          },
-          {
-            "id": 6,
-            "rotate": 270,
-            "translate": {
-              "x": 1099.300048828125,
-              "y": 695.780029296875
+              "y": 718.0900268554688
             }
           },
           {
             "id": 5,
-            "rotate": 90,
+            "rotate": 270,
             "translate": {
-              "x": 1081.2999267578125,
-              "y": 1048.0799560546875
+              "x": 1081.300048828125,
+              "y": 1048.070068359375
             }
           }
         ],
         [
           {
-            "id": 2,
-            "rotate": 270,
+            "id": 0,
+            "rotate": 30,
             "translate": {
-              "x": 1063.300048828125,
-              "y": 216.2899932861328
+              "x": 223.74017333984375,
+              "y": 523.5875854492188
             }
           },
+          {
+            "id": 1,
+            "rotate": 180,
+            "translate": {
+              "x": 661.9199829101562,
+              "y": 731.25
+            }
+          }
+        ],
+        [
           {
             "id": 4,
             "rotate": 270,
             "translate": {
               "x": 1063.300048828125,
-              "y": 640.699951171875
-            }
-          }
-        ],
-        [
-          {
-            "id": 1,
-            "rotate": 90,
-            "translate": {
-              "x": 476.5500183105469,
-              "y": 266.47003173828125
+              "y": 208.1199951171875
             }
           },
           {
-            "id": 0,
+            "id": 2,
             "rotate": 90,
             "translate": {
-              "x": 476.489990234375,
-              "y": 791.6100463867188
+              "x": 1063.300048828125,
+              "y": 632.52001953125
             }
           }
         ]
@@ -2557,7 +2557,8 @@
           "ioValues": [
             {
               "name": "x length",
-              "ioValue": 2115.6
+              "ioValue": 2112.6,
+              "currentEquation": "Bench_Length-Wood_Thickness-3"
             },
             {
               "name": "y length",
@@ -2684,7 +2685,7 @@
           "ioValues": [
             {
               "name": "diameter",
-              "ioValue": 35
+              "ioValue": 37
             }
           ]
         },
@@ -3206,11 +3207,6 @@
           "ap2Name": "Shape 3",
           "ap1ID": "id-347",
           "ap2ID": "id-409"
-        },
-        {
-          "ap2Name": "x length",
-          "ap1ID": "id-357",
-          "ap2ID": "id-337"
         },
         {
           "ap2Name": "X",
