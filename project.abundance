@@ -1882,8 +1882,8 @@
     },
     {
       "atomType": "GitHubMolecule",
-      "x": 0.9061,
-      "y": 0.6062,
+      "x": 0.9054,
+      "y": 0.6091,
       "uniqueID": "id-19832",
       "name": "Cross-Section",
       "ioValues": [
