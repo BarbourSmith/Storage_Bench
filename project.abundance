@@ -18875,8 +18875,8 @@
         },
         {
           "atomType": "Molecule",
-          "x": 0.2612,
-          "y": 0.5552,
+          "x": 0.2639,
+          "y": 0.5637,
           "uniqueID": "id-14460",
           "name": "Speed Controller",
           "topLevel": false,
@@ -23852,8 +23852,8 @@
             },
             {
               "atomType": "GitHubMolecule",
-              "x": 0.2712,
-              "y": 0.6912,
+              "x": 0.2652,
+              "y": 0.7082,
               "uniqueID": "id-15446",
               "name": "Speed_Controller_Mounting",
               "topLevel": false,
