@@ -13,11 +13,11 @@
 |YRDZXG 12V 5A 60W 24V to 12V Step-Down Power Adapter|1|$9.99|[Amazon](https://www.amazon.com/dp/B0CSPK54RC?tag=maslowcnc01-20)|
 |Guanlan 29.2V 30A LiFePO4 battery charger, IP67, SB50 plug|1|$119.99|[Amazon](https://www.amazon.com/dp/B0DG819XXL?tag=maslowcnc01-20)|
 |briidea HTRC-02 DC motor speed controller, 12-24 V, 50 A|4|$279.96|[Amazon](https://www.amazon.com/dp/B0DP1XZTR2?tag=maslowcnc01-20)|
-|TRUVALUX 12V 100Ah LiFePO4 battery, Group 24, Bluetooth|8|$0.00|[Amazon](https://www.amazon.com/dp/B0DZXDWJXR?tag=maslowcnc01-20)|
+|TRUVALUX 12V 100Ah LiFePO4 battery, Group 24, Bluetooth|8|$1519.92|[Amazon](https://www.amazon.com/dp/B0DZXDWJXR?tag=maslowcnc01-20)|
 |Geosiry 8 AWG 1 ft battery cables, 3/8 in lugs (pack of 1 red + 1 black)|5|$39.99|[Amazon](https://www.amazon.com/dp/B0F9WGB8Y8?tag=maslowcnc01-20)|
 |KeBen heavy duty power strip surge protector, individual switches, 6 ft, 15 A|1|$24.99|[Amazon](https://www.amazon.com/dp/B0G8J8RVSD?tag=maslowcnc01-20)|
 |Ancor 8 AWG marine battery cable, red (by the foot)|30|$59.70|https://www.wholesalemarine.com/ancor-8-gauge-marine-battery-cable-per-foot|
 |Ancor 8 AWG marine battery cable, black (by the foot)|22|$43.78|https://www.wholesalemarine.com/ancor-8-gauge-marine-battery-cable-per-foot|
-|Total: |105|$686.21| |
+|Total: |105|$2206.13| |
 
 _Amazon links in this list are affiliate links to fund development_
