@@ -102,8 +102,8 @@
     },
     {
       "atomType": "Molecule",
-      "x": 0.45,
-      "y": 0.45,
+      "x": 0.4577,
+      "y": 0.4278,
       "uniqueID": "id-69658",
       "name": "Bench",
       "ioValues": [
@@ -1049,8 +1049,8 @@
         },
         {
           "atomType": "Molecule",
-          "x": 0.5675,
-          "y": 0.7535,
+          "x": 0.5708,
+          "y": 0.7677,
           "uniqueID": "id-69974",
           "name": "Electronics",
           "topLevel": false,
@@ -53990,8 +53990,8 @@
             },
             {
               "atomType": "Molecule",
-              "x": 0.3,
-              "y": 0.5,
+              "x": 0.2996,
+              "y": 0.4873,
               "uniqueID": "id-72262",
               "name": "Motor Control",
               "topLevel": false,
@@ -66188,8 +66188,8 @@
                 },
                 {
                   "atomType": "Molecule",
-                  "x": 0.45,
-                  "y": 0.2,
+                  "x": 0.4471,
+                  "y": 0.2181,
                   "uniqueID": "id-72795",
                   "name": "Rain Covers",
                   "topLevel": false,
@@ -66603,8 +66603,8 @@
                     },
                     {
                       "atomType": "GitHubMolecule",
-                      "x": 0.15,
-                      "y": 0.5,
+                      "x": 0.1501,
+                      "y": 0.5156,
                       "uniqueID": "id-87607",
                       "name": "Speed_Controller_Rain_Cover",
                       "topLevel": false,
