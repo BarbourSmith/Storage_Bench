@@ -2053,8 +2053,8 @@
     },
     {
       "atomType": "GitHubMolecule",
-      "x": 0.8955,
-      "y": 0.6346,
+      "x": 0.8968,
+      "y": 0.5892,
       "uniqueID": "id-19832",
       "name": "Cross-Section",
       "ioValues": [
@@ -7349,8 +7349,8 @@
     },
     {
       "atomType": "Molecule",
-      "x": 0.5608,
-      "y": 0.8272,
+      "x": 0.5595,
+      "y": 0.7989,
       "uniqueID": "id-9996",
       "name": "Electronics",
       "topLevel": false,
