@@ -91739,8 +91739,8 @@
             },
             {
               "atomType": "Tag",
-              "x": 0.85,
-              "y": 0.35,
+              "x": 0.8194,
+              "y": 0.3399,
               "uniqueID": "id-87285",
               "name": "Wood Panels",
               "ioValues": [
@@ -91752,6 +91752,19 @@
               "tags": [
                 "Wood Panels"
               ]
+            },
+            {
+              "atomType": "Color",
+              "x": 0.8882,
+              "y": 0.2833,
+              "uniqueID": "id-89419",
+              "ioValues": [
+                {
+                  "name": "geometry",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                }
+              ],
+              "selectedColor": "Glass"
             }
           ],
           "allConnectors": [
@@ -91811,8 +91824,13 @@
               "ap2ID": "id-86409"
             },
             {
-              "ap2Name": "number or geometry",
+              "ap2Name": "geometry",
               "ap1ID": "id-87285",
+              "ap2ID": "id-89419"
+            },
+            {
+              "ap2Name": "number or geometry",
+              "ap1ID": "id-89419",
               "ap2ID": "id-86222"
             }
           ],
