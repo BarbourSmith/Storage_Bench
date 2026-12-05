@@ -48,59 +48,6 @@
       "max": 97
     },
     {
-      "atomType": "ExtractTag",
-      "x": 0.8168,
-      "y": 0.1558,
-      "uniqueID": "id-49388",
-      "name": "Extract Electronics",
-      "ioValues": [
-        {
-          "name": "geometry",
-          "ioValue": "__GEOMETRY_INPUT__"
-        }
-      ],
-      "tagIndex": 0,
-      "selectedTags": [
-        "Electronics"
-      ],
-      "includeUntagged": false,
-      "notKeepOut": false
-    },
-    {
-      "atomType": "Export",
-      "x": 0.9259,
-      "y": 0.1955,
-      "uniqueID": "id-49391",
-      "ioValues": [
-        {
-          "name": "geometry",
-          "ioValue": "__GEOMETRY_INPUT__"
-        },
-        {
-          "name": "File Type",
-          "ioValue": "STEP",
-          "currentEquation": "STEP"
-        },
-        {
-          "name": "Resolution (dpi)",
-          "ioValue": 96
-        },
-        {
-          "name": "STL Tolerance",
-          "ioValue": 0.05
-        },
-        {
-          "name": "Part Name",
-          "ioValue": "Electronics",
-          "currentEquation": "Electronics"
-        }
-      ],
-      "type": null,
-      "resolution": 96,
-      "importIndex": 0,
-      "partName": "Electronics"
-    },
-    {
       "atomType": "Molecule",
       "x": 0.4623,
       "y": 0.4278,
@@ -92543,19 +92490,9 @@
       "ap2ID": "id-69658"
     },
     {
-      "ap2Name": "geometry",
-      "ap1ID": "id-49388",
-      "ap2ID": "id-49391"
-    },
-    {
       "ap2Name": "number or geometry",
       "ap1ID": "id-69658",
       "ap2ID": "id-2"
-    },
-    {
-      "ap2Name": "geometry",
-      "ap1ID": "id-69658",
-      "ap2ID": "id-49388"
     },
     {
       "ap2Name": "Bench",
