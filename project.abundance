@@ -39,7 +39,7 @@
     {
       "atomType": "Input",
       "x": 0.0254,
-      "y": 0.2462,
+      "y": 0.5779,
       "uniqueID": "id-2783",
       "name": "Lid_Angle",
       "type": "range",
