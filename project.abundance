@@ -39,7 +39,7 @@
     {
       "atomType": "Input",
       "x": 0.0254,
-      "y": 0.7082,
+      "y": 0.2462,
       "uniqueID": "id-2783",
       "name": "Lid_Angle",
       "type": "range",
@@ -102,8 +102,8 @@
     },
     {
       "atomType": "Molecule",
-      "x": 0.4577,
-      "y": 0.4278,
+      "x": 0.461,
+      "y": 0.4249,
       "uniqueID": "id-69658",
       "name": "Bench",
       "ioValues": [
@@ -1049,8 +1049,8 @@
         },
         {
           "atomType": "Molecule",
-          "x": 0.5794,
-          "y": 0.7479,
+          "x": 0.5728,
+          "y": 0.728,
           "uniqueID": "id-69974",
           "name": "Electronics",
           "topLevel": false,
