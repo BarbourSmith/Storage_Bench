@@ -47,7 +47,7 @@
         {
           "atomType": "Molecule",
           "x": 0.05,
-          "y": 0.1333,
+          "y": 0.2,
           "uniqueID": "id-130827",
           "name": "Barge Hull",
           "topLevel": false,
@@ -162,7 +162,7 @@
         {
           "atomType": "Molecule",
           "x": 0.05,
-          "y": 0.3278,
+          "y": 0.4,
           "uniqueID": "id-130848",
           "name": "Sauna",
           "topLevel": false,
@@ -277,7 +277,7 @@
         {
           "atomType": "Molecule",
           "x": 0.05,
-          "y": 0.5222,
+          "y": 0.6,
           "uniqueID": "id-130869",
           "name": "Fire Pit",
           "topLevel": false,
@@ -388,7 +388,7 @@
         {
           "atomType": "Molecule",
           "x": 0.05,
-          "y": 0.7167,
+          "y": 0.8,
           "uniqueID": "id-130889",
           "name": "Swim Ladder",
           "topLevel": false,
@@ -500,121 +500,6 @@
           "fileTypeVersion": 1
         },
         {
-          "atomType": "Molecule",
-          "x": 0.05,
-          "y": 0.9111,
-          "uniqueID": "id-130910",
-          "name": "Outboards",
-          "topLevel": false,
-          "allAtoms": [
-            {
-              "atomType": "Output",
-              "x": 0.98,
-              "y": 0.5,
-              "uniqueID": "id-130912",
-              "ioValues": [
-                {
-                  "name": "number or geometry",
-                  "ioValue": "__GEOMETRY_INPUT__"
-                }
-              ]
-            },
-            {
-              "atomType": "Rectangle",
-              "x": 0.05,
-              "y": 0.5,
-              "uniqueID": "id-130914",
-              "ioValues": [
-                {
-                  "name": "x length",
-                  "ioValue": 411.1
-                },
-                {
-                  "name": "y length",
-                  "ioValue": 940
-                }
-              ]
-            },
-            {
-              "atomType": "Extrude",
-              "x": 0.2825,
-              "y": 0.5,
-              "uniqueID": "id-130918",
-              "ioValues": [
-                {
-                  "name": "geometry",
-                  "ioValue": "__GEOMETRY_INPUT__"
-                },
-                {
-                  "name": "height",
-                  "ioValue": 1039
-                }
-              ]
-            },
-            {
-              "atomType": "Color",
-              "x": 0.515,
-              "y": 0.5,
-              "uniqueID": "id-130922",
-              "ioValues": [
-                {
-                  "name": "geometry",
-                  "ioValue": "__GEOMETRY_INPUT__"
-                }
-              ],
-              "selectedColor": "Black"
-            },
-            {
-              "atomType": "Move",
-              "x": 0.7475,
-              "y": 0.5,
-              "uniqueID": "id-130925",
-              "ioValues": [
-                {
-                  "name": "geometry",
-                  "ioValue": "__GEOMETRY_INPUT__"
-                },
-                {
-                  "name": "xDist",
-                  "ioValue": 5603.45
-                },
-                {
-                  "name": "yDist",
-                  "ioValue": 0,
-                  "currentEquation": "0"
-                },
-                {
-                  "name": "zDist",
-                  "ioValue": -800
-                }
-              ]
-            }
-          ],
-          "allConnectors": [
-            {
-              "ap2Name": "geometry",
-              "ap1ID": "id-130914",
-              "ap2ID": "id-130918"
-            },
-            {
-              "ap2Name": "geometry",
-              "ap1ID": "id-130918",
-              "ap2ID": "id-130922"
-            },
-            {
-              "ap2Name": "geometry",
-              "ap1ID": "id-130922",
-              "ap2ID": "id-130925"
-            },
-            {
-              "ap2Name": "number or geometry",
-              "ap1ID": "id-130925",
-              "ap2ID": "id-130912"
-            }
-          ],
-          "fileTypeVersion": 1
-        },
-        {
           "atomType": "Assembly",
           "x": 0.2825,
           "y": 0.5,
@@ -642,10 +527,6 @@
             },
             {
               "name": "Shape5",
-              "ioValue": "__GEOMETRY_INPUT__"
-            },
-            {
-              "name": "Shape6",
               "ioValue": "__GEOMETRY_INPUT__"
             }
           ]
@@ -719,11 +600,6 @@
         {
           "ap2Name": "Shape4",
           "ap1ID": "id-130889",
-          "ap2ID": "id-130931"
-        },
-        {
-          "ap2Name": "Shape5",
-          "ap1ID": "id-130910",
           "ap2ID": "id-130931"
         },
         {
