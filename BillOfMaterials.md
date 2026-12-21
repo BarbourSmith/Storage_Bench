@@ -7,7 +7,7 @@
 |Bus bar, 12 terminals, 1/4 in stud, with cover, red|1|$0.00||
 |Bus bar, 12 terminals, 1/4 in stud, with cover, black|1|$0.00||
 |Ring terminal, #8 screw, 22-16 AWG|2|$0.00||
-|Aluminum U-channel, 1/2 x 1/2 x 1/16 in, 48 in length|1|$8.32|https://orangealuminum.com/c6305000500063/|
+|Aluminum U-channel, 1/2 x 1/2 x 1/16 in, 48 in length|3|$24.96|https://orangealuminum.com/c6305000500063/|
 |RED WOLF 60A waterproof circuit breaker, surface mount, manual reset|5|$79.95|[Amazon](https://www.amazon.com/dp/B08LYG7ZYF?tag=maslowcnc01-20)|
 |Nilight 30 A RV shore power inlet, 125 V, NEMA L5-30P (50397RV)|1|$19.54|[Amazon](https://www.amazon.com/dp/B0CPSHZDF4?tag=maslowcnc01-20)|
 |YRDZXG 12V 5A 60W 24V to 12V Step-Down Power Adapter|1|$9.99|[Amazon](https://www.amazon.com/dp/B0CSPK54RC?tag=maslowcnc01-20)|
@@ -18,6 +18,6 @@
 |KeBen heavy duty power strip surge protector, individual switches, 6 ft, 15 A|1|$24.99|[Amazon](https://www.amazon.com/dp/B0G8J8RVSD?tag=maslowcnc01-20)|
 |Ancor 8 AWG marine battery cable, red (by the foot)|30|$59.70|https://www.wholesalemarine.com/ancor-8-gauge-marine-battery-cable-per-foot|
 |Ancor 8 AWG marine battery cable, black (by the foot)|22|$43.78|https://www.wholesalemarine.com/ancor-8-gauge-marine-battery-cable-per-foot|
-|Total: |105|$2206.13| |
+|Total: |107|$2222.77| |
 
 _Amazon links in this list are affiliate links to fund development_
