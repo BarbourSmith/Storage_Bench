@@ -642,8 +642,8 @@
     },
     {
       "atomType": "Molecule",
-      "x": 0.2689,
-      "y": 0.3898,
+      "x": 0.2731,
+      "y": 0.3492,
       "uniqueID": "id-143676",
       "name": "Electronics Crate",
       "topLevel": false,
