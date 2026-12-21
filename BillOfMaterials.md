@@ -16,8 +16,9 @@
 |TRUVALUX 12V 100Ah LiFePO4 battery, Group 24, Bluetooth|8|$1519.92|[Amazon](https://www.amazon.com/dp/B0DZXDWJXR?tag=maslowcnc01-20)|
 |Geosiry 8 AWG 1 ft battery cables, 3/8 in lugs (pack of 1 red + 1 black)|5|$39.99|[Amazon](https://www.amazon.com/dp/B0F9WGB8Y8?tag=maslowcnc01-20)|
 |KeBen heavy duty power strip surge protector, individual switches, 6 ft, 15 A|1|$24.99|[Amazon](https://www.amazon.com/dp/B0G8J8RVSD?tag=maslowcnc01-20)|
+|Sea-Dog 205142-1 butt hinge, 316 stainless, 2 x 2 in|6|$115.32|https://www.fisheriessupply.com/sea-dog-line-butt-hinge-205140-2/205142-1|
 |Ancor 8 AWG marine battery cable, red (by the foot)|30|$59.70|https://www.wholesalemarine.com/ancor-8-gauge-marine-battery-cable-per-foot|
 |Ancor 8 AWG marine battery cable, black (by the foot)|22|$43.78|https://www.wholesalemarine.com/ancor-8-gauge-marine-battery-cable-per-foot|
-|Total: |107|$2222.77| |
+|Total: |113|$2338.09| |
 
 _Amazon links in this list are affiliate links to fund development_
