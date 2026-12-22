@@ -19,7 +19,7 @@
     },
     {
       "name": "Middle_Lid_Angle",
-      "ioValue": 40
+      "ioValue": 0
     }
   ],
   "topLevel": true,
@@ -778,8 +778,7 @@
                 },
                 {
                   "name": "zDist",
-                  "ioValue": 0,
-                  "currentEquation": "0"
+                  "ioValue": 0
                 }
               ]
             },
@@ -934,8 +933,7 @@
                     },
                     {
                       "name": "zDist",
-                      "ioValue": 0,
-                      "currentEquation": "0"
+                      "ioValue": 0
                     }
                   ]
                 },
@@ -1007,8 +1005,7 @@
                     },
                     {
                       "name": "zDist",
-                      "ioValue": 0,
-                      "currentEquation": "0"
+                      "ioValue": 0
                     }
                   ]
                 },
@@ -1160,8 +1157,7 @@
                     },
                     {
                       "name": "xDist",
-                      "ioValue": 0,
-                      "currentEquation": "0"
+                      "ioValue": 0
                     },
                     {
                       "name": "yDist",
@@ -1169,8 +1165,7 @@
                     },
                     {
                       "name": "zDist",
-                      "ioValue": 0,
-                      "currentEquation": "0"
+                      "ioValue": 0
                     }
                   ]
                 },
@@ -1210,8 +1205,7 @@
                     },
                     {
                       "name": "xDist",
-                      "ioValue": 0,
-                      "currentEquation": "0"
+                      "ioValue": 0
                     },
                     {
                       "name": "yDist",
@@ -1219,8 +1213,7 @@
                     },
                     {
                       "name": "zDist",
-                      "ioValue": 0,
-                      "currentEquation": "0"
+                      "ioValue": 0
                     }
                   ]
                 },
@@ -1268,8 +1261,7 @@
                     },
                     {
                       "name": "zDist",
-                      "ioValue": 0,
-                      "currentEquation": "0"
+                      "ioValue": 0
                     }
                   ]
                 },
@@ -1317,8 +1309,7 @@
                     },
                     {
                       "name": "zDist",
-                      "ioValue": 0,
-                      "currentEquation": "0"
+                      "ioValue": 0
                     }
                   ]
                 },
@@ -1366,8 +1357,7 @@
                     },
                     {
                       "name": "zDist",
-                      "ioValue": 0,
-                      "currentEquation": "0"
+                      "ioValue": 0
                     }
                   ]
                 },
@@ -1657,8 +1647,7 @@
                         },
                         {
                           "name": "zDist",
-                          "ioValue": 0,
-                          "currentEquation": "0"
+                          "ioValue": 0
                         }
                       ]
                     },
@@ -1730,8 +1719,7 @@
                         },
                         {
                           "name": "zDist",
-                          "ioValue": 0,
-                          "currentEquation": "0"
+                          "ioValue": 0
                         }
                       ]
                     },
@@ -1803,8 +1791,7 @@
                         },
                         {
                           "name": "zDist",
-                          "ioValue": 0,
-                          "currentEquation": "0"
+                          "ioValue": 0
                         }
                       ]
                     },
@@ -1974,8 +1961,7 @@
                     },
                     {
                       "name": "zDist",
-                      "ioValue": 0,
-                      "currentEquation": "0"
+                      "ioValue": 0
                     }
                   ]
                 },
@@ -2140,8 +2126,7 @@
                         },
                         {
                           "name": "zDist",
-                          "ioValue": 0,
-                          "currentEquation": "0"
+                          "ioValue": 0
                         }
                       ]
                     },
@@ -2189,8 +2174,7 @@
                         },
                         {
                           "name": "zDist",
-                          "ioValue": 0,
-                          "currentEquation": "0"
+                          "ioValue": 0
                         }
                       ]
                     },
@@ -2238,8 +2222,7 @@
                         },
                         {
                           "name": "zDist",
-                          "ioValue": 0,
-                          "currentEquation": "0"
+                          "ioValue": 0
                         }
                       ]
                     },
@@ -2287,8 +2270,7 @@
                         },
                         {
                           "name": "zDist",
-                          "ioValue": 0,
-                          "currentEquation": "0"
+                          "ioValue": 0
                         }
                       ]
                     },
@@ -2336,8 +2318,7 @@
                         },
                         {
                           "name": "zDist",
-                          "ioValue": 0,
-                          "currentEquation": "0"
+                          "ioValue": 0
                         }
                       ]
                     },
@@ -2385,8 +2366,7 @@
                         },
                         {
                           "name": "zDist",
-                          "ioValue": 0,
-                          "currentEquation": "0"
+                          "ioValue": 0
                         }
                       ]
                     },
@@ -2536,8 +2516,7 @@
                     },
                     {
                       "name": "xDist",
-                      "ioValue": 0,
-                      "currentEquation": "0"
+                      "ioValue": 0
                     },
                     {
                       "name": "yDist",
@@ -2545,8 +2524,7 @@
                     },
                     {
                       "name": "zDist",
-                      "ioValue": 0,
-                      "currentEquation": "0"
+                      "ioValue": 0
                     }
                   ]
                 },
@@ -2586,8 +2564,7 @@
                     },
                     {
                       "name": "xDist",
-                      "ioValue": 0,
-                      "currentEquation": "0"
+                      "ioValue": 0
                     },
                     {
                       "name": "yDist",
@@ -2595,8 +2572,7 @@
                     },
                     {
                       "name": "zDist",
-                      "ioValue": 0,
-                      "currentEquation": "0"
+                      "ioValue": 0
                     }
                   ]
                 },
@@ -2644,8 +2620,7 @@
                     },
                     {
                       "name": "zDist",
-                      "ioValue": 0,
-                      "currentEquation": "0"
+                      "ioValue": 0
                     }
                   ]
                 },
@@ -2693,8 +2668,7 @@
                     },
                     {
                       "name": "zDist",
-                      "ioValue": 0,
-                      "currentEquation": "0"
+                      "ioValue": 0
                     }
                   ]
                 },
@@ -2979,8 +2953,7 @@
                         },
                         {
                           "name": "zDist",
-                          "ioValue": 0,
-                          "currentEquation": "0"
+                          "ioValue": 0
                         }
                       ]
                     },
@@ -3012,13 +2985,11 @@
                         },
                         {
                           "name": "x-axis degrees",
-                          "ioValue": 0,
-                          "currentEquation": "0"
+                          "ioValue": 0
                         },
                         {
                           "name": "y-axis degrees",
-                          "ioValue": 0,
-                          "currentEquation": "0"
+                          "ioValue": 0
                         },
                         {
                           "name": "z-axis degrees",
@@ -3046,8 +3017,7 @@
                         },
                         {
                           "name": "zDist",
-                          "ioValue": 0,
-                          "currentEquation": "0"
+                          "ioValue": 0
                         }
                       ]
                     },
@@ -3119,8 +3089,7 @@
                         },
                         {
                           "name": "zDist",
-                          "ioValue": 0,
-                          "currentEquation": "0"
+                          "ioValue": 0
                         }
                       ]
                     },
@@ -3152,13 +3121,11 @@
                         },
                         {
                           "name": "x-axis degrees",
-                          "ioValue": 0,
-                          "currentEquation": "0"
+                          "ioValue": 0
                         },
                         {
                           "name": "y-axis degrees",
-                          "ioValue": 0,
-                          "currentEquation": "0"
+                          "ioValue": 0
                         },
                         {
                           "name": "z-axis degrees",
@@ -3186,8 +3153,7 @@
                         },
                         {
                           "name": "zDist",
-                          "ioValue": 0,
-                          "currentEquation": "0"
+                          "ioValue": 0
                         }
                       ]
                     },
@@ -3371,8 +3337,7 @@
                     },
                     {
                       "name": "zDist",
-                      "ioValue": 0,
-                      "currentEquation": "0"
+                      "ioValue": 0
                     }
                   ]
                 },
@@ -3537,8 +3502,7 @@
                         },
                         {
                           "name": "zDist",
-                          "ioValue": 0,
-                          "currentEquation": "0"
+                          "ioValue": 0
                         }
                       ]
                     },
@@ -3586,8 +3550,7 @@
                         },
                         {
                           "name": "zDist",
-                          "ioValue": 0,
-                          "currentEquation": "0"
+                          "ioValue": 0
                         }
                       ]
                     },
@@ -3635,8 +3598,7 @@
                         },
                         {
                           "name": "zDist",
-                          "ioValue": 0,
-                          "currentEquation": "0"
+                          "ioValue": 0
                         }
                       ]
                     },
@@ -3684,8 +3646,7 @@
                         },
                         {
                           "name": "zDist",
-                          "ioValue": 0,
-                          "currentEquation": "0"
+                          "ioValue": 0
                         }
                       ]
                     },
@@ -3733,8 +3694,7 @@
                         },
                         {
                           "name": "zDist",
-                          "ioValue": 0,
-                          "currentEquation": "0"
+                          "ioValue": 0
                         }
                       ]
                     },
@@ -3782,8 +3742,7 @@
                         },
                         {
                           "name": "zDist",
-                          "ioValue": 0,
-                          "currentEquation": "0"
+                          "ioValue": 0
                         }
                       ]
                     },
@@ -3831,8 +3790,7 @@
                         },
                         {
                           "name": "zDist",
-                          "ioValue": 0,
-                          "currentEquation": "0"
+                          "ioValue": 0
                         }
                       ]
                     },
@@ -3880,8 +3838,7 @@
                         },
                         {
                           "name": "zDist",
-                          "ioValue": 0,
-                          "currentEquation": "0"
+                          "ioValue": 0
                         }
                       ]
                     },
@@ -4059,8 +4016,7 @@
                     },
                     {
                       "name": "xDist",
-                      "ioValue": 0,
-                      "currentEquation": "0"
+                      "ioValue": 0
                     },
                     {
                       "name": "yDist",
@@ -4068,8 +4024,7 @@
                     },
                     {
                       "name": "zDist",
-                      "ioValue": 0,
-                      "currentEquation": "0"
+                      "ioValue": 0
                     }
                   ]
                 },
@@ -4109,8 +4064,7 @@
                     },
                     {
                       "name": "xDist",
-                      "ioValue": 0,
-                      "currentEquation": "0"
+                      "ioValue": 0
                     },
                     {
                       "name": "yDist",
@@ -4118,8 +4072,7 @@
                     },
                     {
                       "name": "zDist",
-                      "ioValue": 0,
-                      "currentEquation": "0"
+                      "ioValue": 0
                     }
                   ]
                 },
@@ -4159,8 +4112,7 @@
                     },
                     {
                       "name": "xDist",
-                      "ioValue": 0,
-                      "currentEquation": "0"
+                      "ioValue": 0
                     },
                     {
                       "name": "yDist",
@@ -4168,8 +4120,7 @@
                     },
                     {
                       "name": "zDist",
-                      "ioValue": 0,
-                      "currentEquation": "0"
+                      "ioValue": 0
                     }
                   ]
                 },
@@ -4209,8 +4160,7 @@
                     },
                     {
                       "name": "xDist",
-                      "ioValue": 0,
-                      "currentEquation": "0"
+                      "ioValue": 0
                     },
                     {
                       "name": "yDist",
@@ -4218,8 +4168,7 @@
                     },
                     {
                       "name": "zDist",
-                      "ioValue": 0,
-                      "currentEquation": "0"
+                      "ioValue": 0
                     }
                   ]
                 },
@@ -4267,8 +4216,7 @@
                     },
                     {
                       "name": "zDist",
-                      "ioValue": 0,
-                      "currentEquation": "0"
+                      "ioValue": 0
                     }
                   ]
                 },
@@ -4451,8 +4399,7 @@
             },
             {
               "name": "xDist",
-              "ioValue": 0,
-              "currentEquation": "0"
+              "ioValue": 0
             },
             {
               "name": "yDist",
@@ -4460,8 +4407,7 @@
             },
             {
               "name": "zDist",
-              "ioValue": 0,
-              "currentEquation": "0"
+              "ioValue": 0
             }
           ]
         },
@@ -4477,8 +4423,7 @@
             },
             {
               "name": "xDist",
-              "ioValue": 0,
-              "currentEquation": "0"
+              "ioValue": 0
             },
             {
               "name": "yDist",
@@ -4486,8 +4431,7 @@
             },
             {
               "name": "zDist",
-              "ioValue": 0,
-              "currentEquation": "0"
+              "ioValue": 0
             }
           ]
         },
@@ -4503,8 +4447,7 @@
             },
             {
               "name": "xDist",
-              "ioValue": 0,
-              "currentEquation": "0"
+              "ioValue": 0
             },
             {
               "name": "yDist",
@@ -4512,8 +4455,7 @@
             },
             {
               "name": "zDist",
-              "ioValue": 0,
-              "currentEquation": "0"
+              "ioValue": 0
             }
           ]
         },
@@ -4529,8 +4471,7 @@
             },
             {
               "name": "xDist",
-              "ioValue": 0,
-              "currentEquation": "0"
+              "ioValue": 0
             },
             {
               "name": "yDist",
@@ -4538,8 +4479,7 @@
             },
             {
               "name": "zDist",
-              "ioValue": 0,
-              "currentEquation": "0"
+              "ioValue": 0
             }
           ]
         },
@@ -4684,7 +4624,7 @@
     {
       "atomType": "Molecule",
       "x": 0.3644,
-      "y": 0.5756,
+      "y": 0.5562,
       "uniqueID": "id-69658",
       "name": "Bench",
       "ioValues": [
@@ -4702,7 +4642,7 @@
         },
         {
           "name": "Middle_Lid_Angle",
-          "ioValue": 40
+          "ioValue": 0
         }
       ],
       "topLevel": false,
@@ -4742,7 +4682,7 @@
             },
             {
               "name": "Middle_Lid_Angle",
-              "ioValue": 40
+              "ioValue": 0
             },
             {
               "name": "Right_Lid_Angle",
@@ -5601,7 +5541,7 @@
               "ioValues": [
                 {
                   "name": "Angle",
-                  "ioValue": 40
+                  "ioValue": 0
                 },
                 {
                   "name": "Hinge",
@@ -5807,7 +5747,7 @@
                     },
                     {
                       "name": "x-axis degrees",
-                      "ioValue": -44,
+                      "ioValue": -4,
                       "currentEquation": "-1*(Angle+Drain_Slope)"
                     },
                     {
@@ -93510,7 +93450,7 @@
             },
             {
               "name": "Middle_Lid_Angle",
-              "ioValue": 40
+              "ioValue": 0
             }
           ],
           "topLevel": false,
@@ -96697,7 +96637,7 @@
                 },
                 {
                   "name": "Middle_Lid_Angle",
-                  "ioValue": 40
+                  "ioValue": 0
                 },
                 {
                   "name": "Drain_Slope",
@@ -96992,7 +96932,7 @@
                   "ioValues": [
                     {
                       "name": "Lid_Angle",
-                      "ioValue": 40
+                      "ioValue": 0
                     }
                   ],
                   "topLevel": false,
@@ -97158,7 +97098,7 @@
                         },
                         {
                           "name": "x-axis degrees",
-                          "ioValue": -44,
+                          "ioValue": -4,
                           "currentEquation": "-1*(Lid_Angle+Drain_Slope)"
                         },
                         {
