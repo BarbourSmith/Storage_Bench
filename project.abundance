@@ -1249,12 +1249,12 @@
                     },
                     {
                       "name": "yDist",
-                      "ioValue": 276.225,
+                      "ioValue": 261.225,
                       "currentEquation": "Bench_Depth/2-Back_Inset+3.175"
                     },
                     {
                       "name": "zDist",
-                      "ioValue": 537.5818150929721,
+                      "ioValue": 539.6796194512774,
                       "currentEquation": "Bench_Height-Wood_Thickness*cos(Drain_Slope*pi/180)-(Bench_Depth-Back_Inset)*tan(Drain_Slope*pi/180)-3.175"
                     }
                   ]
@@ -1276,12 +1276,12 @@
                     },
                     {
                       "name": "yDist",
-                      "ioValue": 276.225,
+                      "ioValue": 261.225,
                       "currentEquation": "Bench_Depth/2-Back_Inset+3.175"
                     },
                     {
                       "name": "zDist",
-                      "ioValue": 537.5818150929721,
+                      "ioValue": 539.6796194512774,
                       "currentEquation": "Bench_Height-Wood_Thickness*cos(Drain_Slope*pi/180)-(Bench_Depth-Back_Inset)*tan(Drain_Slope*pi/180)-3.175"
                     }
                   ]
@@ -1405,12 +1405,12 @@
                     },
                     {
                       "name": "yDist",
-                      "ioValue": 276.225,
+                      "ioValue": 261.225,
                       "currentEquation": "Bench_Depth/2-Back_Inset+3.175"
                     },
                     {
                       "name": "zDist",
-                      "ioValue": 537.5818150929721,
+                      "ioValue": 539.6796194512774,
                       "currentEquation": "Bench_Height-Wood_Thickness*cos(Drain_Slope*pi/180)-(Bench_Depth-Back_Inset)*tan(Drain_Slope*pi/180)-3.175"
                     }
                   ]
@@ -1482,7 +1482,7 @@
                     },
                     {
                       "name": "yDist",
-                      "ioValue": -555.4887426637125,
+                      "ioValue": -525.4887426637125,
                       "currentEquation": "-1*(3.175*cos(Drain_Slope*pi/180)+3.175*sin(Drain_Slope*pi/180)+Bench_Depth-Back_Inset+6)"
                     },
                     {
@@ -1509,7 +1509,7 @@
                     },
                     {
                       "name": "yDist",
-                      "ioValue": -273.05,
+                      "ioValue": -258.05,
                       "currentEquation": "Bench_Depth/-2"
                     },
                     {
@@ -1692,12 +1692,12 @@
                     },
                     {
                       "name": "yDist",
-                      "ioValue": 276.225,
+                      "ioValue": 261.225,
                       "currentEquation": "Bench_Depth/2-Back_Inset+3.175"
                     },
                     {
                       "name": "zDist",
-                      "ioValue": 537.5818150929721,
+                      "ioValue": 539.6796194512774,
                       "currentEquation": "Bench_Height-Wood_Thickness*cos(Drain_Slope*pi/180)-(Bench_Depth-Back_Inset)*tan(Drain_Slope*pi/180)-3.175"
                     }
                   ]
@@ -1719,12 +1719,12 @@
                     },
                     {
                       "name": "yDist",
-                      "ioValue": 276.225,
+                      "ioValue": 261.225,
                       "currentEquation": "Bench_Depth/2-Back_Inset+3.175"
                     },
                     {
                       "name": "zDist",
-                      "ioValue": 537.5818150929721,
+                      "ioValue": 539.6796194512774,
                       "currentEquation": "Bench_Height-Wood_Thickness*cos(Drain_Slope*pi/180)-(Bench_Depth-Back_Inset)*tan(Drain_Slope*pi/180)-3.175"
                     }
                   ]
@@ -1848,12 +1848,12 @@
                     },
                     {
                       "name": "yDist",
-                      "ioValue": 276.225,
+                      "ioValue": 261.225,
                       "currentEquation": "Bench_Depth/2-Back_Inset+3.175"
                     },
                     {
                       "name": "zDist",
-                      "ioValue": 537.5818150929721,
+                      "ioValue": 539.6796194512774,
                       "currentEquation": "Bench_Height-Wood_Thickness*cos(Drain_Slope*pi/180)-(Bench_Depth-Back_Inset)*tan(Drain_Slope*pi/180)-3.175"
                     }
                   ]
@@ -1925,7 +1925,7 @@
                     },
                     {
                       "name": "yDist",
-                      "ioValue": -555.4887426637125,
+                      "ioValue": -525.4887426637125,
                       "currentEquation": "-1*(3.175*cos(Drain_Slope*pi/180)+3.175*sin(Drain_Slope*pi/180)+Bench_Depth-Back_Inset+6)"
                     },
                     {
@@ -1952,7 +1952,7 @@
                     },
                     {
                       "name": "yDist",
-                      "ioValue": -273.05,
+                      "ioValue": -258.05,
                       "currentEquation": "Bench_Depth/-2"
                     },
                     {
@@ -2135,12 +2135,12 @@
                     },
                     {
                       "name": "yDist",
-                      "ioValue": 276.225,
+                      "ioValue": 261.225,
                       "currentEquation": "Bench_Depth/2-Back_Inset+3.175"
                     },
                     {
                       "name": "zDist",
-                      "ioValue": 537.5818150929721,
+                      "ioValue": 539.6796194512774,
                       "currentEquation": "Bench_Height-Wood_Thickness*cos(Drain_Slope*pi/180)-(Bench_Depth-Back_Inset)*tan(Drain_Slope*pi/180)-3.175"
                     }
                   ]
@@ -2162,12 +2162,12 @@
                     },
                     {
                       "name": "yDist",
-                      "ioValue": 276.225,
+                      "ioValue": 261.225,
                       "currentEquation": "Bench_Depth/2-Back_Inset+3.175"
                     },
                     {
                       "name": "zDist",
-                      "ioValue": 537.5818150929721,
+                      "ioValue": 539.6796194512774,
                       "currentEquation": "Bench_Height-Wood_Thickness*cos(Drain_Slope*pi/180)-(Bench_Depth-Back_Inset)*tan(Drain_Slope*pi/180)-3.175"
                     }
                   ]
@@ -2291,12 +2291,12 @@
                     },
                     {
                       "name": "yDist",
-                      "ioValue": 276.225,
+                      "ioValue": 261.225,
                       "currentEquation": "Bench_Depth/2-Back_Inset+3.175"
                     },
                     {
                       "name": "zDist",
-                      "ioValue": 537.5818150929721,
+                      "ioValue": 539.6796194512774,
                       "currentEquation": "Bench_Height-Wood_Thickness*cos(Drain_Slope*pi/180)-(Bench_Depth-Back_Inset)*tan(Drain_Slope*pi/180)-3.175"
                     }
                   ]
@@ -2368,7 +2368,7 @@
                     },
                     {
                       "name": "yDist",
-                      "ioValue": -555.4887426637125,
+                      "ioValue": -525.4887426637125,
                       "currentEquation": "-1*(3.175*cos(Drain_Slope*pi/180)+3.175*sin(Drain_Slope*pi/180)+Bench_Depth-Back_Inset+6)"
                     },
                     {
@@ -2395,7 +2395,7 @@
                     },
                     {
                       "name": "yDist",
-                      "ioValue": -273.05,
+                      "ioValue": -258.05,
                       "currentEquation": "Bench_Depth/-2"
                     },
                     {
@@ -3873,7 +3873,7 @@
           "y": 0.52,
           "uniqueID": "id-69663",
           "name": "Bench_Depth",
-          "value": 546.1
+          "value": 516.1
         },
         {
           "atomType": "Constant",
@@ -3945,7 +3945,7 @@
           "y": 0.94,
           "uniqueID": "id-69672",
           "name": "Shore_Inlet_Y",
-          "value": 110
+          "value": 125
         },
         {
           "atomType": "Constant",
@@ -3984,7 +3984,7 @@
             },
             {
               "name": "Bench_Depth",
-              "ioValue": 546.1,
+              "ioValue": 516.1,
               "currentEquation": "Bench_Depth"
             }
           ],
@@ -4059,7 +4059,7 @@
                 },
                 {
                   "name": "Height",
-                  "ioValue": 495.75681509297203,
+                  "ioValue": 497.85461945127736,
                   "currentEquation": "Bench_Height-Wood_Thickness*cos(Drain_Slope*pi/180)-(Bench_Depth-Back_Inset)*tan(Drain_Slope*pi/180)-2-Wood_Thickness-25"
                 }
               ],
@@ -4125,7 +4125,7 @@
                     },
                     {
                       "name": "height",
-                      "ioValue": 495.75681509297203,
+                      "ioValue": 497.85461945127736,
                       "currentEquation": "Height"
                     }
                   ]
@@ -4162,7 +4162,7 @@
                 },
                 {
                   "name": "yDist",
-                  "ioValue": -236.05,
+                  "ioValue": -221.05,
                   "currentEquation": "Wood_Thickness+(Block_Size-Bench_Depth)/2"
                 },
                 {
@@ -4189,7 +4189,7 @@
                 },
                 {
                   "name": "yDist",
-                  "ioValue": -236.05,
+                  "ioValue": -221.05,
                   "currentEquation": "Wood_Thickness+(Block_Size-Bench_Depth)/2"
                 },
                 {
@@ -4216,7 +4216,7 @@
                 },
                 {
                   "name": "yDist",
-                  "ioValue": 236.05,
+                  "ioValue": 221.05,
                   "currentEquation": "(Bench_Depth-Block_Size)/2-Back_Inset-Wood_Thickness"
                 },
                 {
@@ -4243,7 +4243,7 @@
                 },
                 {
                   "name": "yDist",
-                  "ioValue": 236.05,
+                  "ioValue": 221.05,
                   "currentEquation": "(Bench_Depth-Block_Size)/2-Back_Inset-Wood_Thickness"
                 },
                 {
@@ -4378,7 +4378,7 @@
             },
             {
               "name": "Bench_Depth",
-              "ioValue": 546.1,
+              "ioValue": 516.1,
               "currentEquation": "Bench_Depth"
             }
           ],
@@ -4436,12 +4436,12 @@
                     },
                     {
                       "name": "yDist",
-                      "ioValue": 273.05,
+                      "ioValue": 258.05,
                       "currentEquation": "Bench_Depth/2-Back_Inset"
                     },
                     {
                       "name": "zDist",
-                      "ioValue": 534.3913090401566,
+                      "ioValue": 536.4891133984619,
                       "currentEquation": "Bench_Height-Wood_Thickness*cos(Drain_Slope*pi/180)-(Bench_Depth-Back_Inset)*tan(Drain_Slope*pi/180)-6.35/cos(Drain_Slope*pi/180)"
                     }
                   ]
@@ -4463,12 +4463,12 @@
                     },
                     {
                       "name": "yDist",
-                      "ioValue": 273.05,
+                      "ioValue": 258.05,
                       "currentEquation": "Bench_Depth/2-Back_Inset"
                     },
                     {
                       "name": "zDist",
-                      "ioValue": 534.3913090401566,
+                      "ioValue": 536.4891133984619,
                       "currentEquation": "Bench_Height-Wood_Thickness*cos(Drain_Slope*pi/180)-(Bench_Depth-Back_Inset)*tan(Drain_Slope*pi/180)-6.35/cos(Drain_Slope*pi/180)"
                     }
                   ]
@@ -4616,7 +4616,7 @@
               "ioValues": [
                 {
                   "name": "Length",
-                  "ioValue": 526.9837058212722,
+                  "ioValue": 496.9104488788371,
                   "currentEquation": "(Bench_Depth-Wood_Thickness-Back_Inset-2.4)/cos(Drain_Slope*pi/180)"
                 }
               ],
@@ -4727,7 +4727,7 @@
                     },
                     {
                       "name": "height",
-                      "ioValue": 526.9837058212722,
+                      "ioValue": 496.9104488788371,
                       "currentEquation": "Length"
                     }
                   ]
@@ -4846,12 +4846,12 @@
                 },
                 {
                   "name": "yDist",
-                  "ioValue": 273.05,
+                  "ioValue": 258.05,
                   "currentEquation": "Bench_Depth/2-Back_Inset"
                 },
                 {
                   "name": "zDist",
-                  "ioValue": 520.3823400006523,
+                  "ioValue": 523.1125538786006,
                   "currentEquation": "Bench_Height-Wood_Thickness*cos(Drain_Slope*pi/180)-Wood_Thickness*tan(Drain_Slope*pi/180)-3-(Bench_Depth-Wood_Thickness-Back_Inset-0.9)*tan((Drain_Slope+1.2)*pi/180)-6.35*cos((Drain_Slope+1.2)*pi/180)"
                 }
               ]
@@ -4873,12 +4873,12 @@
                 },
                 {
                   "name": "yDist",
-                  "ioValue": 273.05,
+                  "ioValue": 258.05,
                   "currentEquation": "Bench_Depth/2-Back_Inset"
                 },
                 {
                   "name": "zDist",
-                  "ioValue": 520.3823400006523,
+                  "ioValue": 523.1125538786006,
                   "currentEquation": "Bench_Height-Wood_Thickness*cos(Drain_Slope*pi/180)-Wood_Thickness*tan(Drain_Slope*pi/180)-3-(Bench_Depth-Wood_Thickness-Back_Inset-0.9)*tan((Drain_Slope+1.2)*pi/180)-6.35*cos((Drain_Slope+1.2)*pi/180)"
                 }
               ]
@@ -4990,7 +4990,7 @@
                 },
                 {
                   "name": "yDist",
-                  "ioValue": -59.14999999999998,
+                  "ioValue": -74.14999999999998,
                   "currentEquation": "Bench_Depth/2-Back_Inset-Wood_Thickness-314.2"
                 },
                 {
@@ -18365,7 +18365,7 @@
                         },
                         {
                           "name": "yDist",
-                          "ioValue": -216.05,
+                          "ioValue": -201.05,
                           "currentEquation": "Wood_Thickness-Bench_Depth/2+39"
                         },
                         {
@@ -18476,7 +18476,7 @@
                                 },
                                 {
                                   "name": "yDist",
-                                  "ioValue": -248.55,
+                                  "ioValue": -233.55,
                                   "currentEquation": "Wood_Thickness-Bench_Depth/2+6.5"
                                 },
                                 {
@@ -18518,7 +18518,7 @@
                                 },
                                 {
                                   "name": "yDist",
-                                  "ioValue": -229.05,
+                                  "ioValue": -214.05,
                                   "currentEquation": "Wood_Thickness-Bench_Depth/2+26"
                                 },
                                 {
@@ -19664,7 +19664,7 @@
                             },
                             {
                               "name": "yDist",
-                              "ioValue": -216.05,
+                              "ioValue": -201.05,
                               "currentEquation": "Wood_Thickness-Bench_Depth/2+39"
                             },
                             {
@@ -20119,7 +20119,7 @@
                             },
                             {
                               "name": "yDist",
-                              "ioValue": 214.05,
+                              "ioValue": 199.05,
                               "currentEquation": "Bench_Depth/2-Back_Inset-Wood_Thickness-41"
                             },
                             {
@@ -20169,7 +20169,7 @@
                             },
                             {
                               "name": "yDist",
-                              "ioValue": 214.05,
+                              "ioValue": 199.05,
                               "currentEquation": "Bench_Depth/2-Back_Inset-Wood_Thickness-41"
                             },
                             {
@@ -20219,7 +20219,7 @@
                             },
                             {
                               "name": "yDist",
-                              "ioValue": 40.85000000000002,
+                              "ioValue": 25.850000000000023,
                               "currentEquation": "Bench_Depth/2-Back_Inset-Wood_Thickness-214.2"
                             },
                             {
@@ -20245,7 +20245,7 @@
                             },
                             {
                               "name": "yDist",
-                              "ioValue": 214.05,
+                              "ioValue": 199.05,
                               "currentEquation": "Bench_Depth/2-Back_Inset-Wood_Thickness-41"
                             },
                             {
@@ -21363,7 +21363,7 @@
                                 },
                                 {
                                   "name": "yDist",
-                                  "ioValue": -178,
+                                  "ioValue": -163,
                                   "currentEquation": "Wood_Thickness-Bench_Depth/2+77.05"
                                 },
                                 {
@@ -21733,7 +21733,7 @@
                                 },
                                 {
                                   "name": "yDist",
-                                  "ioValue": -160,
+                                  "ioValue": -145,
                                   "currentEquation": "Wood_Thickness-Bench_Depth/2+95.05"
                                 },
                                 {
@@ -23001,7 +23001,7 @@
                             },
                             {
                               "name": "yDist",
-                              "ioValue": -159.14999999999998,
+                              "ioValue": -174.14999999999998,
                               "currentEquation": "Bench_Depth/2-Back_Inset-Wood_Thickness-414.2"
                             },
                             {
@@ -23051,7 +23051,7 @@
                             },
                             {
                               "name": "yDist",
-                              "ioValue": -159.14999999999998,
+                              "ioValue": -174.14999999999998,
                               "currentEquation": "Bench_Depth/2-Back_Inset-Wood_Thickness-414.2"
                             },
                             {
@@ -23101,7 +23101,7 @@
                             },
                             {
                               "name": "yDist",
-                              "ioValue": -159.14999999999998,
+                              "ioValue": -174.14999999999998,
                               "currentEquation": "Bench_Depth/2-Back_Inset-Wood_Thickness-414.2"
                             },
                             {
@@ -23151,7 +23151,7 @@
                             },
                             {
                               "name": "yDist",
-                              "ioValue": -159.14999999999998,
+                              "ioValue": -174.14999999999998,
                               "currentEquation": "Bench_Depth/2-Back_Inset-Wood_Thickness-414.2"
                             },
                             {
@@ -23327,7 +23327,7 @@
                             },
                             {
                               "name": "yDist",
-                              "ioValue": -229.05,
+                              "ioValue": -214.05,
                               "currentEquation": "Wood_Thickness-Bench_Depth/2+26"
                             },
                             {
@@ -24865,7 +24865,7 @@
                             },
                             {
                               "name": "yDist",
-                              "ioValue": -229.05,
+                              "ioValue": -214.05,
                               "currentEquation": "Wood_Thickness-Bench_Depth/2+26"
                             },
                             {
@@ -24887,7 +24887,7 @@
                             },
                             {
                               "name": "height",
-                              "ioValue": 311.1,
+                              "ioValue": 281.1,
                               "currentEquation": "Bench_Depth-2*Wood_Thickness-Back_Inset-199"
                             }
                           ]
@@ -24933,7 +24933,7 @@
                             },
                             {
                               "name": "yDist",
-                              "ioValue": -105.05000000000001,
+                              "ioValue": -90.05000000000001,
                               "currentEquation": "Wood_Thickness-Bench_Depth/2+150"
                             },
                             {
@@ -25784,7 +25784,7 @@
                                 },
                                 {
                                   "name": "yDist",
-                                  "ioValue": 234.05,
+                                  "ioValue": 219.05,
                                   "currentEquation": "Bench_Depth/2-Back_Inset-Wood_Thickness-21"
                                 },
                                 {
@@ -26476,7 +26476,7 @@
                                 },
                                 {
                                   "name": "yDist",
-                                  "ioValue": 260.05,
+                                  "ioValue": 245.05,
                                   "currentEquation": "Bench_Depth/2-Back_Inset-Wood_Thickness+5"
                                 },
                                 {
@@ -27357,7 +27357,7 @@
                                 },
                                 {
                                   "name": "yDist",
-                                  "ioValue": 242.05,
+                                  "ioValue": 227.05,
                                   "currentEquation": "Bench_Depth/2-Back_Inset-Wood_Thickness-13"
                                 },
                                 {
@@ -28049,7 +28049,7 @@
                                 },
                                 {
                                   "name": "yDist",
-                                  "ioValue": 260.05,
+                                  "ioValue": 245.05,
                                   "currentEquation": "Bench_Depth/2-Back_Inset-Wood_Thickness+5"
                                 },
                                 {
@@ -29418,7 +29418,7 @@
                             },
                             {
                               "name": "yDist",
-                              "ioValue": 214.05,
+                              "ioValue": 199.05,
                               "currentEquation": "Bench_Depth/2-Back_Inset-Wood_Thickness-41"
                             },
                             {
@@ -29468,7 +29468,7 @@
                             },
                             {
                               "name": "yDist",
-                              "ioValue": -159.14999999999998,
+                              "ioValue": -174.14999999999998,
                               "currentEquation": "Bench_Depth/2-Back_Inset-Wood_Thickness-414.2"
                             },
                             {
@@ -29678,7 +29678,7 @@
                                 },
                                 {
                                   "name": "yDist",
-                                  "ioValue": 228.05,
+                                  "ioValue": 213.05,
                                   "currentEquation": "Bench_Depth/2-Back_Inset-Wood_Thickness-27"
                                 },
                                 {
@@ -30319,7 +30319,7 @@
                                 },
                                 {
                                   "name": "yDist",
-                                  "ioValue": 218.05,
+                                  "ioValue": 203.05,
                                   "currentEquation": "Bench_Depth/2-Back_Inset-Wood_Thickness-37"
                                 },
                                 {
@@ -30386,7 +30386,7 @@
                                 },
                                 {
                                   "name": "yDist",
-                                  "ioValue": 198.05,
+                                  "ioValue": 183.05,
                                   "currentEquation": "Bench_Depth/2-Back_Inset-Wood_Thickness-57"
                                 },
                                 {
@@ -31358,7 +31358,7 @@
                             },
                             {
                               "name": "yDist",
-                              "ioValue": 214.05,
+                              "ioValue": 199.05,
                               "currentEquation": "Bench_Depth/2-Back_Inset-Wood_Thickness-41"
                             },
                             {
@@ -31408,7 +31408,7 @@
                             },
                             {
                               "name": "yDist",
-                              "ioValue": -159.14999999999998,
+                              "ioValue": -174.14999999999998,
                               "currentEquation": "Bench_Depth/2-Back_Inset-Wood_Thickness-414.2"
                             },
                             {
@@ -31557,7 +31557,7 @@
                             },
                             {
                               "name": "yDist",
-                              "ioValue": 244.05,
+                              "ioValue": 229.05,
                               "currentEquation": "Bench_Depth/2-Back_Inset-Wood_Thickness-11"
                             },
                             {
@@ -31608,7 +31608,7 @@
                             },
                             {
                               "name": "yDist",
-                              "ioValue": 244.05,
+                              "ioValue": 229.05,
                               "currentEquation": "Bench_Depth/2-Back_Inset-Wood_Thickness-11"
                             },
                             {
@@ -31659,7 +31659,7 @@
                             },
                             {
                               "name": "yDist",
-                              "ioValue": 237.35000000000002,
+                              "ioValue": 222.35000000000002,
                               "currentEquation": "Bench_Depth/2-Back_Inset-Wood_Thickness-17.7"
                             },
                             {
@@ -31686,7 +31686,7 @@
                             },
                             {
                               "name": "yDist",
-                              "ioValue": 237.35000000000002,
+                              "ioValue": 222.35000000000002,
                               "currentEquation": "Bench_Depth/2-Back_Inset-Wood_Thickness-17.7"
                             },
                             {
@@ -31930,7 +31930,7 @@
                                 },
                                 {
                                   "name": "yDist",
-                                  "ioValue": 218.05,
+                                  "ioValue": 203.05,
                                   "currentEquation": "Bench_Depth/2-Back_Inset-Wood_Thickness-37"
                                 },
                                 {
@@ -32821,7 +32821,7 @@
                                 },
                                 {
                                   "name": "yDist",
-                                  "ioValue": -210,
+                                  "ioValue": -195,
                                   "currentEquation": "Wood_Thickness-Bench_Depth/2+45.05"
                                 },
                                 {
@@ -32888,7 +32888,7 @@
                                 },
                                 {
                                   "name": "yDist",
-                                  "ioValue": -183,
+                                  "ioValue": -168,
                                   "currentEquation": "Wood_Thickness-Bench_Depth/2+72.05"
                                 },
                                 {
@@ -46259,7 +46259,7 @@
                         },
                         {
                           "name": "yDist",
-                          "ioValue": 255.05,
+                          "ioValue": 240.05,
                           "currentEquation": "Bench_Depth/2-Back_Inset-Wood_Thickness"
                         },
                         {
@@ -51736,7 +51736,7 @@
                         },
                         {
                           "name": "yDist",
-                          "ioValue": 110,
+                          "ioValue": 125,
                           "currentEquation": "Shore_Inlet_Y"
                         },
                         {
@@ -57056,7 +57056,7 @@
                         },
                         {
                           "name": "yDist",
-                          "ioValue": -41
+                          "ioValue": -26
                         },
                         {
                           "name": "zDist",
@@ -57307,7 +57307,7 @@
                             },
                             {
                               "name": "yDist",
-                              "ioValue": 47.1
+                              "ioValue": 62.1
                             },
                             {
                               "name": "zDist",
@@ -67103,7 +67103,7 @@
                         },
                         {
                           "name": "yDist",
-                          "ioValue": -179.05,
+                          "ioValue": -164.05,
                           "currentEquation": "Wood_Thickness-Bench_Depth/2+76"
                         },
                         {
@@ -67154,7 +67154,7 @@
                         },
                         {
                           "name": "yDist",
-                          "ioValue": -227.05,
+                          "ioValue": -212.05,
                           "currentEquation": "Wood_Thickness-Bench_Depth/2+28"
                         },
                         {
@@ -69725,7 +69725,7 @@
                         },
                         {
                           "name": "yDist",
-                          "ioValue": -255.05,
+                          "ioValue": -240.05,
                           "currentEquation": "Wood_Thickness-Bench_Depth/2"
                         },
                         {
@@ -70165,7 +70165,7 @@
                         },
                         {
                           "name": "yDist",
-                          "ioValue": -273.05,
+                          "ioValue": -258.05,
                           "currentEquation": "-Bench_Depth/2"
                         },
                         {
@@ -77685,7 +77685,7 @@
                         },
                         {
                           "name": "yDist",
-                          "ioValue": 255.05,
+                          "ioValue": 240.05,
                           "currentEquation": "Bench_Depth/2-Back_Inset-Wood_Thickness"
                         },
                         {
@@ -84116,7 +84116,7 @@
                         },
                         {
                           "name": "yDist",
-                          "ioValue": 255.05,
+                          "ioValue": 240.05,
                           "currentEquation": "Bench_Depth/2-Back_Inset-Wood_Thickness"
                         },
                         {
@@ -88260,7 +88260,7 @@
                         },
                         {
                           "name": "yDist",
-                          "ioValue": 255.05,
+                          "ioValue": 240.05,
                           "currentEquation": "Bench_Depth/2-Back_Inset-Wood_Thickness"
                         },
                         {
@@ -88741,7 +88741,7 @@
                             },
                             {
                               "name": "yDist",
-                              "ioValue": 242.85000000000002,
+                              "ioValue": 227.85000000000002,
                               "currentEquation": "Bench_Depth/2-Back_Inset-Wood_Thickness-12.2"
                             },
                             {
@@ -88792,7 +88792,7 @@
                             },
                             {
                               "name": "yDist",
-                              "ioValue": 242.85000000000002,
+                              "ioValue": 227.85000000000002,
                               "currentEquation": "Bench_Depth/2-Back_Inset-Wood_Thickness-12.2"
                             },
                             {
@@ -89582,7 +89582,7 @@
                 },
                 {
                   "name": "Bench_Depth",
-                  "ioValue": 546.1,
+                  "ioValue": 516.1,
                   "currentEquation": "Bench_Depth"
                 }
               ],
@@ -89734,7 +89734,7 @@
                     },
                     {
                       "name": "Bench_Depth",
-                      "ioValue": 546.1
+                      "ioValue": 516.1
                     }
                   ],
                   "topLevel": false,
@@ -89792,7 +89792,7 @@
                           "ioValues": [
                             {
                               "name": "x length",
-                              "ioValue": 1092.2,
+                              "ioValue": 1032.2,
                               "currentEquation": "2*Bench_Depth"
                             },
                             {
@@ -89863,12 +89863,12 @@
                             },
                             {
                               "name": "xDist",
-                              "ioValue": 273.05,
+                              "ioValue": 258.05,
                               "currentEquation": "Bench_Depth/2-Back_Inset"
                             },
                             {
                               "name": "yDist",
-                              "ioValue": 540.756815092972,
+                              "ioValue": 542.8546194512774,
                               "currentEquation": "Bench_Height-Wood_Thickness*cos(Drain_Slope*pi/180)-(Bench_Depth-Back_Inset)*tan(Drain_Slope*pi/180)"
                             },
                             {
@@ -89938,7 +89938,7 @@
                       "ioValues": [
                         {
                           "name": "x length",
-                          "ioValue": 546.1,
+                          "ioValue": 516.1,
                           "currentEquation": "Bench_Depth"
                         },
                         {
@@ -90225,7 +90225,7 @@
                         },
                         {
                           "name": "yDist",
-                          "ioValue": 110,
+                          "ioValue": 125,
                           "currentEquation": "Shore_Inlet_Y"
                         },
                         {
@@ -90432,7 +90432,7 @@
                 },
                 {
                   "name": "Bench_Depth",
-                  "ioValue": 546.1,
+                  "ioValue": 516.1,
                   "currentEquation": "Bench_Depth"
                 },
                 {
@@ -90533,7 +90533,7 @@
                     },
                     {
                       "name": "y length",
-                      "ioValue": 510.1,
+                      "ioValue": 480.1,
                       "currentEquation": "19*25.4"
                     }
                   ]
@@ -90601,7 +90601,7 @@
                   "ioValues": [
                     {
                       "name": "D",
-                      "ioValue": 546.1
+                      "ioValue": 516.1
                     },
                     {
                       "name": "T",
@@ -90708,7 +90708,7 @@
                 },
                 {
                   "name": "Bench_Depth",
-                  "ioValue": 546.1,
+                  "ioValue": 516.1,
                   "currentEquation": "Bench_Depth"
                 }
               ],
@@ -90779,7 +90779,7 @@
                     },
                     {
                       "name": "Back_Face",
-                      "ioValue": -255.05,
+                      "ioValue": -240.05,
                       "currentEquation": "Wood_Thickness-Bench_Depth/2"
                     }
                   ],
@@ -91803,7 +91803,7 @@
                         },
                         {
                           "name": "yDist",
-                          "ioValue": -255.05,
+                          "ioValue": -240.05,
                           "currentEquation": "Back_Face"
                         },
                         {
@@ -91862,7 +91862,7 @@
                     },
                     {
                       "name": "Height",
-                      "ioValue": 538.756815092972,
+                      "ioValue": 540.8546194512774,
                       "currentEquation": "Bench_Height-Wood_Thickness*cos(Drain_Slope*pi/180)-(Bench_Depth-Back_Inset)*tan(Drain_Slope*pi/180)-2"
                     },
                     {
@@ -91871,7 +91871,7 @@
                     },
                     {
                       "name": "Back_Face",
-                      "ioValue": 273.05,
+                      "ioValue": 258.05,
                       "currentEquation": "Bench_Depth/2-Back_Inset"
                     }
                   ],
@@ -92270,7 +92270,7 @@
                             },
                             {
                               "name": "yDist",
-                              "ioValue": -20.878407546486017,
+                              "ioValue": -21.92730972563868,
                               "currentEquation": "Motor_Wire_Height-Height/2"
                             },
                             {
@@ -92420,12 +92420,12 @@
                         },
                         {
                           "name": "yDist",
-                          "ioValue": 273.05,
+                          "ioValue": 258.05,
                           "currentEquation": "Back_Face"
                         },
                         {
                           "name": "zDist",
-                          "ioValue": 269.378407546486,
+                          "ioValue": 270.4273097256387,
                           "currentEquation": "Height/2"
                         }
                       ]
@@ -92443,7 +92443,7 @@
                         },
                         {
                           "name": "Height",
-                          "ioValue": 538.756815092972
+                          "ioValue": 540.8546194512774
                         }
                       ],
                       "topLevel": false,
@@ -92491,7 +92491,7 @@
                             },
                             {
                               "name": "y length",
-                              "ioValue": 538.756815092972,
+                              "ioValue": 540.8546194512774,
                               "currentEquation": "Height"
                             }
                           ]
@@ -92509,7 +92509,7 @@
                             },
                             {
                               "name": "y length",
-                              "ioValue": 512.756815092972,
+                              "ioValue": 514.8546194512774,
                               "currentEquation": "Height-26"
                             }
                           ]
@@ -92730,7 +92730,7 @@
                 },
                 {
                   "name": "Bench_Depth",
-                  "ioValue": 546.1,
+                  "ioValue": 516.1,
                   "currentEquation": "Bench_Depth"
                 }
               ],
@@ -92828,7 +92828,7 @@
                             },
                             {
                               "name": "y length",
-                              "ioValue": 546.1,
+                              "ioValue": 516.1,
                               "currentEquation": "Bench_Depth-Back_Inset"
                             }
                           ]
@@ -92911,7 +92911,7 @@
                         },
                         {
                           "name": "yDist",
-                          "ioValue": -276.43874266371256,
+                          "ioValue": -261.43874266371256,
                           "currentEquation": "(Back_Inset-Bench_Depth)/2-3.175*cos(Drain_Slope*pi/180)-3.175*sin(Drain_Slope*pi/180)"
                         },
                         {
@@ -92962,12 +92962,12 @@
                         },
                         {
                           "name": "yDist",
-                          "ioValue": 276.225,
+                          "ioValue": 261.225,
                           "currentEquation": "Bench_Depth/2-Back_Inset+3.175"
                         },
                         {
                           "name": "zDist",
-                          "ioValue": 537.5818150929721,
+                          "ioValue": 539.6796194512774,
                           "currentEquation": "Bench_Height-Wood_Thickness*cos(Drain_Slope*pi/180)-(Bench_Depth-Back_Inset)*tan(Drain_Slope*pi/180)-3.175"
                         }
                       ]
@@ -93067,7 +93067,7 @@
                             },
                             {
                               "name": "y length",
-                              "ioValue": 546.1,
+                              "ioValue": 516.1,
                               "currentEquation": "Bench_Depth-Back_Inset"
                             }
                           ]
@@ -93150,7 +93150,7 @@
                         },
                         {
                           "name": "yDist",
-                          "ioValue": -276.43874266371256,
+                          "ioValue": -261.43874266371256,
                           "currentEquation": "(Back_Inset-Bench_Depth)/2-3.175*cos(Drain_Slope*pi/180)-3.175*sin(Drain_Slope*pi/180)"
                         },
                         {
@@ -93201,12 +93201,12 @@
                         },
                         {
                           "name": "yDist",
-                          "ioValue": 276.225,
+                          "ioValue": 261.225,
                           "currentEquation": "Bench_Depth/2-Back_Inset+3.175"
                         },
                         {
                           "name": "zDist",
-                          "ioValue": 537.5818150929721,
+                          "ioValue": 539.6796194512774,
                           "currentEquation": "Bench_Height-Wood_Thickness*cos(Drain_Slope*pi/180)-(Bench_Depth-Back_Inset)*tan(Drain_Slope*pi/180)-3.175"
                         }
                       ]
@@ -93306,7 +93306,7 @@
                             },
                             {
                               "name": "y length",
-                              "ioValue": 546.1,
+                              "ioValue": 516.1,
                               "currentEquation": "Bench_Depth-Back_Inset"
                             }
                           ]
@@ -93389,7 +93389,7 @@
                         },
                         {
                           "name": "yDist",
-                          "ioValue": -276.43874266371256,
+                          "ioValue": -261.43874266371256,
                           "currentEquation": "(Back_Inset-Bench_Depth)/2-3.175*cos(Drain_Slope*pi/180)-3.175*sin(Drain_Slope*pi/180)"
                         },
                         {
@@ -93440,12 +93440,12 @@
                         },
                         {
                           "name": "yDist",
-                          "ioValue": 276.225,
+                          "ioValue": 261.225,
                           "currentEquation": "Bench_Depth/2-Back_Inset+3.175"
                         },
                         {
                           "name": "zDist",
-                          "ioValue": 537.5818150929721,
+                          "ioValue": 539.6796194512774,
                           "currentEquation": "Bench_Height-Wood_Thickness*cos(Drain_Slope*pi/180)-(Bench_Depth-Back_Inset)*tan(Drain_Slope*pi/180)-3.175"
                         }
                       ]
@@ -93662,7 +93662,7 @@
                             },
                             {
                               "name": "y length",
-                              "ioValue": 370.1,
+                              "ioValue": 340.1,
                               "currentEquation": "Bench_Depth-Back_Inset-2*Wood_Thickness-140"
                             }
                           ]
@@ -93930,12 +93930,12 @@
                         },
                         {
                           "name": "yDist",
-                          "ioValue": 264.05,
+                          "ioValue": 249.05,
                           "currentEquation": "Bench_Depth/2-Back_Inset-Wood_Thickness/2"
                         },
                         {
                           "name": "zDist",
-                          "ioValue": 527.0258029873412,
+                          "ioValue": 529.1236073456465,
                           "currentEquation": "Bench_Height-Wood_Thickness*cos(Drain_Slope*pi/180)-(Bench_Depth-Back_Inset)*tan(Drain_Slope*pi/180)-12.7/cos(Drain_Slope*pi/180)-1"
                         }
                       ]
@@ -93957,12 +93957,12 @@
                         },
                         {
                           "name": "yDist",
-                          "ioValue": 264.05,
+                          "ioValue": 249.05,
                           "currentEquation": "Bench_Depth/2-Back_Inset-Wood_Thickness/2"
                         },
                         {
                           "name": "zDist",
-                          "ioValue": 527.0258029873412,
+                          "ioValue": 529.1236073456465,
                           "currentEquation": "Bench_Height-Wood_Thickness*cos(Drain_Slope*pi/180)-(Bench_Depth-Back_Inset)*tan(Drain_Slope*pi/180)-12.7/cos(Drain_Slope*pi/180)-1"
                         }
                       ]
@@ -94065,7 +94065,7 @@
                           "ioValues": [
                             {
                               "name": "x length",
-                              "ioValue": 510.1,
+                              "ioValue": 480.1,
                               "currentEquation": "Bench_Depth-2*Wood_Thickness-Back_Inset"
                             },
                             {
@@ -94129,7 +94129,7 @@
                               "ioValues": [
                                 {
                                   "name": "x length",
-                                  "ioValue": 1092.2,
+                                  "ioValue": 1032.2,
                                   "currentEquation": "2*Bench_Depth"
                                 },
                                 {
@@ -94199,12 +94199,12 @@
                                 },
                                 {
                                   "name": "xDist",
-                                  "ioValue": 273.05,
+                                  "ioValue": 258.05,
                                   "currentEquation": "Bench_Depth/2-Back_Inset"
                                 },
                                 {
                                   "name": "yDist",
-                                  "ioValue": 540.756815092972,
+                                  "ioValue": 542.8546194512774,
                                   "currentEquation": "Bench_Height-Wood_Thickness*cos(Drain_Slope*pi/180)-(Bench_Depth-Back_Inset)*tan(Drain_Slope*pi/180)"
                                 },
                                 {
@@ -94348,7 +94348,7 @@
                                 },
                                 {
                                   "name": "xDist",
-                                  "ioValue": -220.05,
+                                  "ioValue": -205.05,
                                   "currentEquation": "Wood_Thickness-Bench_Depth/2+35"
                                 },
                                 {
@@ -94390,7 +94390,7 @@
                                 },
                                 {
                                   "name": "xDist",
-                                  "ioValue": 255.05,
+                                  "ioValue": 240.05,
                                   "currentEquation": "Bench_Depth/2-Back_Inset-Wood_Thickness"
                                 },
                                 {
@@ -94642,7 +94642,7 @@
                         },
                         {
                           "name": "y length",
-                          "ioValue": 443,
+                          "ioValue": 413,
                           "currentEquation": "Bench_Depth-2*Wood_Thickness-Back_Inset-67.1"
                         }
                       ]
@@ -94719,7 +94719,7 @@
                         },
                         {
                           "name": "yDist",
-                          "ioValue": 186.5,
+                          "ioValue": 171.5,
                           "currentEquation": "(Bench_Depth-2*Wood_Thickness-Back_Inset-67.1)/2-35"
                         },
                         {
