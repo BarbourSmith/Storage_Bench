@@ -1244,7 +1244,7 @@
                     },
                     {
                       "name": "xDist",
-                      "ioValue": 110.5,
+                      "ioValue": -1099.7,
                       "currentEquation": "(Wood_Thickness-Bench_Length)/2+1.5+100"
                     },
                     {
@@ -1298,7 +1298,7 @@
                     },
                     {
                       "name": "xDist",
-                      "ioValue": 110.5,
+                      "ioValue": -1099.7,
                       "currentEquation": "(Wood_Thickness-Bench_Length)/2+1.5+100"
                     },
                     {
@@ -1477,7 +1477,7 @@
                     },
                     {
                       "name": "xDist",
-                      "ioValue": -222,
+                      "ioValue": -827.1,
                       "currentEquation": "(Battery_X-87-Wood_Thickness+(Wood_Thickness-Bench_Length)/2)/2"
                     },
                     {
@@ -1504,7 +1504,7 @@
                     },
                     {
                       "name": "xDist",
-                      "ioValue": -222,
+                      "ioValue": -827.1,
                       "currentEquation": "(Battery_X-87-Wood_Thickness+(Wood_Thickness-Bench_Length)/2)/2"
                     },
                     {
@@ -2157,7 +2157,7 @@
                     },
                     {
                       "name": "xDist",
-                      "ioValue": -110.5,
+                      "ioValue": 1099.7,
                       "currentEquation": "(Bench_Length-Wood_Thickness)/2-1.5-100"
                     },
                     {
@@ -2209,7 +2209,7 @@
                     },
                     {
                       "name": "xDist",
-                      "ioValue": -110.5,
+                      "ioValue": 1099.7,
                       "currentEquation": "(Bench_Length-Wood_Thickness)/2-1.5-100"
                     },
                     {
@@ -2363,7 +2363,7 @@
                     },
                     {
                       "name": "xDist",
-                      "ioValue": 224.5,
+                      "ioValue": 829.6,
                       "currentEquation": "(Battery_X+788+Wood_Thickness+(Bench_Length-Wood_Thickness)/2)/2"
                     },
                     {
@@ -2390,7 +2390,7 @@
                     },
                     {
                       "name": "xDist",
-                      "ioValue": 224.5,
+                      "ioValue": 829.6,
                       "currentEquation": "(Battery_X+788+Wood_Thickness+(Bench_Length-Wood_Thickness)/2)/2"
                     },
                     {
@@ -3865,7 +3865,7 @@
           "y": 0.52,
           "uniqueID": "id-69662",
           "name": "Bench_Length",
-          "value": 0
+          "value": 2420.4
         },
         {
           "atomType": "Constant",
@@ -3964,7 +3964,7 @@
           "ioValues": [
             {
               "name": "Bench_Length",
-              "ioValue": 0,
+              "ioValue": 2420.4,
               "currentEquation": "Bench_Length"
             },
             {
@@ -4157,7 +4157,7 @@
                 },
                 {
                   "name": "xDist",
-                  "ioValue": -28,
+                  "ioValue": 1182.2,
                   "currentEquation": "(Bench_Length-Wood_Thickness-Block_Size)/2"
                 },
                 {
@@ -4184,7 +4184,7 @@
                 },
                 {
                   "name": "xDist",
-                  "ioValue": 28,
+                  "ioValue": -1182.2,
                   "currentEquation": "(Wood_Thickness+Block_Size-Bench_Length)/2"
                 },
                 {
@@ -4211,7 +4211,7 @@
                 },
                 {
                   "name": "xDist",
-                  "ioValue": -28,
+                  "ioValue": 1182.2,
                   "currentEquation": "(Bench_Length-Wood_Thickness-Block_Size)/2"
                 },
                 {
@@ -4238,7 +4238,7 @@
                 },
                 {
                   "name": "xDist",
-                  "ioValue": 28,
+                  "ioValue": -1182.2,
                   "currentEquation": "(Wood_Thickness+Block_Size-Bench_Length)/2"
                 },
                 {
@@ -4358,7 +4358,7 @@
           "ioValues": [
             {
               "name": "Bench_Length",
-              "ioValue": 0,
+              "ioValue": 2420.4,
               "currentEquation": "Bench_Length"
             },
             {
@@ -4891,7 +4891,7 @@
                 },
                 {
                   "name": "xDist",
-                  "ioValue": -15.35,
+                  "ioValue": 1194.8500000000001,
                   "currentEquation": "(Bench_Length-Wood_Thickness)/2-6.35"
                 },
                 {
@@ -4918,7 +4918,7 @@
                 },
                 {
                   "name": "xDist",
-                  "ioValue": 15.35,
+                  "ioValue": -1194.8500000000001,
                   "currentEquation": "6.35-(Bench_Length-Wood_Thickness)/2"
                 },
                 {
@@ -25722,7 +25722,7 @@
                                 },
                                 {
                                   "name": "height",
-                                  "ioValue": -251.13333333333333,
+                                  "ioValue": 152.26666666666665,
                                   "currentEquation": "((Bench_Length-2*Motor_Hole_Inset)/3-Controller_Spacing)/2-90.8"
                                 }
                               ]
@@ -25739,7 +25739,7 @@
                                 },
                                 {
                                   "name": "height",
-                                  "ioValue": -571.8,
+                                  "ioValue": 638.4000000000001,
                                   "currentEquation": "((Bench_Length-2*Motor_Hole_Inset)/3-Controller_Spacing)*1.5-90.8"
                                 }
                               ]
@@ -26521,7 +26521,7 @@
                                 },
                                 {
                                   "name": "xDist",
-                                  "ioValue": 29.333333333333336,
+                                  "ioValue": -374.06666666666666,
                                   "currentEquation": "(2*Motor_Hole_Inset-Bench_Length)/6-4"
                                 },
                                 {
@@ -26766,7 +26766,7 @@
                                 },
                                 {
                                   "name": "distX",
-                                  "ioValue": 66.66666666666667,
+                                  "ioValue": -740.1333333333333,
                                   "currentEquation": "(2*Motor_Hole_Inset-Bench_Length)/3"
                                 },
                                 {
@@ -26931,7 +26931,7 @@
                                     },
                                     {
                                       "name": "distX",
-                                      "ioValue": 66.66666666666667
+                                      "ioValue": -740.1333333333333
                                     },
                                     {
                                       "name": "distY",
@@ -27295,7 +27295,7 @@
                                 },
                                 {
                                   "name": "height",
-                                  "ioValue": -177.53333333333333,
+                                  "ioValue": 225.86666666666667,
                                   "currentEquation": "((Bench_Length-2*Motor_Hole_Inset)/3-Controller_Spacing)/2-17.2"
                                 }
                               ]
@@ -27312,7 +27312,7 @@
                                 },
                                 {
                                   "name": "height",
-                                  "ioValue": -498.2,
+                                  "ioValue": 712,
                                   "currentEquation": "((Bench_Length-2*Motor_Hole_Inset)/3-Controller_Spacing)*1.5-17.2"
                                 }
                               ]
@@ -28094,7 +28094,7 @@
                                 },
                                 {
                                   "name": "xDist",
-                                  "ioValue": 37.333333333333336,
+                                  "ioValue": -366.06666666666666,
                                   "currentEquation": "(2*Motor_Hole_Inset-Bench_Length)/6+4"
                                 },
                                 {
@@ -28339,7 +28339,7 @@
                                 },
                                 {
                                   "name": "distX",
-                                  "ioValue": 66.66666666666667,
+                                  "ioValue": -740.1333333333333,
                                   "currentEquation": "(2*Motor_Hole_Inset-Bench_Length)/3"
                                 },
                                 {
@@ -28504,7 +28504,7 @@
                                     },
                                     {
                                       "name": "distX",
-                                      "ioValue": 66.66666666666667
+                                      "ioValue": -740.1333333333333
                                     },
                                     {
                                       "name": "distY",
@@ -51781,7 +51781,7 @@
                         },
                         {
                           "name": "xDist",
-                          "ioValue": -9,
+                          "ioValue": -1219.2,
                           "currentEquation": "(Bench_Length+Wood_Thickness)/-2"
                         },
                         {
@@ -57101,7 +57101,7 @@
                         },
                         {
                           "name": "xDist",
-                          "ioValue": 9,
+                          "ioValue": -1201.2,
                           "currentEquation": "(Wood_Thickness-Bench_Length)/2"
                         },
                         {
@@ -57352,7 +57352,7 @@
                             },
                             {
                               "name": "xDist",
-                              "ioValue": 51,
+                              "ioValue": -1159.2,
                               "currentEquation": "(Wood_Thickness-Bench_Length)/2+42"
                             },
                             {
@@ -89627,7 +89627,7 @@
                 },
                 {
                   "name": "Bench_Length",
-                  "ioValue": 0,
+                  "ioValue": 2420.4,
                   "currentEquation": "Bench_Length"
                 },
                 {
@@ -90076,7 +90076,7 @@
                   "ioValues": [
                     {
                       "name": "L",
-                      "ioValue": 0
+                      "ioValue": 2420.4
                     }
                   ],
                   "currentEquation": "L/2"
@@ -90093,7 +90093,7 @@
                     },
                     {
                       "name": "xDist",
-                      "ioValue": 0
+                      "ioValue": 1210.2
                     },
                     {
                       "name": "yDist",
@@ -90114,7 +90114,7 @@
                   "ioValues": [
                     {
                       "name": "L",
-                      "ioValue": 0
+                      "ioValue": 1210.2
                     }
                   ],
                   "currentEquation": "-1*L"
@@ -90131,7 +90131,7 @@
                     },
                     {
                       "name": "xDist",
-                      "ioValue": 0
+                      "ioValue": -1210.2
                     },
                     {
                       "name": "yDist",
@@ -90270,7 +90270,7 @@
                         },
                         {
                           "name": "xDist",
-                          "ioValue": -27,
+                          "ioValue": -1237.2,
                           "currentEquation": "-1.5*Wood_Thickness-Bench_Length/2"
                         },
                         {
@@ -90492,7 +90492,7 @@
                 },
                 {
                   "name": "Bench_Length",
-                  "ioValue": 0,
+                  "ioValue": 2420.4,
                   "currentEquation": "Bench_Length"
                 }
               ],
@@ -90579,7 +90579,7 @@
                   "ioValues": [
                     {
                       "name": "x length",
-                      "ioValue": -18
+                      "ioValue": 2402.4
                     },
                     {
                       "name": "y length",
@@ -90613,7 +90613,7 @@
                   "ioValues": [
                     {
                       "name": "L",
-                      "ioValue": 0
+                      "ioValue": 2420.4
                     },
                     {
                       "name": "T",
@@ -90748,7 +90748,7 @@
                 },
                 {
                   "name": "Bench_Length",
-                  "ioValue": 0,
+                  "ioValue": 2420.4,
                   "currentEquation": "Bench_Length"
                 },
                 {
@@ -90815,7 +90815,7 @@
                   "ioValues": [
                     {
                       "name": "Length",
-                      "ioValue": -18,
+                      "ioValue": 2402.4,
                       "currentEquation": "Bench_Length-Wood_Thickness"
                     },
                     {
@@ -91786,7 +91786,7 @@
                       "ioValues": [
                         {
                           "name": "x length",
-                          "ioValue": -18,
+                          "ioValue": 2402.4,
                           "currentEquation": "Length"
                         },
                         {
@@ -91907,7 +91907,7 @@
                   "ioValues": [
                     {
                       "name": "Length",
-                      "ioValue": -18,
+                      "ioValue": 2402.4,
                       "currentEquation": "Bench_Length-Wood_Thickness"
                     },
                     {
@@ -91976,7 +91976,7 @@
                             },
                             {
                               "name": "distX",
-                              "ioValue": -66.66666666666667,
+                              "ioValue": 740.1333333333333,
                               "currentEquation": "(Bench_Length-2*Motor_Hole_Inset)/3"
                             },
                             {
@@ -92141,7 +92141,7 @@
                                 },
                                 {
                                   "name": "distX",
-                                  "ioValue": -66.66666666666667
+                                  "ioValue": 740.1333333333333
                                 },
                                 {
                                   "name": "distY",
@@ -92315,7 +92315,7 @@
                             },
                             {
                               "name": "xDist",
-                              "ioValue": 100,
+                              "ioValue": -1110.2,
                               "currentEquation": "Motor_Hole_Inset-Bench_Length/2"
                             },
                             {
@@ -92489,7 +92489,7 @@
                       "ioValues": [
                         {
                           "name": "Length",
-                          "ioValue": -18
+                          "ioValue": 2402.4
                         },
                         {
                           "name": "Height",
@@ -92536,7 +92536,7 @@
                           "ioValues": [
                             {
                               "name": "x length",
-                              "ioValue": -46,
+                              "ioValue": 2374.4,
                               "currentEquation": "Length-28"
                             },
                             {
@@ -92554,7 +92554,7 @@
                           "ioValues": [
                             {
                               "name": "x length",
-                              "ioValue": -18,
+                              "ioValue": 2402.4,
                               "currentEquation": "Length"
                             },
                             {
@@ -92775,7 +92775,7 @@
                 },
                 {
                   "name": "Bench_Length",
-                  "ioValue": 0,
+                  "ioValue": 2420.4,
                   "currentEquation": "Bench_Length"
                 },
                 {
@@ -92873,7 +92873,7 @@
                           "ioValues": [
                             {
                               "name": "x length",
-                              "ioValue": -465,
+                              "ioValue": 745.2,
                               "currentEquation": "(Bench_Length-Wood_Thickness)/2+Battery_X-87-Wood_Thickness-3"
                             },
                             {
@@ -92895,7 +92895,7 @@
                             },
                             {
                               "name": "xDist",
-                              "ioValue": -222,
+                              "ioValue": -827.1,
                               "currentEquation": "(Battery_X-87-Wood_Thickness-(Bench_Length-Wood_Thickness)/2)/2"
                             },
                             {
@@ -93350,7 +93350,7 @@
                           "ioValues": [
                             {
                               "name": "x length",
-                              "ioValue": -470,
+                              "ioValue": 740.2,
                               "currentEquation": "(Bench_Length-Wood_Thickness)/2-Battery_X-788-Wood_Thickness-3"
                             },
                             {
@@ -93372,7 +93372,7 @@
                             },
                             {
                               "name": "xDist",
-                              "ioValue": 224.5,
+                              "ioValue": 829.6,
                               "currentEquation": "(Battery_X+788+Wood_Thickness+(Bench_Length-Wood_Thickness)/2)/2"
                             },
                             {
@@ -95506,8 +95506,8 @@
         },
         {
           "atomType": "CutOrient",
-          "x": 0.7884,
-          "y": 0.6686,
+          "x": 0.5476,
+          "y": 0.5077,
           "uniqueID": "id-87292",
           "name": "Cut Orient",
           "ioValues": [
@@ -95518,8 +95518,8 @@
           ],
           "orientations": [
             {
-              "downwardFaceIndex": 0,
-              "faceCount": 4,
+              "downwardFaceIndex": 4,
+              "faceCount": 6,
               "faceNormal": [
                 -1,
                 2.465190328815662e-31,
@@ -95528,38 +95528,65 @@
             },
             {
               "downwardFaceIndex": 3,
-              "faceCount": 24,
+              "faceCount": 8,
               "faceNormal": [
-                1,
-                -2.465190328815662e-31,
-                -2.220446049250312e-16
+                -1,
+                2.465190328815662e-31,
+                2.220446049250312e-16
               ]
             },
             {
-              "downwardFaceIndex": 0,
-              "faceCount": 4,
+              "downwardFaceIndex": 4,
+              "faceCount": 6,
               "faceNormal": [
-                1,
                 0,
-                0
+                0,
+                -1
               ]
             },
             {
-              "downwardFaceIndex": 0,
-              "faceCount": 4,
+              "downwardFaceIndex": 52,
+              "faceCount": 54,
               "faceNormal": [
-                1,
                 0,
-                0
+                1,
+                -1.1102230246251565e-16
               ]
             },
             {
-              "downwardFaceIndex": 0,
-              "faceCount": 4,
+              "downwardFaceIndex": 34,
+              "faceCount": 38,
               "faceNormal": [
-                0.9999999999999999,
+                2.22044604925031e-16,
+                -1,
+                1.094764425253759e-47
+              ]
+            },
+            {
+              "downwardFaceIndex": 4,
+              "faceCount": 6,
+              "faceNormal": [
                 0,
-                0
+                -0.0697564737441253,
+                -0.9975640502598242
+              ]
+            },
+            {
+              "downwardFaceIndex": 4,
+              "faceCount": 6,
+              "faceNormal": [
+                0,
+                -0.6946583704589973,
+                -0.7193398003386512
+              ]
+            },
+            {
+              "downwardFaceIndex": 4,
+              "faceCount": 6,
+              "faceNormal": [
+                0,
+                -0.0697564737441253,
+                -0.9975640502598242
               ]
             },
             {
@@ -95612,8 +95639,8 @@
         },
         {
           "atomType": "CutLayout",
-          "x": 0.8525,
-          "y": 0.8074,
+          "x": 0.8003,
+          "y": 0.7534,
           "uniqueID": "id-87293",
           "name": "Cut Layout",
           "ioValues": [
