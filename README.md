@@ -14,5 +14,55 @@
 
 
 
- 
+ # Storage Bench
+
+An outdoor storage bench for the stern of the Sauna Barge, built from three 4 x 8 ft sheets of 18 mm (3/4 in) plywood with straight cuts only. It holds a 24 V battery pack with shore power charging, four speed controllers wired out the back to four motors, and bus bars with a 12 V converter. Two dividers make three compartments, each with a hinged lid that locks with a hasp and padlock.
+
+## Main dimensions (mm)
+| | |
+|---|---|
+| Length | 2438.4 (8 ft), the barge's full width |
+| Depth | 516.1 |
+| Height | 597.0 at the front, 560.9 at the back (the lids slope 4 degrees toward the back so rain runs off) |
+| Compartments inside | 748.2 (left), 875 (middle, battery), 743.2 (right); 480.1 deep |
+
+## Lids and gutters
+- The back panel is flush with the back edges of the sides. Each lid hangs on two butt hinges on the back panel and rests on the front panel.
+- The dividers stop 12.7 mm below the lids. A 1/2 in aluminum U-channel sits on top of each divider, and the two lids beside it meet over it with a 3 mm gap and rest on its edges. Rain that gets through the gap runs back along the channel and out through a notch in the top of the back panel. Two more channels run along the side walls under the outer lid ends.
+
+## Cutting: track saw
+Three 4 x 8 ft sheets of 18 mm (3/4 in) plywood. Every part comes off the sheets with straight cuts all the way through, so a track saw (or a panel saw) does all of the sheet work; see the Track Saw Plan molecule, whose Export atom writes the plan as SVG. Kerf assumed 3.2 mm (1/8 in): measure each cut from the last cut edge. A track saw blade is a little thinner, which only leaves the offcuts slightly bigger.
+
+- **Sheet 1:** 1) Rip the Front Panel at 577.7 mm (22-3/4 in). 2) Rip the Back Panel at 540.9 mm (21-9/32 in). 3) Crosscut both to 2402.4 mm (94-19/32 in). Leaves a 94 x 2438 mm strip: rip the two 8 mm cover cleats from it on a table saw and cut them to 340.1 mm (13-3/8 in).
+- **Sheet 2:** 1) Rip a 516.1 mm (20-5/16 in) strip for the lids. 2) Rip the Base at 480.1 mm (18-29/32 in). 3) Crosscut the Base to 2402.4 mm (94-19/32 in). 4) Crosscut the lid strip into the Left Lid at 754.2 mm (29-11/16 in), the Middle Lid at 890.0 mm (35-1/32 in) and the Right Lid at 749.2 mm (29-1/2 in). Leaves a 216 x 2438 mm strip.
+- **Sheet 3:** 1) Rip a 516.1 mm (20-5/16 in) strip. 2) Crosscut 1161.1 mm (45-23/32 in) off it: the two Sides. 3) Crosscut 1063.5 mm (41-7/8 in) and rip that piece to 480.1 mm (18-29/32 in): the two Dividers. 4) Split each pair with one straight cut. Sides: mark 597.0 mm (23-1/2 in) along one long edge and 560.9 mm (22-3/32 in) along the other, both from the same end, lay the track on the two marks and cut with the blade on the far side of the line. Dividers: 547.0 mm (21-17/32 in) and 513.4 mm (20-7/32 in). On every side and divider the taller edge is the front. 5) Crosscut the rest of the sheet at 872 mm (34-11/32 in) and rip the Battery Cover at 413 mm (16-1/4 in). Leaves a 1563 x 700 mm (61-17/32 x 27-9/16 in) spare and a 283 x 872 mm offcut.
+
+## After the saw: jigsaw and drill
+Positions are measured from the left end as seen from the front of the bench, and up from the bottom edge.
+- **Front Panel:** four 159.75 mm square openings (6 mm corner radius) for the speed controllers, centred 355 mm up and 820.2, 1074.2, 1328.2 and 1582.2 mm from the left end. Plunge the straight sides with the track saw and finish the corners with a jigsaw.
+- **Back Panel:** a 14 x 26 mm notch at each top corner for the side gutters; a 14 mm wide, 11.7 mm deep notch at the top over each divider gutter, centred 757.2 and 1650.2 mm from the left end; four 20 mm holes for the motor wires, 248.5 mm up and 91.0, 831.1, 1571.3 and 2311.4 mm from the left end.
+- **Left Side:** a 73 mm (2-7/8 in) hole for the shore power inlet, centred 383 mm back from the front edge and 215 mm up.
+- **Dividers:** a notch 80 mm deep in the front edge from 170 to 443 mm up (room for the outer speed controllers), and a notch 45 mm deep in the back edge from 215 to 315 mm up (motor wires).
+- **Battery Cover:** a 30 mm finger hole, centred side to side, 35 mm from the back edge.
+
+## Plywood parts
+| Part | Qty | Size (mm) | Notes |
+|---|---|---|---|
+| Front Panel | 1 | 2402.4 x 577.7 | 4 controller openings |
+| Back Panel | 1 | 2402.4 x 540.9 | 4 gutter notches, 4 wire holes |
+| Base | 1 | 2402.4 x 480.1 | |
+| Left Lid | 1 | 754.2 x 516.1 | |
+| Middle Lid | 1 | 890.0 x 516.1 | |
+| Right Lid | 1 | 749.2 x 516.1 | |
+| Side | 2 | 516.1 x 597.0, 560.9 at the back | left side has the inlet hole |
+| Divider | 2 | 480.1 x 547.0, 513.4 at the back | 2 cable notches |
+| Battery Cover | 1 | 872 x 413 | finger hole |
+| Cover Cleat | 2 | 340.1 x 8 (18 mm tall) | table saw |
+
+## Notes
+- The four 38 mm corner blocks inside the corners are 2x2 lumber, not plywood.
+- Sizes are constants in the Bench molecule (Bench_Length 2420.4, the distance between the side panels' centres, so the bench is 2438.4 mm overall; Bench_Depth 516.1; Bench_Height 596.9; Drain_Slope 4). The Track Saw Plan is drawn with fixed numbers, so update it if you change them.
+
+
+
 
