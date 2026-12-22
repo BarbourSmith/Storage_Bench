@@ -27,7 +27,7 @@
     {
       "atomType": "Input",
       "x": 0.0187,
-      "y": 0.2231,
+      "y": 0.1136,
       "uniqueID": "id-12",
       "name": "Wood_Thickness",
       "options": []
@@ -651,7 +651,7 @@
     {
       "atomType": "Input",
       "x": 0.0187,
-      "y": 0.3816,
+      "y": 0.1818,
       "uniqueID": "id-144291",
       "name": "Left_Lid_Angle",
       "type": "range",
@@ -662,7 +662,7 @@
     {
       "atomType": "Input",
       "x": 0.0187,
-      "y": 0.6079,
+      "y": 0.25,
       "uniqueID": "id-144294",
       "name": "Right_Lid_Angle",
       "type": "range",
@@ -685,7 +685,7 @@
     {
       "atomType": "Input",
       "x": 0.0187,
-      "y": 0.8989,
+      "y": 0.3182,
       "uniqueID": "id-2783",
       "name": "Middle_Lid_Angle",
       "type": "range",
@@ -4514,13 +4514,11 @@
                     },
                     {
                       "name": "y-axis degrees",
-                      "ioValue": 0,
-                      "currentEquation": "0"
+                      "ioValue": 0
                     },
                     {
                       "name": "z-axis degrees",
-                      "ioValue": 0,
-                      "currentEquation": "0"
+                      "ioValue": 0
                     }
                   ]
                 }
@@ -89792,8 +89790,8 @@
                           "ioValues": [
                             {
                               "name": "x length",
-                              "ioValue": 1032.2,
-                              "currentEquation": "2*Bench_Depth"
+                              "ioValue": 1548.3000000000002,
+                              "currentEquation": "3*Bench_Depth"
                             },
                             {
                               "name": "y length",
@@ -94129,8 +94127,8 @@
                               "ioValues": [
                                 {
                                   "name": "x length",
-                                  "ioValue": 1032.2,
-                                  "currentEquation": "2*Bench_Depth"
+                                  "ioValue": 1548.3000000000002,
+                                  "currentEquation": "3*Bench_Depth"
                                 },
                                 {
                                   "name": "y length",
@@ -95009,7 +95007,7 @@
             },
             {
               "ap2Name": "geometry",
-              "ap1ID": "id-86483",
+              "ap1ID": "id-86484",
               "ap2ID": "id-87285"
             },
             {
@@ -95117,8 +95115,8 @@
     },
     {
       "atomType": "Molecule",
-      "x": 0.72,
-      "y": 0.82,
+      "x": 0.7235,
+      "y": 0.8181,
       "uniqueID": "id-87288",
       "name": "Cut Layout",
       "ioValues": [
@@ -95155,8 +95153,8 @@
           ],
           "orientations": [
             {
-              "downwardFaceIndex": 6,
-              "faceCount": 8,
+              "downwardFaceIndex": 4,
+              "faceCount": 6,
               "faceNormal": [
                 -1,
                 2.465190328815662e-31,
@@ -95165,7 +95163,7 @@
             },
             {
               "downwardFaceIndex": 3,
-              "faceCount": 10,
+              "faceCount": 8,
               "faceNormal": [
                 -1,
                 2.465190328815662e-31,
@@ -95276,8 +95274,8 @@
         },
         {
           "atomType": "CutLayout",
-          "x": 0.8003,
-          "y": 0.7534,
+          "x": 0.8016,
+          "y": 0.7599,
           "uniqueID": "id-87293",
           "name": "Cut Layout",
           "ioValues": [
